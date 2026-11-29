@@ -1,0 +1,28 @@
+name: Intuit Mailchimp
+description: Intuit Mailchimp is a platform to create marketing campaigns. It
+  provides email and SMS marketing campaign creation capabilities.
+source_url: https://mailchimp.com
+category: Partner Apps
+tags:
+  - email-marketing
+  - SMS-marketing
+  - campaign-management
+markdown: |-
+  ## Overview
+
+  Intuit Mailchimp is a platform for creating marketing campaigns.
+
+  ## Features
+
+  - Email marketing campaign creation
+  - SMS marketing campaign creation
+  - Campaign management
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service.
+updated_at: 2026-11-29 04:00

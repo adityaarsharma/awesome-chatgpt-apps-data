@@ -1,0 +1,26 @@
+name: Quick Calendar
+description: Date and day lookup tool for quickly checking what day of the week
+  a date falls on.
+source_url: https://chatgpt.com/apps/quick-calendar
+category: Community Apps
+tags:
+  - calendar
+  - date-lookup
+  - utility
+featured: false
+markdown: |-
+  ## Overview
+
+  Quick Calendar is a ChatGPT app for date and day lookups.
+
+  ## Features
+
+  - Date lookup
+  - Day of week calculation
+  - Calendar reference
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

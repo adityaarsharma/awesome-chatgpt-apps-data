@@ -1,0 +1,34 @@
+name: PrivacyHawk
+description: Personal data broker removal. Find and request removal from data
+  brokers holding your personal info through ChatGPT.
+source_url: https://app.privacyhawk.com
+category: Partner Apps
+tags:
+  - data-privacy
+  - data-broker-removal
+  - personal-info
+markdown: >-
+  ## Overview
+
+
+  PrivacyHawk is a personal data broker removal app integrated with ChatGPT.
+  Users can find and request removal from data brokers holding their personal
+  info.
+
+
+  ## Features
+
+
+  - Find data brokers
+
+  - Request removal from data brokers
+
+  - Personal data protection
+
+
+  ## Pricing
+
+
+  Free to use.
+brand: PrivacyHawk
+updated_at: 2026-11-29 04:00

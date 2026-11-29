@@ -1,0 +1,28 @@
+name: Eventbrite
+description: A ChatGPT app for finding events and buying tickets. Discover local
+  events and buy tickets.
+source_url: https://chatgpt.com/apps/eventbrite/asdk_app_6a0da0b7e3bc81918024f32099b2405b
+category: Community Apps
+tags:
+  - event-discovery
+  - ticketing
+  - local-events
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  Eventbrite is a ChatGPT app for finding events and buying tickets.
+
+  ## Features
+
+  - Discover local events
+  - Buy event tickets
+  - Event discovery
+
+  ## Pricing
+
+  Free to use as a ChatGPT app; ticket prices vary by event.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

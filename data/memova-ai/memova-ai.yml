@@ -1,0 +1,28 @@
+name: Memova.ai
+description: Memova.ai is a ChatGPT app for meeting memory and task tracking. It
+  recalls meeting details and tracks follow-up tasks.
+source_url: https://chatgpt.com/apps/memova-ai/asdk_app_6a1bf0c36ea8819192770944990d8b72
+category: Partner Apps
+tags:
+  - meeting-memory
+  - task-tracking
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Memova.ai is a ChatGPT app for meeting memory and task tracking.
+
+  ## Features
+
+  - Meeting detail recall
+  - Follow-up task tracking
+  - Meeting memory management
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,26 @@
+name: ABC Word Search
+description: "Quick word-search game from ChatGPT. Use case: Lightweight word
+  puzzles inside ChatGPT. Community App for word games."
+source_url: https://chatgpt.com/apps/abc-word-search
+category: Community Apps
+tags:
+  - Community Apps
+  - Word Search
+  - Games
+  - Entertainment
+featured: false
+markdown: |-
+  ## Overview
+
+  ABC Word Search is a ChatGPT app for quick word-search games.
+
+  ## Key Features
+
+  - Word puzzles
+  - Inside ChatGPT
+
+  ## Pricing
+
+  Free.
+brand: ABC Word Search
+updated_at: 2026-11-29 04:00

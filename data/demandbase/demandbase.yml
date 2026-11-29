@@ -1,0 +1,30 @@
+name: Demandbase
+description: Demandbase is a B2B account intelligence and ABM platform. It
+  provides account identification, intent data, and GTM orchestration for B2B
+  marketing and sales teams.
+source_url: https://www.demandbase.com
+category: Partner Apps
+tags:
+  - ABM
+  - B2B
+  - account-intelligence
+markdown: |-
+  ## Overview
+
+  Demandbase is a B2B account intelligence and ABM platform.
+
+  ## Features
+
+  - Account identification
+  - Intent data
+  - GTM orchestration
+  - B2B marketing and sales intelligence
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service.
+updated_at: 2026-11-29 04:00

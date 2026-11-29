@@ -1,0 +1,29 @@
+name: Constructable
+description: Constructable is a ChatGPT app for construction project management.
+  It tracks construction project tasks, documents, and schedules. Available
+  through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/constructable/asdk_app_6a10b761b5c081919958e281f32ff7e9
+category: Community Apps
+tags:
+  - construction
+  - project-management
+featured: false
+markdown: |-
+  ## Overview
+
+  Constructable is a ChatGPT app for construction project management.
+
+  ## Features
+
+  - Track construction project tasks
+  - Track construction documents and schedules
+  - Construction project management within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

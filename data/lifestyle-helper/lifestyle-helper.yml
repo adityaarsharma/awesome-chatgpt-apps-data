@@ -1,0 +1,30 @@
+name: Lifestyle Helper
+description: Platform providing trusted tips for daily life. Enables users to
+  get curated daily lifestyle and habit tips.
+source_url: https://chatgpt.com/apps/lifestyle-helper
+category: Community Apps
+tags:
+  - Lifestyle
+  - Tips
+  - Habits
+featured: false
+markdown: |-
+  ## Overview
+
+  Lifestyle Helper provides trusted tips for daily life.
+
+  ## Features
+
+  - Get curated daily lifestyle tips
+  - Habit recommendations
+  - Daily life guidance
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Lifestyle Helper
+updated_at: 2026-11-29 04:00

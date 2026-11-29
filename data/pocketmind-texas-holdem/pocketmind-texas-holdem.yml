@@ -1,0 +1,27 @@
+name: "PocketMind: Texas Hold'em"
+description: "Poker training opponent from ChatGPT. Use case: Practice Texas
+  Hold'em hands and strategy against an AI player. Community App for poker."
+source_url: https://chatgpt.com/apps/pocketmind-texas-holdem
+category: Community Apps
+tags:
+  - Community Apps
+  - Poker
+  - Texas Hold'em
+  - AI Opponent
+featured: false
+markdown: |-
+  ## Overview
+
+  PocketMind: Texas Hold'em is a ChatGPT app for poker training.
+
+  ## Key Features
+
+  - Practice Texas Hold'em hands
+  - Practice strategy
+  - AI player opponent
+
+  ## Pricing
+
+  Free.
+brand: PocketMind
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,37 @@
+name: Hilton
+description: Hilton hotels app for finding Hilton hotels to book. Users can
+  search Hilton properties and find a hotel for their stay through ChatGPT.
+source_url: https://chatgpt.com/apps/hilton/asdk_app_69efa581fa3481919d8813a90e91c03e
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Hotels
+  - Hilton
+  - Booking
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Hilton is a ChatGPT app that enables users to search Hilton properties and
+  find hotels for their stay.
+
+
+  ## Features
+
+
+  - Hilton hotel search
+
+  - Hotel booking
+
+  - Hilton property search
+
+  - Hotel reservation
+
+
+  ## Pricing
+
+
+  Pricing varies by property and dates. Free to search; paid bookings.
+brand: Hilton
+updated_at: 2026-11-29 04:00

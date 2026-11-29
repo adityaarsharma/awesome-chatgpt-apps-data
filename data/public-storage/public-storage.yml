@@ -1,0 +1,28 @@
+name: Public Storage
+description: Public Storage is a platform for finding self-storage space units
+  across the US. The platform is available at publicstorage.com.
+source_url: https://www.publicstorage.com
+category: Partner Apps
+tags:
+  - self-storage
+  - storage-units
+  - us
+featured: false
+markdown: |-
+  ## Overview
+
+  Public Storage is a platform for finding self-storage space units.
+
+  ## Features
+
+  - Find and rent self-storage units across the US
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based SaaS platform.
+brand: Public Storage
+updated_at: 2026-11-29 04:00

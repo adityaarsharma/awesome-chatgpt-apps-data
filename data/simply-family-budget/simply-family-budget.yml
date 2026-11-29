@@ -1,0 +1,25 @@
+name: Simply Family Budget
+description: Household budgeting tool app for ChatGPT. Lets users track real
+  available balance after bills and obligations.
+source_url: https://chatgpt.com/apps/simply-family-budget
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Household Budget
+  - Budgeting
+featured: false
+markdown: |-
+  ## Overview
+
+  Simply Family Budget is a ChatGPT app for household budgeting.
+
+  ## Features
+
+  - Track real available balance
+  - After bills and obligations
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

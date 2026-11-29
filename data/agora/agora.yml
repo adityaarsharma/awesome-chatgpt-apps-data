@@ -1,0 +1,30 @@
+name: Agora
+description: Agora is a ChatGPT app for verifying claims from AI debates. It
+  provides fact-checking and verification of claims surfaced during multi-agent
+  or AI-generated debates. Available through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/agora
+category: Community Apps
+tags:
+  - fact-checking
+  - verification
+  - ai-debates
+featured: false
+markdown: |-
+  ## Overview
+
+  Agora is a ChatGPT app for verifying claims from AI debates.
+
+  ## Features
+
+  - Fact-checking claims
+  - Verification of claims from multi-agent or AI-generated debates
+  - Claim verification within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

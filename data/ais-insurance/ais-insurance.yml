@@ -1,0 +1,33 @@
+name: AIS Insurance
+description: Auto insurance quote comparison. Comparing auto-insurance quotes
+  across carriers through ChatGPT.
+source_url: https://chatgpt.com/apps/ais-insurance
+category: Community Apps
+tags:
+  - auto-insurance
+  - insurance-quotes
+  - quote-comparison
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AIS Insurance is a ChatGPT app for auto insurance quote comparison. Users can
+  compare auto-insurance quotes across carriers.
+
+
+  ## Key Features
+
+
+  - Auto insurance quote comparison
+
+  - Multi-carrier quotes
+
+  - Insurance rate comparison
+
+
+  ## Pricing
+
+
+  Free to use.
+updated_at: 2026-11-29 04:00

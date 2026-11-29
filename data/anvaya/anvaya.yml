@@ -1,0 +1,28 @@
+name: Anvaya
+description: A ChatGPT app for planning a multi-event wedding. Organize the
+  schedule and details across multi-day wedding events.
+source_url: https://chatgpt.com/apps/anvaya/asdk_app_69fd49f32eb48191b5774e7f6b270c0b
+category: Community Apps
+tags:
+  - wedding-planning
+  - event-scheduling
+  - multi-day-events
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  Anvaya is a ChatGPT app for planning multi-event weddings.
+
+  ## Features
+
+  - Organize multi-day wedding event schedules
+  - Manage wedding event details
+  - Wedding planning assistance
+
+  ## Pricing
+
+  Free to use as a ChatGPT app.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

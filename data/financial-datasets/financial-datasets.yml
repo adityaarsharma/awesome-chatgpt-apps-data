@@ -1,0 +1,40 @@
+name: Financial Datasets
+description: Stock market infrastructure for AI agents app for ChatGPT. Provides
+  real-time SEC filings, financial statements, insider trades, 13F holdings, and
+  stock prices via API for AI financial agents.
+source_url: https://financialdatasets.ai
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Stock Market
+  - SEC Filings
+  - Financial Statements
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Financial Datasets is a ChatGPT app for stock market infrastructure for AI
+  agents.
+
+
+  ## Features
+
+
+  - Real-time SEC filings
+
+  - Financial statements
+
+  - Insider trades
+
+  - 13F holdings
+
+  - Stock prices via API
+
+
+  ## Pricing
+
+
+  Pricing details are available on the website.
+updated_at: 2026-11-29 04:00

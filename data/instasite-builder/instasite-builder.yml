@@ -1,0 +1,26 @@
+name: InstaSite Builder
+description: Instant website creator for generating complete websites from a
+  single prompt through ChatGPT.
+source_url: https://chatgpt.com/apps/instasite-builder
+category: Community Apps
+tags:
+  - website-builder
+  - instant
+  - single-prompt
+featured: false
+markdown: |-
+  ## Overview
+
+  InstaSite Builder is a ChatGPT app for creating sites instantly.
+
+  ## Features
+
+  - Instant website creation
+  - Single prompt generation
+  - Complete website output
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

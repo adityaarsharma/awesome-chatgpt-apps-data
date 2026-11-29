@@ -1,0 +1,28 @@
+name: Foxit PDF Editor
+description: "Edit and share PDF documents from ChatGPT. Use case: Editing,
+  annotating, signing, and sharing PDFs across desktop and web. Partner App for
+  PDF editing."
+source_url: https://www.foxit.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - PDF
+  - Editing
+featured: false
+markdown: |-
+  ## Overview
+
+  Foxit PDF Editor is a ChatGPT app for editing and sharing PDF documents.
+
+  ## Key Features
+
+  - Edit PDF documents
+  - Annotate PDFs
+  - Sign PDFs
+  - Share PDFs across desktop and web
+
+  ## Pricing
+
+  Paid.
+brand: Foxit
+updated_at: 2026-11-29 04:00

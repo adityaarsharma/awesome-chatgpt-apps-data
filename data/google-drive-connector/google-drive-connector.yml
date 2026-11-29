@@ -1,0 +1,26 @@
+name: Google Drive Connector
+description: Cloud storage connector for working with Google Docs, Sheets, and Slides.
+source_url: https://drive.google.com
+category: Partner Apps
+tags:
+  - connector
+  - google-drive
+  - cloud-storage
+  - docs-sheets-slides
+featured: false
+markdown: |-
+  ## Overview
+
+  Google Drive Connector is an OpenAI Connector for cloud storage access.
+
+  ## Features
+
+  - Google Docs, Sheets, and Slides access
+  - Cloud storage integration
+  - File collaboration
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: Google
+updated_at: 2026-11-29 04:00

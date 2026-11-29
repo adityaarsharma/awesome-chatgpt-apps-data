@@ -1,0 +1,30 @@
+name: Productive
+description: Productive is a ChatGPT app for agency project and work management.
+  It manages projects, time, and billing for agencies in one place. Available
+  through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/productive/asdk_app_69f8aba82de0819193c016bb8a5611bc
+category: Community Apps
+tags:
+  - agency-management
+  - billing
+  - time-tracking
+featured: false
+markdown: |-
+  ## Overview
+
+  Productive is a ChatGPT app for agency project and work management.
+
+  ## Features
+
+  - Manage projects, time, and billing
+  - Agency project management
+  - Agency management within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

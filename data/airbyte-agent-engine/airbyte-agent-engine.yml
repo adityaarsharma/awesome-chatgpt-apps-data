@@ -1,0 +1,40 @@
+name: Airbyte Agent Engine
+description: An agentic data platform with 600+ connectors that enables querying
+  enterprise data across structured and unstructured sources for AI agents with
+  row-level permissions. It is listed under Analytics and Data in the community
+  ChatGPT apps directory. Pricing is determined by the service provider and is
+  not specified in the directory listing.
+source_url: https://airbyte.com/agentic-data/agentic-data-platform
+category: Partner Apps
+tags:
+  - data platform
+  - connectors
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Airbyte Agent Engine is an agentic data platform with 600+ connectors built on
+  OpenAI's Apps SDK. It enables querying enterprise data across structured and
+  unstructured sources for AI agents with row-level permissions.
+
+
+  ## Features
+
+
+  - 600+ connectors
+
+  - Query enterprise data across structured and unstructured sources
+
+  - Row-level permissions
+
+  - Use case: agentic data platform
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Airbyte
+updated_at: 2026-11-29 04:00

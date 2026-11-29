@@ -1,0 +1,29 @@
+name: Upwork
+description: Freelance talent marketplace for hiring talent with confidence.
+source_url: https://www.upwork.com
+category: Partner Apps
+tags:
+  - Freelance
+  - Marketplace
+  - Hiring
+featured: false
+markdown: |-
+  ## Overview
+
+  Upwork is a freelance talent marketplace for hiring talent.
+
+  ## Features
+
+  - Hire freelance talent
+  - Talent marketplace
+  - Confident hiring
+
+  ## Pricing
+
+  Freemium.
+
+  ## Deployment
+
+  Cloud-hosted web platform.
+brand: Upwork
+updated_at: 2026-11-29 04:00

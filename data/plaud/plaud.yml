@@ -1,0 +1,28 @@
+name: Plaud
+description: Plaud is a ChatGPT app to retrieve insights from Plaud recordings.
+  It pulls summaries and notes from your Plaud voice recordings.
+source_url: https://chatgpt.com/apps/plaud/asdk_app_69f3c30d68288191bbd428a394a78407
+category: Partner Apps
+tags:
+  - voice-recordings
+  - recording-insights
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Plaud is a ChatGPT app for retrieving insights from Plaud recordings.
+
+  ## Features
+
+  - Voice recording insight retrieval
+  - Recording summaries
+  - Recording notes
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

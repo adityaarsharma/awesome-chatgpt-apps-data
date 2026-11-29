@@ -1,0 +1,38 @@
+name: Statsig
+description: A feature flags, experimentation, and product analytics app that
+  connects to Statsig. It is listed under Analytics and Data in the community
+  ChatGPT apps directory. Pricing is determined by the service provider and is
+  not specified in the directory listing.
+source_url: https://statsig.com
+category: Partner Apps
+tags:
+  - feature flags
+  - experimentation
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Statsig is a feature flags, experimentation, and product analytics app built
+  on OpenAI's Apps SDK. It connects to Statsig.
+
+
+  ## Features
+
+
+  - Feature flags
+
+  - Experimentation
+
+  - Product analytics
+
+  - Use case: feature management and experimentation
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Statsig
+updated_at: 2026-11-29 04:00

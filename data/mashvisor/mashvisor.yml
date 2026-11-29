@@ -1,0 +1,33 @@
+name: Mashvisor
+description: Mashvisor is a real estate investing analytics platform for cap
+  rate, ROI, and short-term rental analysis. The platform is available at
+  mashvisor.com.
+source_url: https://www.mashvisor.com
+category: Partner Apps
+tags:
+  - real-estate-analytics
+  - investment
+  - cap-rate
+  - roi
+featured: false
+markdown: |-
+  ## Overview
+
+  Mashvisor is a real estate investing analytics platform.
+
+  ## Features
+
+  - Cap rate analysis
+  - ROI analysis
+  - Short-term rental analysis
+  - Smarter real estate investing
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based SaaS platform.
+brand: Mashvisor
+updated_at: 2026-11-29 04:00

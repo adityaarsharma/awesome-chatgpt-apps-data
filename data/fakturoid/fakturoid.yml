@@ -1,0 +1,26 @@
+name: Fakturoid
+description: Online invoicing app for ChatGPT. Czech online invoicing and
+  accounting for freelancers and SMBs.
+source_url: https://www.fakturoid.cz
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Invoicing
+  - Czech
+  - Freelancers
+featured: false
+markdown: |-
+  ## Overview
+
+  Fakturoid is a ChatGPT app for online invoicing.
+
+  ## Features
+
+  - Czech online invoicing
+  - Accounting for freelancers and SMBs
+
+  ## Pricing
+
+  Pricing details are available on the website.
+updated_at: 2026-11-29 04:00

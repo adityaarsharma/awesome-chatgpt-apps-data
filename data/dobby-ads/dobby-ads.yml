@@ -1,0 +1,28 @@
+name: Dobby Ads
+description: Dobby Ads is a ChatGPT app that serves as an ad campaign copilot.
+  It manages and optimizes Dobby ad campaigns through chat.
+source_url: https://chatgpt.com/apps/dobby-ads/asdk_app_6a020f360ec881919a0ee02b633b965f
+category: Partner Apps
+tags:
+  - advertising
+  - AI-Powered
+  - campaign-management
+markdown: |-
+  ## Overview
+
+  Dobby Ads is a ChatGPT app that acts as an ad campaign copilot.
+
+  ## Features
+
+  - Ad campaign management
+  - Campaign optimization
+  - Chat-based campaign control
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

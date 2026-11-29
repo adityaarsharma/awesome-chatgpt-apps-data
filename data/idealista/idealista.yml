@@ -1,0 +1,31 @@
+name: idealista
+description: idealista is a property marketplace for finding properties to buy
+  or rent across Spain, Italy, and Portugal. The platform is available at
+  idealista.com.
+source_url: https://www.idealista.com
+category: Partner Apps
+tags:
+  - real-estate-marketplace
+  - spain
+  - italy
+  - portugal
+featured: false
+markdown: |-
+  ## Overview
+
+  idealista is a property marketplace for Spain, Italy, and Portugal.
+
+  ## Features
+
+  - Find properties to buy or rent
+  - Spain, Italy, and Portugal coverage
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based SaaS platform.
+brand: idealista
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,42 @@
+name: DEWA
+description: Dubai Electricity and Water utility account access platform for
+  viewing bills, services, and more.
+source_url: https://www.dewa.gov.ae
+category: Partner Apps
+tags:
+  - Utilities
+  - Dubai
+  - Government
+featured: false
+markdown: >-
+  ## Overview
+
+
+  DEWA is the Dubai Electricity and Water Authority platform for utility account
+  access.
+
+
+  ## Features
+
+
+  - View bills
+
+  - Access services
+
+  - Utility account management
+
+  - Dubai utility services
+
+
+  ## Pricing
+
+
+  Free to access.
+
+
+  ## Deployment
+
+
+  Cloud-hosted web platform.
+brand: DEWA
+updated_at: 2026-11-29 04:00

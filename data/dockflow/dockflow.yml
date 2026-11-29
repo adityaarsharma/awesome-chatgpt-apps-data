@@ -1,0 +1,34 @@
+name: Dockflow
+description: A ChatGPT app to search and track ocean shipping containers,
+  looking up a container by number and checking shipping status and ETA. Built
+  on the OpenAI Apps SDK. Free to use within ChatGPT; no separate pricing
+  listed.
+source_url: https://chatgpt.com/apps/dockflow/asdk_app_696779b8a08c8191878932b84b3a41fe
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  Dockflow is a ChatGPT app for searching and tracking ocean shipping containers
+  by container number.
+
+
+  ## Features
+
+
+  - Search ocean shipping containers
+
+  - Track container shipping status
+
+  - Check estimated time of arrival (ETA)
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

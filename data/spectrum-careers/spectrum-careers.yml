@@ -1,0 +1,30 @@
+name: Spectrum Careers
+description: Job search platform for finding open roles at Spectrum and applying
+  to matching positions.
+source_url: https://chatgpt.com/apps/spectrum-careers/asdk_app_69ea1d46ca648191aeb20b9727df0e9f
+category: Partner Apps
+tags:
+  - Telecommunications
+  - Job Search
+  - Careers
+featured: false
+markdown: |-
+  ## Overview
+
+  Spectrum Careers is a job search platform for finding open roles at Spectrum.
+
+  ## Features
+
+  - Search open roles at Spectrum
+  - Apply to matching positions
+  - Browse career opportunities
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Spectrum
+updated_at: 2026-11-29 04:00

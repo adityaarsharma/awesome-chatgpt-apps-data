@@ -1,0 +1,40 @@
+name: ChartMogul
+description: A subscription revenue and growth analytics app that tracks MRR,
+  churn, and growth metrics for subscription businesses. It is listed under
+  Analytics and Data in the community ChatGPT apps directory. Pricing is
+  determined by the service provider and is not specified in the directory
+  listing.
+source_url: https://chatgpt.com/apps/chartmogul/asdk_app_6a31190204b481919633d8e2f3dc18a6
+category: Partner Apps
+tags:
+  - subscription analytics
+  - revenue
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ChartMogul is a subscription revenue and growth analytics app built on
+  OpenAI's Apps SDK. It tracks MRR, churn, and growth metrics for subscription
+  businesses.
+
+
+  ## Features
+
+
+  - Track MRR
+
+  - Churn tracking
+
+  - Growth metrics
+
+  - Use case: subscription revenue analytics
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: ChartMogul
+updated_at: 2026-11-29 04:00

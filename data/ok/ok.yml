@@ -1,0 +1,26 @@
+name: OK幹事
+description: Group event scheduling tool for coordinating a date and venue for a
+  group gathering with friends.
+source_url: https://chatgpt.com/apps/ok/asdk_app_6964e70cf8688191a115b3c29392f2da
+category: Community Apps
+tags:
+  - scheduling
+  - group-events
+  - event-planning
+featured: false
+markdown: |-
+  ## Overview
+
+  OK幹事 is a ChatGPT app for group event scheduling.
+
+  ## Features
+
+  - Group event coordination
+  - Date and venue planning
+  - Group gathering organization
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

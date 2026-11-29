@@ -1,0 +1,27 @@
+name: Mailopoly
+description: Inbox search and management tool for finding, organizing, and
+  acting on emails in your inbox through ChatGPT.
+source_url: https://chatgpt.com/apps/mailopoly/asdk_app_6a2e4ae9228881919b13aeb3f87ca03e
+category: Community Apps
+tags:
+  - email
+  - inbox-management
+  - search
+  - organization
+featured: false
+markdown: |-
+  ## Overview
+
+  Mailopoly is a ChatGPT app for searching and managing your inbox.
+
+  ## Features
+
+  - Email search
+  - Inbox organization
+  - Email actions
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

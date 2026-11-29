@@ -1,0 +1,30 @@
+name: QuintoAndar
+description: QuintoAndar is a Brazilian rental and home marketplace for finding
+  your ideal home. The platform is available at quintoandar.com.br.
+source_url: https://www.quintoandar.com.br
+category: Partner Apps
+tags:
+  - real-estate-marketplace
+  - brazil
+  - rental
+  - home-marketplace
+featured: false
+markdown: |-
+  ## Overview
+
+  QuintoAndar is a Brazilian rental and home marketplace.
+
+  ## Features
+
+  - Find your ideal home
+  - Brazilian rental and home marketplace
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based SaaS platform.
+brand: QuintoAndar
+updated_at: 2026-11-29 04:00

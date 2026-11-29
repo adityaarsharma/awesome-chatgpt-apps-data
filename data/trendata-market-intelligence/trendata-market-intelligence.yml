@@ -1,0 +1,39 @@
+name: Trendata Market Intelligence
+description: A real-time market data feed app that pulls live market signals and
+  trend data for product or strategy work. It is listed under Analytics and Data
+  in the community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/trendata
+category: Partner Apps
+tags:
+  - market data
+  - trends
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Trendata Market Intelligence is a real-time market data feed app built on
+  OpenAI's Apps SDK. It pulls live market signals and trend data for product or
+  strategy work.
+
+
+  ## Features
+
+
+  - Real-time market data
+
+  - Market signals
+
+  - Trend data
+
+  - Use case: market intelligence
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Trendata
+updated_at: 2026-11-29 04:00

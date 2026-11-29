@@ -1,0 +1,28 @@
+name: Cinemô
+description: "Find where to watch movies and TV from ChatGPT. Use case: Locating
+  which streaming service has a given movie or show. Community App for movie
+  discovery."
+source_url: https://chatgpt.com/apps/cinemo
+category: Community Apps
+tags:
+  - Community Apps
+  - Movies
+  - Streaming
+  - Entertainment
+featured: false
+markdown: |-
+  ## Overview
+
+  Cinemô is a ChatGPT app for finding where to watch movies and TV.
+
+  ## Key Features
+
+  - Locate streaming services
+  - Movie lookup
+  - TV show lookup
+
+  ## Pricing
+
+  Free.
+brand: Cinemô
+updated_at: 2026-11-29 04:00

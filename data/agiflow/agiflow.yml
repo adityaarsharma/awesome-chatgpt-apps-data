@@ -1,0 +1,33 @@
+name: Agiflow
+description: Agiflow is AI-native project management for small teams. It tracks
+  deliverables across ChatGPT/Claude/Copilot, supports multi-agent coordination,
+  and provides simple boards for marketing and sales workflows. The platform is
+  available at agiflow.io.
+source_url: https://agiflow.io
+category: Partner Apps
+tags:
+  - AI-Powered
+  - project-management
+  - multi-agent
+featured: false
+markdown: |-
+  ## Overview
+
+  Agiflow is an AI-native project management platform for small teams.
+
+  ## Features
+
+  - AI-native project management
+  - Multi-agent coordination
+  - Track deliverables across ChatGPT/Claude/Copilot
+  - Simple boards for marketing and sales workflows
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based SaaS platform.
+brand: Agiflow
+updated_at: 2026-11-29 04:00

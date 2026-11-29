@@ -1,0 +1,34 @@
+name: Interview Feedback Extractor
+description: A ChatGPT app that extracts structured fields from interview
+  feedback, pulling structured fields out of raw interview feedback notes. Built
+  on the OpenAI Apps SDK. Free to use within ChatGPT; no separate pricing
+  listed.
+source_url: https://chatgpt.com/apps/interview-feedback-extractor/asdk_app_6a1fdd66c9fc81919bf49f27278aa5f6
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  Interview Feedback Extractor is a ChatGPT app for extracting structured fields
+  from raw interview feedback notes.
+
+
+  ## Features
+
+
+  - Extract structured interview feedback fields
+
+  - Parse raw interview feedback notes
+
+  - Feedback data extraction within ChatGPT
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

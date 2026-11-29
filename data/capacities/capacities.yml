@@ -1,0 +1,33 @@
+name: Capacities
+description: Capacities is an object-based personal knowledge base with
+  networked notes. It builds a personal knowledge graph with typed objects,
+  daily notes, two-way links, and graph view.
+source_url: https://capacities.io
+category: Partner Apps
+tags:
+  - knowledge-base
+  - personal-knowledge-management
+  - networked-notes
+markdown: |-
+  ## Overview
+
+  Capacities is an object-based personal knowledge base with networked notes.
+
+  ## Features
+
+  - Object-based knowledge organization
+  - Networked notes
+  - Personal knowledge graph
+  - Typed objects
+  - Daily notes
+  - Two-way links
+  - Graph view
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,37 @@
+name: GoVola
+description: Flight offers search app for finding and comparing flight deals for
+  trips. Users can search for flight deals through ChatGPT.
+source_url: https://chatgpt.com/apps/govola/asdk_app_6a228f4108f881919f8331ccad45c385
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Flights
+  - Flight Deals
+  - Comparison
+featured: false
+markdown: >-
+  ## Overview
+
+
+  GoVola is a ChatGPT app that enables users to search for flight deals and
+  compare flight offers for their trips.
+
+
+  ## Features
+
+
+  - Flight deal search
+
+  - Flight offer comparison
+
+  - Flight booking search
+
+  - Deal comparison
+
+
+  ## Pricing
+
+
+  Pricing varies by route and airline. Free to search; paid ticket bookings.
+brand: GoVola
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,30 @@
+name: Here Comes The Guide
+description: Wedding venue discovery platform for finding and comparing wedding
+  venues by region and style.
+source_url: https://chatgpt.com/apps/here-comes-the-guide
+category: Community Apps
+tags:
+  - Wedding
+  - Venues
+  - Event Planning
+featured: false
+markdown: |-
+  ## Overview
+
+  Here Comes The Guide is a wedding venue discovery platform.
+
+  ## Features
+
+  - Find wedding venues
+  - Compare venues by region and style
+  - Wedding venue directory
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Here Comes The Guide
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,30 @@
+name: Plate
+description: Plate is a ChatGPT app for lightweight project management. It
+  tracks tasks and project progress for a small team from chat. Available
+  through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/plate/asdk_app_6a25adb4ed6881919eb1f9f08ce9e53f
+category: Community Apps
+tags:
+  - project-management
+  - lightweight
+  - small-team
+featured: false
+markdown: |-
+  ## Overview
+
+  Plate is a ChatGPT app for lightweight project management.
+
+  ## Features
+
+  - Track tasks and project progress
+  - Small team project management
+  - Project management within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

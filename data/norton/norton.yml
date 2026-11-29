@@ -1,0 +1,33 @@
+name: Norton
+description: Verify scams from web and email. Email and web scam verification
+  through ChatGPT.
+source_url: https://www.norton.com
+category: Partner Apps
+tags:
+  - scam-verification
+  - email-security
+  - web-security
+markdown: >-
+  ## Overview
+
+
+  Norton is an email and web scam verification app integrated with ChatGPT.
+  Users can verify scams from web and email.
+
+
+  ## Features
+
+
+  - Web scam verification
+
+  - Email scam verification
+
+  - Scam detection
+
+
+  ## Pricing
+
+
+  Free to use.
+brand: Norton
+updated_at: 2026-11-29 04:00

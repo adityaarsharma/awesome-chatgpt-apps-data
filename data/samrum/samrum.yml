@@ -1,0 +1,30 @@
+name: SAMRUM
+description: Family personality profile builder for mapping family member
+  personalities and dynamics.
+source_url: https://chatgpt.com/apps/samrum
+category: Community Apps
+tags:
+  - Family
+  - Personality
+  - Profiles
+featured: false
+markdown: |-
+  ## Overview
+
+  SAMRUM is a family personality profile builder.
+
+  ## Features
+
+  - Map family member personalities
+  - Understand family dynamics
+  - Personality profiling
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: SAMRUM
+updated_at: 2026-11-29 04:00

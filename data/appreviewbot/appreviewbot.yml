@@ -1,0 +1,33 @@
+name: AppReviewBot
+description: An app store review insights app that summarizes and surfaces
+  trends from an app's user reviews. It is listed under Analytics and Data in
+  the community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/appreviewbot/asdk_app_694aab17c65081918723e889602e2d0b
+category: Community Apps
+tags:
+  - app reviews
+  - insights
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AppReviewBot is an app store review insights app built on OpenAI's Apps SDK.
+  It summarizes and surfaces trends from an app's user reviews.
+
+
+  ## Features
+
+
+  - Summarize and surface trends from app user reviews
+
+  - Use case: app store review insights
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

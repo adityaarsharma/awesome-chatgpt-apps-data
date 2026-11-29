@@ -1,0 +1,37 @@
+name: Porter Metrics
+description: An ad and sales data reporting app that pulls ad performance and
+  sales figures into a quick report. It is listed under Analytics and Data in
+  the community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/porter-metrics/asdk_app_6a10afd73e7c81919bf3abc516520edc
+category: Community Apps
+tags:
+  - ad reporting
+  - sales data
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Porter Metrics is an ad and sales data reporting app built on OpenAI's Apps
+  SDK. It pulls ad performance and sales figures into a quick report.
+
+
+  ## Features
+
+
+  - Ad performance reporting
+
+  - Sales figures
+
+  - Quick reports
+
+  - Use case: ad and sales data reporting
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

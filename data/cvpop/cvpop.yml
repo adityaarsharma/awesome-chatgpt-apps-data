@@ -1,0 +1,39 @@
+name: CVpop
+description: CV builder for creating and tailoring CVs for specific job roles.
+source_url: https://chatgpt.com/apps/cvpop
+category: Community Apps
+tags:
+  - Resume Builder
+  - CV
+  - Job Search
+featured: false
+markdown: >-
+  ## Overview
+
+
+  CVpop is a CV builder that helps users draft and tailor CVs for specific
+  roles.
+
+
+  ## Features
+
+
+  - Draft and tailor CVs for specific roles
+
+  - Create professional CVs
+
+  - Job application support
+
+
+  ## Pricing
+
+
+  Not specified.
+
+
+  ## Deployment
+
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: CVpop
+updated_at: 2026-11-29 04:00

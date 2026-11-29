@@ -1,0 +1,33 @@
+name: Metaplay SDK Docs
+description: Search Metaplay SDK docs. Enables looking up Metaplay game-backend
+  SDK documentation and references through ChatGPT integration.
+source_url: https://docs.metaplay.io
+category: Dev & Testing Tools
+tags:
+  - Documentation
+  - Game Development
+  - SDK
+markdown: >
+  ## Overview
+
+
+  Metaplay SDK Docs enables searching Metaplay SDK docs, allowing users to look
+  up Metaplay game-backend SDK documentation and references via ChatGPT.
+
+
+  ## Features
+
+
+  - Search Metaplay SDK docs
+
+  - Look up Metaplay game-backend SDK documentation
+
+  - References
+
+
+  ## Pricing
+
+
+  Contact the vendor for pricing details.
+brand: Metaplay
+updated_at: 2026-11-29 04:00

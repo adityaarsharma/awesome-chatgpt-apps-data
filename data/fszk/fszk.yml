@@ -1,0 +1,30 @@
+name: Fszk
+description: Legal help discovery platform for finding legal resources,
+  attorneys, and self-help guidance.
+source_url: https://chatgpt.com/apps/fszk
+category: Community Apps
+tags:
+  - Legal Help
+  - Attorneys
+  - Self-Help
+featured: false
+markdown: |-
+  ## Overview
+
+  Fszk helps users discover legal resources, attorneys, and self-help guidance.
+
+  ## Features
+
+  - Find legal resources
+  - Discover attorneys
+  - Access self-help legal guidance
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Fszk
+updated_at: 2026-11-29 04:00

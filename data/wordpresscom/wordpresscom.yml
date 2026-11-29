@@ -1,0 +1,27 @@
+name: WordPress.com
+description: WordPress site management platform for creating posts and managing
+  your WordPress.com website through ChatGPT.
+source_url: https://chatgpt.com/apps/wordpress-com/asdk_app_6a2b62fd753c8191bcff02ac79b54c6b
+category: Community Apps
+tags:
+  - wordpress
+  - cms
+  - content-management
+  - blogging
+featured: false
+markdown: |-
+  ## Overview
+
+  WordPress.com is a ChatGPT app for building and managing WordPress sites.
+
+  ## Features
+
+  - Post creation
+  - Website management
+  - WordPress.com integration
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: WordPress.com
+updated_at: 2026-11-29 04:01

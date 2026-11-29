@@ -1,0 +1,26 @@
+name: BrightSite
+description: Website builder and editor for creating and updating pages for your
+  website without coding through ChatGPT.
+source_url: https://chatgpt.com/apps/brightsite/asdk_app_69fe16bb7a048191af54574d5986aab2
+category: Community Apps
+tags:
+  - website-builder
+  - no-code
+  - page-editor
+featured: false
+markdown: |-
+  ## Overview
+
+  BrightSite is a ChatGPT app for building and editing websites.
+
+  ## Features
+
+  - Website building
+  - Page editing
+  - No-code website creation
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

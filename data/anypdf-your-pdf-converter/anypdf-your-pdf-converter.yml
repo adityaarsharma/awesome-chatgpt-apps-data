@@ -1,0 +1,26 @@
+name: AnyPDF - Your PDF Converter
+description: "Convert and edit PDFs easily from ChatGPT. Use case: PDF
+  conversion, OCR, and editing. Partner App for PDF conversion tools."
+source_url: https://anypdf.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - PDF
+  - OCR
+featured: false
+markdown: |-
+  ## Overview
+
+  AnyPDF is a ChatGPT app for converting and editing PDFs.
+
+  ## Key Features
+
+  - Convert PDF files between formats
+  - OCR (Optical Character Recognition)
+  - Edit PDF documents
+
+  ## Pricing
+
+  Paid.
+brand: AnyPDF
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,34 @@
+name: PeopleRun AI v.2
+description: An app to build structured AI work packets by turning a task into a
+  clear, structured work packet for AI to execute. It is listed under AI and ML
+  in the community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/peoplerun-ai-v-2/asdk_app_6a14edf3d1148191ae9e60a93c79f8d9
+category: Community Apps
+tags:
+  - AI-Powered
+  - work packets
+featured: false
+markdown: >-
+  ## Overview
+
+
+  PeopleRun AI v.2 is a ChatGPT app built on OpenAI's Apps SDK that builds
+  structured AI work packets by turning a task into a clear, structured work
+  packet for AI to execute.
+
+
+  ## Features
+
+
+  - Turn a task into a clear, structured work packet for AI to execute
+
+  - Use case: structured AI work packets
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

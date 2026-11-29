@@ -1,0 +1,40 @@
+name: Johns Hopkins Careers
+description: Job search platform for finding open roles across Johns Hopkins
+  University and Health System.
+source_url: https://chatgpt.com/apps/johns-hopkins-careers
+category: Partner Apps
+tags:
+  - Healthcare
+  - Education
+  - Job Search
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Johns Hopkins Careers is a job search platform for finding open roles at Johns
+  Hopkins University and Health System.
+
+
+  ## Features
+
+
+  - Search open roles at Johns Hopkins
+
+  - Browse University and Health System positions
+
+  - Explore career opportunities
+
+
+  ## Pricing
+
+
+  Free.
+
+
+  ## Deployment
+
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Johns Hopkins
+updated_at: 2026-11-29 04:00

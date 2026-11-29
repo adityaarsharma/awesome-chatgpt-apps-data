@@ -1,0 +1,30 @@
+name: robin
+description: robin is a ChatGPT app for finding your next home. It searches
+  property listings to find a home that fits your criteria. Available through
+  the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/robin/asdk_app_69440fd8462c8191a40e145c724ce509
+category: Community Apps
+tags:
+  - real-estate
+  - home-search
+  - property-listings
+featured: false
+markdown: |-
+  ## Overview
+
+  robin is a ChatGPT app for finding your next home.
+
+  ## Features
+
+  - Search property listings
+  - Find a home that fits your criteria
+  - Home search within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

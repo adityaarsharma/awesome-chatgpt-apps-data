@@ -1,0 +1,26 @@
+name: Webflow
+description: Website management platform for updating and managing Webflow site
+  content and pages through ChatGPT.
+source_url: https://chatgpt.com/apps/webflow/asdk_app_6a0783a98c4c8191841404d786d4a4b9
+category: Community Apps
+tags:
+  - website-management
+  - cms
+  - content-management
+featured: false
+markdown: |-
+  ## Overview
+
+  Webflow is a ChatGPT app for managing Webflow sites.
+
+  ## Features
+
+  - Site content management
+  - Page management
+  - Webflow integration
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: Webflow
+updated_at: 2026-11-29 04:00

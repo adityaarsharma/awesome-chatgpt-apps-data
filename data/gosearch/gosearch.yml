@@ -1,0 +1,29 @@
+name: GoSearch
+description: GoSearch is a ChatGPT app to search company knowledge across apps.
+  It searches across your company's connected apps to find documents and
+  answers.
+source_url: https://chatgpt.com/apps/gosearch/asdk_app_6a0cd408b54081919ff287c7eccdccfe
+category: Partner Apps
+tags:
+  - enterprise-search
+  - knowledge-search
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  GoSearch is a ChatGPT app for searching company knowledge across apps.
+
+  ## Features
+
+  - Cross-app company knowledge search
+  - Document finding
+  - Answer retrieval
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

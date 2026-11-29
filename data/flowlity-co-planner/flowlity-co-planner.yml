@@ -1,0 +1,40 @@
+name: Flowlity Co-planner
+description: A supply-chain planning data query app that enables asking
+  questions about demand forecasts and inventory across a supply chain. It is
+  listed under Analytics and Data in the community ChatGPT apps directory.
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+source_url: https://chatgpt.com/apps/flowlity-co-planner/asdk_app_69de79ad66fc8191b9ada28b0dbbe2be
+category: Partner Apps
+tags:
+  - supply chain
+  - demand forecasting
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Flowlity Co-planner is a supply-chain planning data query app built on
+  OpenAI's Apps SDK. It enables asking questions about demand forecasts and
+  inventory across a supply chain.
+
+
+  ## Features
+
+
+  - Query supply-chain planning data
+
+  - Demand forecasts
+
+  - Inventory
+
+  - Use case: supply chain planning
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Flowlity
+updated_at: 2026-11-29 04:00

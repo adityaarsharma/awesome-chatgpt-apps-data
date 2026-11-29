@@ -1,0 +1,26 @@
+name: Rolf Automobile Showroom
+description: Dealership inventory browser for finding available cars from the
+  Rolf Autohaus dealership inventory.
+source_url: https://chatgpt.com/apps/rolf-autohaus-showroom
+category: Community Apps
+tags:
+  - automotive
+  - dealership
+  - inventory
+featured: false
+markdown: |-
+  ## Overview
+
+  Rolf Automobile Showroom is a ChatGPT app for browsing dealership inventory.
+
+  ## Features
+
+  - Dealership inventory browsing
+  - Available car listings
+  - Vehicle search
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: Rolf Autohaus
+updated_at: 2026-11-29 04:00

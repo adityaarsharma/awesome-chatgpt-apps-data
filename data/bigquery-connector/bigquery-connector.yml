@@ -1,0 +1,29 @@
+name: BigQuery Connector
+description: OpenAI Connector for querying and managing BigQuery datasets and
+  jobs. Lets ChatGPT run SQL against a BigQuery dataset and summarize the
+  results.
+source_url: https://chatgpt.com/apps/bigquery/connector_7c3f2c8cdbf64bb0b183ff52f527a06e
+category: Partner Apps
+tags:
+  - connector
+  - bigquery
+  - sql
+  - data-warehouse
+featured: false
+markdown: |-
+  ## Overview
+
+  BigQuery Connector is a first-party OpenAI Connector for BigQuery data access.
+
+  ## Features
+
+  - BigQuery dataset querying
+  - BigQuery job management
+  - SQL execution against BigQuery
+  - Result summarization
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: OpenAI
+updated_at: 2026-11-29 04:00

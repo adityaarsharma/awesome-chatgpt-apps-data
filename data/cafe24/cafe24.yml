@@ -1,0 +1,27 @@
+name: Cafe24
+description: Korean ecommerce platform with storefront tooling for searching,
+  exploring, and shopping.
+source_url: https://www.cafe24.com
+category: Partner Apps
+tags:
+  - ecommerce
+  - korean
+  - storefront
+  - online-store
+featured: false
+markdown: |-
+  ## Overview
+
+  Cafe24 is a Korean ecommerce platform with storefront tooling.
+
+  ## Features
+
+  - Ecommerce platform
+  - Storefront tooling
+  - Online shopping
+
+  ## Pricing
+
+  Paid service.
+brand: Cafe24
+updated_at: 2026-11-29 04:00

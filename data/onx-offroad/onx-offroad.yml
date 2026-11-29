@@ -1,0 +1,30 @@
+name: onX Offroad
+description: An app for finding offroad trails. Helps users discover and
+  navigate offroad trails for 4x4, ATV, and overlanding activities.
+source_url: https://www.onxmaps.com/offroad/app
+category: Community Apps
+tags:
+  - offroad
+  - trail-navigation
+  - atv
+  - overlanding
+  - paid
+featured: false
+markdown: |-
+  ## Overview
+
+  onX Offroad is an app for discovering and navigating offroad trails.
+
+  ## Features
+
+  - Discover offroad trails
+  - Navigate trails for 4x4, ATV, and overlanding
+  - Trail maps and information
+
+  ## Pricing
+
+  Paid - subscription required for full access.
+brand: onXmaps
+brand_logo_url: https://www.onxmaps.com/favicon.ico
+images: []
+updated_at: 2026-11-29 04:00

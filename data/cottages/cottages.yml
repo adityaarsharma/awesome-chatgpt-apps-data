@@ -1,0 +1,28 @@
+name: Cottages
+description: Cottages is a platform for discovering UK holiday cottages. The
+  platform is available at cottages.com.
+source_url: https://www.cottages.com
+category: Partner Apps
+tags:
+  - holiday-rentals
+  - uk
+  - cottages
+featured: false
+markdown: |-
+  ## Overview
+
+  Cottages is a platform for discovering UK holiday cottages.
+
+  ## Features
+
+  - UK holiday cottage rentals
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based SaaS platform.
+brand: Cottages
+updated_at: 2026-11-29 04:00

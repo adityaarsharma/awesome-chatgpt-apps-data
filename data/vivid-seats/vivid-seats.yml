@@ -1,0 +1,28 @@
+name: Vivid Seats
+description: A platform for shopping tickets to live events. Live event ticket marketplace.
+source_url: https://www.vividseats.com
+category: Community Apps
+tags:
+  - event-tickets
+  - live-events
+  - ticket-marketplace
+  - paid
+featured: false
+markdown: |-
+  ## Overview
+
+  Vivid Seats is a platform for shopping tickets to live events.
+
+  ## Features
+
+  - Shop tickets to live events
+  - Live event ticket marketplace
+  - Concert, sports, and theater tickets
+
+  ## Pricing
+
+  Paid - ticket prices vary by event.
+brand: Vivid Seats
+brand_logo_url: https://www.vividseats.com/favicon.ico
+images: []
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,25 @@
+name: Dospay
+description: Escrow and payment management app for ChatGPT. Lets users set up an
+  escrow and manage payments between buyer and seller.
+source_url: https://chatgpt.com/apps/dospay/asdk_app_6a05a265b0388191ba4b99597b2faa84
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Escrow
+  - Payments
+featured: false
+markdown: |-
+  ## Overview
+
+  Dospay is a ChatGPT app for escrow and payment management.
+
+  ## Features
+
+  - Set up escrow
+  - Manage payments between buyer and seller
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

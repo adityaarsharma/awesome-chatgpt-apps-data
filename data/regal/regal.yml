@@ -1,0 +1,26 @@
+name: Regal
+description: "Find Regal theatres and shows from ChatGPT. Use case: Regal
+  Cinemas showtime and ticket lookup. Partner App for movie theaters."
+source_url: https://www.regmovies.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Movies
+  - Theaters
+  - Entertainment
+featured: false
+markdown: |-
+  ## Overview
+
+  Regal is a ChatGPT app for finding Regal theatres and shows.
+
+  ## Key Features
+
+  - Regal Cinemas showtime lookup
+  - Ticket lookup
+
+  ## Pricing
+
+  Free.
+brand: Regal
+updated_at: 2026-11-29 04:00

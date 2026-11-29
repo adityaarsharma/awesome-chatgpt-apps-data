@@ -1,0 +1,30 @@
+name: uhomes.com
+description: uhomes.com is a ChatGPT app for student housing rentals. It
+  searches student housing and accommodation near your university. Available
+  through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/uhomes-com/asdk_app_69ccc0f4b2988191ae44deba4f1a41a9
+category: Community Apps
+tags:
+  - student-housing
+  - rental
+  - university-accommodation
+featured: false
+markdown: |-
+  ## Overview
+
+  uhomes.com is a ChatGPT app for student housing rentals.
+
+  ## Features
+
+  - Search student housing
+  - Search accommodation near your university
+  - Student housing within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

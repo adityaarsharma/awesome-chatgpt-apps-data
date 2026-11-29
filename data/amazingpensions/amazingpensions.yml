@@ -1,0 +1,25 @@
+name: AmazingPensions
+description: Pension projection calculator app for ChatGPT. Helps estimate
+  retirement savings and pension growth.
+source_url: https://chatgpt.com/apps/amazingpensions
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Pension
+  - Retirement
+featured: false
+markdown: |-
+  ## Overview
+
+  AmazingPensions is a ChatGPT app for pension projection calculations.
+
+  ## Features
+
+  - Estimate retirement savings
+  - Calculate pension growth
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

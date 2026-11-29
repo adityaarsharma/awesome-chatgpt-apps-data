@@ -1,0 +1,27 @@
+name: Khan Academy
+description: "Create K-12 math exercises from ChatGPT. Use case: K-12 practice
+  problem generation and learning. Partner App for K-12 education."
+source_url: https://www.khanacademy.org
+category: Partner Apps
+tags:
+  - Partner Apps
+  - K-12
+  - Math
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  Khan Academy is a ChatGPT app for creating K-12 math exercises.
+
+  ## Key Features
+
+  - K-12 practice problem generation
+  - Math learning
+  - Exercise creation
+
+  ## Pricing
+
+  Free.
+brand: Khan Academy
+updated_at: 2026-11-29 04:00

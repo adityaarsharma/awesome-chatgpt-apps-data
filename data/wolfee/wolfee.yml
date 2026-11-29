@@ -1,0 +1,27 @@
+name: Wolfee
+description: Meeting assistant inside ChatGPT for capturing and reviewing
+  meeting notes and action items.
+source_url: https://chatgpt.com/apps/wolfee/asdk_app_6a187f5bcacc819183df0b79957b8c0c
+category: Community Apps
+tags:
+  - meeting-assistant
+  - notes
+  - action-items
+  - chatgpt
+featured: false
+markdown: |-
+  ## Overview
+
+  Wolfee is a ChatGPT app for meeting assistance.
+
+  ## Features
+
+  - Meeting notes capture
+  - Action item review
+  - Meeting assistance
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:01

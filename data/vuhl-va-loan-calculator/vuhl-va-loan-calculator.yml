@@ -1,0 +1,26 @@
+name: VUHL VA Loan Calculator
+description: VA loan payment estimator app for ChatGPT. Lets users estimate VA
+  loan monthly payments for veterans.
+source_url: https://chatgpt.com/apps/vuhl-va-loan-calculator
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - VA Loan
+  - Mortgage Calculator
+  - Veterans
+featured: false
+markdown: |-
+  ## Overview
+
+  VUHL VA Loan Calculator is a ChatGPT app for VA loan payment estimation.
+
+  ## Features
+
+  - Estimate VA loan monthly payments
+  - For veterans
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

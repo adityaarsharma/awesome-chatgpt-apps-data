@@ -1,0 +1,26 @@
+name: Carparts.com
+description: Replacement auto parts retailer for finding compatible parts and
+  accessories by vehicle make, model, and year.
+source_url: https://www.carparts.com
+category: Partner Apps
+tags:
+  - automotive
+  - auto-parts
+  - retailer
+featured: false
+markdown: |-
+  ## Overview
+
+  Carparts.com is an online retailer for replacement auto parts and accessories.
+
+  ## Features
+
+  - Auto parts lookup by vehicle
+  - Compatible parts and accessories
+  - Replacement parts shopping
+
+  ## Pricing
+
+  Paid parts and accessories.
+brand: Carparts.com
+updated_at: 2026-11-29 04:00

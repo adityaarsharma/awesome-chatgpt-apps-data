@@ -1,0 +1,32 @@
+name: Seismic
+description: Connector for Seismic sales enablement. Enables pulling sales
+  enablement content and assets from Seismic into ChatGPT through ChatGPT
+  integration.
+source_url: https://chatgpt.com/apps/seismic/asdk_app_69dd1d0f73b48191ac4fadf206ad9aed
+category: Partner Apps
+tags:
+  - Sales Enablement
+  - AI-Powered
+  - Content
+markdown: >
+  ## Overview
+
+
+  Seismic provides a connector for Seismic sales enablement, enabling users to
+  pull sales enablement content and assets from Seismic into ChatGPT.
+
+
+  ## Features
+
+
+  - Pull sales enablement content and assets
+
+  - Integrated as a ChatGPT app connector
+
+
+  ## Pricing
+
+
+  Contact the vendor for pricing details.
+brand: Seismic
+updated_at: 2026-11-29 04:00

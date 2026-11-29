@@ -1,0 +1,33 @@
+name: SciSpace
+description: SciSpace is a platform for getting help with research tasks,
+  including paper reading, summarization, and writing assistance. The platform
+  is available at typeset.io.
+source_url: https://typeset.io
+category: Partner Apps
+tags:
+  - research-assistance
+  - paper-reading
+  - summarization
+  - academic-writing
+featured: false
+markdown: |-
+  ## Overview
+
+  SciSpace is a platform for getting help with research tasks.
+
+  ## Features
+
+  - Paper reading
+  - Summarization
+  - Writing assistance
+  - Research task help
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based SaaS platform.
+brand: SciSpace
+updated_at: 2026-11-29 04:00

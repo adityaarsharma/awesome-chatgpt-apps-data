@@ -1,0 +1,33 @@
+name: Nash Agent
+description: AI shopping agent. Have an AI agent find and compare products to
+  buy through ChatGPT.
+source_url: https://chatgpt.com/apps/nash-agent/asdk_app_6a2063ffb22081918743651721172c6a
+category: Partner Apps
+tags:
+  - ai-shopping-agent
+  - product-comparison
+  - shopping
+markdown: >-
+  ## Overview
+
+
+  Nash Agent is an AI shopping agent app integrated with ChatGPT. Users can have
+  an AI agent find and compare products to buy.
+
+
+  ## Features
+
+
+  - AI agent finds products
+
+  - Compare products
+
+  - Shopping assistance
+
+
+  ## Pricing
+
+
+  Free to use.
+brand: Nash
+updated_at: 2026-11-29 04:00

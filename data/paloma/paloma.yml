@@ -1,0 +1,29 @@
+name: Paloma
+description: A ChatGPT app for event venue discovery. Find venues for weddings,
+  parties, or corporate events by city and capacity.
+source_url: https://chatgpt.com/apps/paloma
+category: Community Apps
+tags:
+  - event-venues
+  - venue-discovery
+  - wedding-venues
+  - corporate-events
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  Paloma is a ChatGPT app for event venue discovery.
+
+  ## Features
+
+  - Find event venues
+  - Search by city and capacity
+  - Wedding, party, and corporate event venues
+
+  ## Pricing
+
+  Free to use as a ChatGPT app.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

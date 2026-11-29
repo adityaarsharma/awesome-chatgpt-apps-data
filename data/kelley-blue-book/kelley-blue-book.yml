@@ -1,0 +1,37 @@
+name: Kelley Blue Book
+description: Trusted source for car valuations and pricing. Users can get
+  trade-in, private-party, and Fair Purchase Price values for new and used
+  vehicles.
+source_url: https://www.kbb.com
+category: Partner Apps
+tags:
+  - automotive
+  - vehicle-valuation
+  - pricing
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Kelley Blue Book is a trusted source for car valuations and pricing
+  information.
+
+
+  ## Features
+
+
+  - Car valuations
+
+  - Trade-in values
+
+  - Private-party pricing
+
+  - Fair Purchase Price values
+
+
+  ## Pricing
+
+
+  Free browsing.
+brand: Kelley Blue Book
+updated_at: 2026-11-29 04:00

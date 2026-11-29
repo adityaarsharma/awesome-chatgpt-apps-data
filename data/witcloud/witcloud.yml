@@ -1,0 +1,35 @@
+name: WitCloud
+description: A business data chat app that enables asking questions about
+  business data in natural language. It is listed under Analytics and Data in
+  the community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/witcloud/asdk_app_6a202fec83d08191a190caf5d024e893
+category: Community Apps
+tags:
+  - business data
+  - natural language
+featured: false
+markdown: >-
+  ## Overview
+
+
+  WitCloud is a business data chat app built on OpenAI's Apps SDK. It enables
+  asking questions about business data in natural language.
+
+
+  ## Features
+
+
+  - Ask questions about business data
+
+  - Natural language queries
+
+  - Use case: business data chat
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:01

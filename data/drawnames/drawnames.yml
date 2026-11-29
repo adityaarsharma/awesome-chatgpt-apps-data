@@ -1,0 +1,30 @@
+name: drawnames
+description: Secret Santa gift exchange organizer for setting up Secret Santa
+  groups and randomly assigning gift recipients.
+source_url: https://chatgpt.com/apps/drawnames/asdk_app_69661979dc548191869b05129a3bbfe9
+category: Community Apps
+tags:
+  - Gift Exchange
+  - Secret Santa
+  - Holiday
+featured: false
+markdown: |-
+  ## Overview
+
+  drawnames is a Secret Santa gift exchange organizer.
+
+  ## Features
+
+  - Set up Secret Santa groups
+  - Randomly assign gift recipients
+  - Gift exchange organization
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: drawnames
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,28 @@
+name: Cheat-Database
+description: "Cheats and tricks for PC and video games from ChatGPT. Use case:
+  Looking up cheat codes and walkthroughs across game titles. Community App for
+  game cheats."
+source_url: https://chatgpt.com/apps/cheat-database
+category: Community Apps
+tags:
+  - Community Apps
+  - Game Cheats
+  - Walkthroughs
+  - Entertainment
+featured: false
+markdown: |-
+  ## Overview
+
+  Cheat-Database is a ChatGPT app for cheats and tricks for PC and video games.
+
+  ## Key Features
+
+  - Look up cheat codes
+  - Walkthroughs
+  - Game titles
+
+  ## Pricing
+
+  Free.
+brand: Cheat-Database
+updated_at: 2026-11-29 04:00

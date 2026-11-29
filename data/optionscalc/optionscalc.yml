@@ -1,0 +1,25 @@
+name: OptionsCalc
+description: Options strategy builder app for ChatGPT. Lets users construct
+  multi-leg option strategies and visualize payoff diagrams.
+source_url: https://chatgpt.com/apps/optionscalc
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Options Strategy
+  - Payoff Diagrams
+featured: false
+markdown: |-
+  ## Overview
+
+  OptionsCalc is a ChatGPT app for options strategy building.
+
+  ## Features
+
+  - Construct multi-leg option strategies
+  - Visualize payoff diagrams
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

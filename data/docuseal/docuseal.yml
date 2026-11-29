@@ -1,0 +1,28 @@
+name: DocuSeal
+description: "E-signature workflow management from ChatGPT. Use case: Sending
+  and tracking documents for digital signature with template support. Partner
+  App for e-signatures."
+source_url: https://www.docuseal.co
+category: Partner Apps
+tags:
+  - Partner Apps
+  - E-Signature
+  - Document Management
+featured: false
+markdown: |-
+  ## Overview
+
+  DocuSeal is a ChatGPT app for e-signature workflow management.
+
+  ## Key Features
+
+  - E-signature workflow management
+  - Send documents for digital signature
+  - Track document signature status
+  - Template support
+
+  ## Pricing
+
+  Freemium (free tier available, paid for advanced features).
+brand: DocuSeal
+updated_at: 2026-11-29 04:00

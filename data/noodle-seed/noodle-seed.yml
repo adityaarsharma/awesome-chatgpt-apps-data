@@ -1,0 +1,35 @@
+name: Noodle Seed
+description: MCP application monitor. Enables tracking health and usage of your
+  MCP servers from one dashboard through ChatGPT integration.
+source_url: https://chatgpt.com/apps/noodle-seed
+category: Dev & Testing Tools
+tags:
+  - MCP
+  - Monitoring
+  - AI-Powered
+markdown: >
+  ## Overview
+
+
+  Noodle Seed is an MCP application monitor that enables tracking health and
+  usage of your MCP servers from one dashboard via ChatGPT.
+
+
+  ## Features
+
+
+  - MCP application monitor
+
+  - Track health and usage of MCP servers
+
+  - One dashboard
+
+  - Integrated as a ChatGPT app connector
+
+
+  ## Pricing
+
+
+  Contact the vendor for pricing details.
+brand: Noodle Seed
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,37 @@
+name: Hyatt
+description: Hotels and resorts app for finding hotels and resorts. Users can
+  search for Hyatt hotel bookings and manage loyalty through ChatGPT.
+source_url: https://www.hyatt.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Hotels
+  - Hyatt
+  - Loyalty
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Hyatt is a ChatGPT app that enables users to find hotels and resorts and
+  manage Hyatt loyalty.
+
+
+  ## Features
+
+
+  - Hyatt hotel search
+
+  - Hotel booking
+
+  - Resort booking
+
+  - Loyalty program management
+
+
+  ## Pricing
+
+
+  Pricing varies by property and dates. Free to search; paid bookings.
+brand: Hyatt
+updated_at: 2026-11-29 04:00

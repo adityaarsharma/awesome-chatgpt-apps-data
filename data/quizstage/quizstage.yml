@@ -1,0 +1,26 @@
+name: QuizStage
+description: "Edit quiz shows from ChatGPT. Use case: Build and edit interactive
+  quiz show experiences. Community App for quiz shows."
+source_url: https://chatgpt.com/apps/quizstage
+category: Community Apps
+tags:
+  - Community Apps
+  - Quiz Shows
+  - Entertainment
+featured: false
+markdown: |-
+  ## Overview
+
+  QuizStage is a ChatGPT app for editing quiz shows.
+
+  ## Key Features
+
+  - Build quiz shows
+  - Edit quiz shows
+  - Interactive quiz experiences
+
+  ## Pricing
+
+  Free.
+brand: QuizStage
+updated_at: 2026-11-29 04:00

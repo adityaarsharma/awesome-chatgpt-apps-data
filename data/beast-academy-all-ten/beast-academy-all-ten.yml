@@ -1,0 +1,27 @@
+name: Beast Academy - All Ten
+description: "Daily math puzzle from Beast Academy from ChatGPT. Use case:
+  Practicing the All-Ten number puzzle for math intuition. Community App for
+  math practice."
+source_url: https://chatgpt.com/apps/beast-academy-all-ten
+category: Community Apps
+tags:
+  - Community Apps
+  - Math
+  - Puzzle
+featured: false
+markdown: |-
+  ## Overview
+
+  Beast Academy - All Ten is a ChatGPT app for daily math puzzles.
+
+  ## Key Features
+
+  - Daily math puzzle
+  - All-Ten number puzzle
+  - Math intuition practice
+
+  ## Pricing
+
+  Free.
+brand: Beast Academy
+updated_at: 2026-11-29 04:00

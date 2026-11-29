@@ -1,0 +1,37 @@
+name: Talonic
+description: A data extraction and document Q&A app that extracts structured
+  data from documents and enables asking questions about them. It is listed
+  under Analytics and Data in the community ChatGPT apps directory. Pricing is
+  determined by the service provider and is not specified in the directory
+  listing.
+source_url: https://chatgpt.com/apps/talonic/asdk_app_6a2050b4a4288191a5773ec014900068
+category: Community Apps
+tags:
+  - data extraction
+  - document Q&A
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Talonic is a data extraction and document Q&A app built on OpenAI's Apps SDK.
+  It extracts structured data from documents and enables asking questions about
+  them.
+
+
+  ## Features
+
+
+  - Extract structured data from documents
+
+  - Document Q&A
+
+  - Use case: data extraction
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

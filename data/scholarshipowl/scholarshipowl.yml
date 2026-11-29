@@ -1,0 +1,28 @@
+name: ScholarshipOwl
+description: "Scholarship search and application from ChatGPT. Use case: Find
+  and apply to college scholarships matching your profile. Community App for
+  scholarships."
+source_url: https://chatgpt.com/apps/scholarshipowl
+category: Community Apps
+tags:
+  - Community Apps
+  - Scholarships
+  - College
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  ScholarshipOwl is a ChatGPT app for scholarship search and application.
+
+  ## Key Features
+
+  - Find college scholarships
+  - Apply to scholarships
+  - Profile matching
+
+  ## Pricing
+
+  Free.
+brand: ScholarshipOwl
+updated_at: 2026-11-29 04:00

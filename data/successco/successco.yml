@@ -1,0 +1,29 @@
+name: Success.co
+description: Success.co is a ChatGPT app for EOS implementation. It runs an
+  EOS-based business operating system with scorecards and rocks. Available
+  through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/success-co
+category: Community Apps
+tags:
+  - EOS
+  - business-operating-system
+featured: false
+markdown: |-
+  ## Overview
+
+  Success.co is a ChatGPT app for EOS implementation platform.
+
+  ## Features
+
+  - Run EOS-based business operating system
+  - Scorecards and rocks
+  - EOS implementation within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

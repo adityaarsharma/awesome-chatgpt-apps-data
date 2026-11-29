@@ -1,0 +1,25 @@
+name: La Centrale
+description: French car marketplace for searching and finding vehicles for sale in France.
+source_url: https://www.lacentrale.fr
+category: Partner Apps
+tags:
+  - automotive
+  - marketplace
+  - france
+featured: false
+markdown: |-
+  ## Overview
+
+  La Centrale is a French car marketplace for vehicle search.
+
+  ## Features
+
+  - French car marketplace search
+  - Vehicle listings
+  - Car buying and selling
+
+  ## Pricing
+
+  Free to browse; paid listings for dealers.
+brand: La Centrale
+updated_at: 2026-11-29 04:00

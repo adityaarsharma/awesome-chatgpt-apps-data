@@ -1,0 +1,25 @@
+name: Intelligo
+description: Due diligence and background analysis app for ChatGPT. Lets users
+  run due-diligence research on a person or company before a deal.
+source_url: https://chatgpt.com/apps/intelligo/asdk_app_6a29789ca628819184deddfa6379f8c6
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Due Diligence
+  - Background Analysis
+featured: false
+markdown: |-
+  ## Overview
+
+  Intelligo is a ChatGPT app for due diligence and background analysis.
+
+  ## Features
+
+  - Run due-diligence research
+  - Background analysis on person or company
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

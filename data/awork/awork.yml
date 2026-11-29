@@ -1,0 +1,29 @@
+name: awork
+description: awork is project management for agencies, available as a ChatGPT
+  app. It tracks agency projects, tasks, and time entries from chat. Available
+  through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/awork/asdk_app_6a282ceae17c81918e70b24363651eb3
+category: Community Apps
+tags:
+  - project-management
+  - agency
+  - time-tracking
+featured: false
+markdown: |-
+  ## Overview
+
+  awork is a ChatGPT app for agency project management.
+
+  ## Features
+
+  - Track agency projects, tasks, and time entries
+  - Project management within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

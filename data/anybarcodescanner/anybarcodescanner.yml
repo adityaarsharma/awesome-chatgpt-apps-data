@@ -1,0 +1,33 @@
+name: AnyBarcodeScanner
+description: A ChatGPT app to scan and discuss product barcodes, looking up
+  product info from a scanned UPC or EAN code. Built on the OpenAI Apps SDK.
+  Free to use within ChatGPT; no separate pricing listed.
+source_url: https://chatgpt.com/apps/anybarcodescanner
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  AnyBarcodeScanner is a ChatGPT app for scanning product barcodes and looking
+  up product information from UPC or EAN codes.
+
+
+  ## Features
+
+
+  - Scan product barcodes
+
+  - Look up product info from UPC or EAN codes
+
+  - Discuss scanned products within ChatGPT
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

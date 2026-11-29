@@ -1,0 +1,29 @@
+name: Alpaca
+description: Developer-first API for stock, options, and crypto trading app for
+  ChatGPT. Supports algorithmic trading, multi-leg options strategies, and
+  embedded investing for fintech apps.
+source_url: https://alpaca.markets
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Trading
+  - Stocks
+  - Crypto
+featured: false
+markdown: |-
+  ## Overview
+
+  Alpaca is a developer-first API for stock, options, and crypto trading.
+
+  ## Features
+
+  - Algorithmic trading
+  - Multi-leg options strategies
+  - Embedded investing for fintech apps
+  - Stock, options, and crypto trading
+
+  ## Pricing
+
+  Pricing details are available on the website.
+updated_at: 2026-11-29 04:00

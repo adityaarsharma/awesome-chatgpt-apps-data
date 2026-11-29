@@ -1,0 +1,36 @@
+name: MotherDuck
+description: A serverless DuckDB analytics app that provides fast analytical
+  workloads by getting answers from data. It is listed under Analytics and Data
+  in the community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://motherduck.com
+category: Partner Apps
+tags:
+  - DuckDB
+  - serverless analytics
+featured: false
+markdown: >-
+  ## Overview
+
+
+  MotherDuck is a serverless DuckDB analytics app built on OpenAI's Apps SDK. It
+  provides fast analytical workloads by getting answers from data.
+
+
+  ## Features
+
+
+  - Serverless DuckDB queries
+
+  - Fast analytical workloads
+
+  - Use case: serverless analytics
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: MotherDuck
+updated_at: 2026-11-29 04:00

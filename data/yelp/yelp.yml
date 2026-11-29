@@ -1,0 +1,31 @@
+name: Yelp
+description: Local business reviews and reservations platform for finding and
+  reserving restaurants, services, and local businesses.
+source_url: https://www.yelp.com
+category: Partner Apps
+tags:
+  - Local Business
+  - Reviews
+  - Restaurant
+featured: false
+markdown: |-
+  ## Overview
+
+  Yelp is a local business reviews and reservations platform.
+
+  ## Features
+
+  - Find local businesses
+  - Read business reviews
+  - Make reservations
+  - Local service discovery
+
+  ## Pricing
+
+  Free to browse.
+
+  ## Deployment
+
+  Cloud-hosted web platform.
+brand: Yelp
+updated_at: 2026-11-29 04:01

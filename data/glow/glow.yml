@@ -1,0 +1,29 @@
+name: Glow
+description: Platform for finding meaningful connections based on values and interests.
+source_url: https://chatgpt.com/apps/glow
+category: Community Apps
+tags:
+  - Dating
+  - Connections
+  - Relationships
+featured: false
+markdown: |-
+  ## Overview
+
+  Glow is a platform for finding meaningful connections.
+
+  ## Features
+
+  - Discover compatible matches
+  - Match based on values and interests
+  - Connection finding
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Glow
+updated_at: 2026-11-29 04:00

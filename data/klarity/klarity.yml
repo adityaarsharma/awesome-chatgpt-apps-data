@@ -1,0 +1,36 @@
+name: Klarity
+description: A business process mapping and analysis app that enables exploring
+  an organization's processes. It is listed under Analytics and Data in the
+  community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://www.tryklarity.com
+category: Partner Apps
+tags:
+  - business processes
+  - process mapping
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Klarity is a business process mapping and analysis app built on OpenAI's Apps
+  SDK. It enables exploring an organization's processes.
+
+
+  ## Features
+
+
+  - Map business processes
+
+  - Analyze processes
+
+  - Use case: business process analysis
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Klarity
+updated_at: 2026-11-29 04:00

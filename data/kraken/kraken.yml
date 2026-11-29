@@ -1,0 +1,25 @@
+name: Kraken
+description: Find news about crypto assets app for ChatGPT. Provides crypto news
+  and asset information.
+source_url: https://www.kraken.com
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Crypto News
+  - Crypto Assets
+featured: false
+markdown: |-
+  ## Overview
+
+  Kraken is a ChatGPT app for finding news about crypto assets.
+
+  ## Features
+
+  - Crypto news
+  - Asset information
+
+  ## Pricing
+
+  Pricing details are available on the website.
+updated_at: 2026-11-29 04:00

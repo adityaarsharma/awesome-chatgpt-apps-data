@@ -1,0 +1,29 @@
+name: DraftKings
+description: "Sports betting, fantasy sports, and odds from ChatGPT. Use case:
+  Tracking lines, fantasy lineups, and game-day odds across sports. Partner App
+  for sports betting."
+source_url: https://www.draftkings.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Sports Betting
+  - Fantasy Sports
+  - Entertainment
+featured: false
+markdown: |-
+  ## Overview
+
+  DraftKings is a ChatGPT app for sports betting, fantasy sports, and odds.
+
+  ## Key Features
+
+  - Track lines
+  - Fantasy lineups
+  - Game-day odds
+  - Sports betting
+
+  ## Pricing
+
+  Paid (real money betting).
+brand: DraftKings
+updated_at: 2026-11-29 04:00

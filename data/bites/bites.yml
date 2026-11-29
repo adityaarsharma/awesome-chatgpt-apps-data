@@ -1,0 +1,26 @@
+name: Bites
+description: "Discover and order food from ChatGPT. Use case: Local food
+  discovery and ordering. Partner App for food discovery."
+source_url: https://bites.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Food
+  - Ordering
+  - Entertainment
+featured: false
+markdown: |-
+  ## Overview
+
+  Bites is a ChatGPT app for discovering and ordering food.
+
+  ## Key Features
+
+  - Local food discovery
+  - Food ordering
+
+  ## Pricing
+
+  Free.
+brand: Bites
+updated_at: 2026-11-29 04:00

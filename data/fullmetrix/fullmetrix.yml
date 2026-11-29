@@ -1,0 +1,37 @@
+name: Fullmetrix
+description: An e-commerce sales analytics app that analyzes an online store's
+  sales, revenue, and order trends. It is listed under Analytics and Data in the
+  community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/fullmetrix/asdk_app_6a21d9628cac8191bfe79ebbbf898379
+category: Community Apps
+tags:
+  - ecommerce analytics
+  - sales
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Fullmetrix is an e-commerce sales analytics app built on OpenAI's Apps SDK. It
+  analyzes an online store's sales, revenue, and order trends.
+
+
+  ## Features
+
+
+  - Analyze online store sales
+
+  - Revenue trends
+
+  - Order trends
+
+  - Use case: ecommerce sales analytics
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,30 @@
+name: GREI
+description: GREI is a ChatGPT app for global property insights. It pulls global
+  real estate market data and property insights. Available through the ChatGPT
+  apps platform.
+source_url: https://chatgpt.com/apps/grei
+category: Community Apps
+tags:
+  - real-estate
+  - global-property-data
+  - market-insights
+featured: false
+markdown: |-
+  ## Overview
+
+  GREI is a ChatGPT app for global property insights.
+
+  ## Features
+
+  - Pull global real estate market data
+  - Property insights
+  - Global real estate intelligence within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

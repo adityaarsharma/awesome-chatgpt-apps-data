@@ -1,0 +1,30 @@
+name: Myo
+description: Platform for browsing and booking Myo services. Enables users to
+  find and book local Myo service appointments.
+source_url: https://chatgpt.com/apps/myo/asdk_app_6a1dd633cd4881918a235601689f8048
+category: Community Apps
+tags:
+  - Booking
+  - Services
+  - Local
+featured: false
+markdown: |-
+  ## Overview
+
+  Myo is a platform for browsing and booking Myo services.
+
+  ## Features
+
+  - Find local Myo services
+  - Book Myo service appointments
+  - Service browsing
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Myo
+updated_at: 2026-11-29 04:00

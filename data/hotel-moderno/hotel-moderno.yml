@@ -1,0 +1,38 @@
+name: Hotel Moderno
+description: Hotel info and direct bookings app for browsing room availability
+  and reserving stays at Hotel Moderno. Users can find and book accommodations
+  at this hotel through ChatGPT.
+source_url: https://chatgpt.com/apps/hotel-moderno
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Hotels
+  - Direct Booking
+  - Room Availability
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Hotel Moderno is a ChatGPT app that enables users to browse room availability
+  and reserve stays at Hotel Moderno.
+
+
+  ## Features
+
+
+  - Hotel information
+
+  - Room availability browsing
+
+  - Direct hotel booking
+
+  - Hotel reservation
+
+
+  ## Pricing
+
+
+  Pricing varies by room type and dates. Free to search; paid bookings.
+brand: Hotel Moderno
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,28 @@
+name: Grapes Studio
+description: Website and email creation tool for building landing pages and
+  marketing emails inside chat through ChatGPT.
+source_url: https://chatgpt.com/apps/grapes-studio
+category: Community Apps
+tags:
+  - website-builder
+  - email-creation
+  - landing-pages
+  - marketing
+featured: false
+markdown: |-
+  ## Overview
+
+  Grapes Studio is a ChatGPT app for website and email creation.
+
+  ## Features
+
+  - Website creation
+  - Email creation
+  - Landing page building
+  - Marketing email creation
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

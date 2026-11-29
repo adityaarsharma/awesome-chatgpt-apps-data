@@ -1,0 +1,28 @@
+name: Circleback
+description: Circleback is a tool to access context from meetings. It provides
+  meeting notes, action items, and context retrieval.
+source_url: https://circleback.ai
+category: Partner Apps
+tags:
+  - meeting-notes
+  - action-items
+  - context-retrieval
+markdown: |-
+  ## Overview
+
+  Circleback is a tool for accessing context from meetings.
+
+  ## Features
+
+  - Meeting notes access
+  - Action items tracking
+  - Context retrieval
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,27 @@
+name: Shchebitka AI Planner
+description: AI personal planner for planning your day and organizing tasks into
+  a schedule with AI assistance.
+source_url: https://chatgpt.com/apps/shchebitka-ai-planner/asdk_app_6a36e0883cf08191ba2f61e0548eb531
+category: Community Apps
+tags:
+  - ai
+  - personal-planner
+  - task-organization
+  - scheduling
+featured: false
+markdown: |-
+  ## Overview
+
+  Shchebitka AI Planner is a ChatGPT app for AI-assisted personal planning.
+
+  ## Features
+
+  - Day planning
+  - Task organization
+  - AI-powered scheduling
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

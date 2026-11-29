@@ -1,0 +1,28 @@
+name: Drill
+description: "Study card creation and review from ChatGPT. Use case: Building
+  flashcards and running spaced-repetition study sessions. Community App for
+  study cards."
+source_url: https://chatgpt.com/apps/drill
+category: Community Apps
+tags:
+  - Community Apps
+  - Flashcards
+  - Study
+  - Spaced Repetition
+featured: false
+markdown: |-
+  ## Overview
+
+  Drill is a ChatGPT app for study card creation and review.
+
+  ## Key Features
+
+  - Build flashcards
+  - Spaced-repetition study sessions
+  - Study card review
+
+  ## Pricing
+
+  Free.
+brand: Drill
+updated_at: 2026-11-29 04:00

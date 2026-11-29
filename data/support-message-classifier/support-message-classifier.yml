@@ -1,0 +1,34 @@
+name: Support Message Classifier
+description: Classify customer support messages. Enables automatically sorting
+  incoming support messages by type or intent through ChatGPT integration.
+source_url: https://chatgpt.com/apps/support-message-classifier/asdk_app_6a17f734883c81918b5f77adcabbe749
+category: Partner Apps
+tags:
+  - AI-Powered
+  - Customer Support
+  - Classification
+markdown: >
+  ## Overview
+
+
+  Support Message Classifier enables classifying customer support messages,
+  allowing users to automatically sort incoming support messages by type or
+  intent via ChatGPT.
+
+
+  ## Features
+
+
+  - Classify customer support messages
+
+  - Sort incoming support messages by type or intent
+
+  - Integrated as a ChatGPT app connector
+
+
+  ## Pricing
+
+
+  Contact the vendor for pricing details.
+brand: Support Message Classifier
+updated_at: 2026-11-29 04:00

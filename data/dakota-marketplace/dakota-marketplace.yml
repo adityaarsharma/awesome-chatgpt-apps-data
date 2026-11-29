@@ -1,0 +1,25 @@
+name: Dakota Marketplace
+description: Institutional allocator and fund data app for ChatGPT. Lets users
+  search institutional allocators and fund data for fundraising.
+source_url: https://chatgpt.com/apps/dakota-marketplace/asdk_app_69f455c8331881918fc3ad7922042082
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Institutional Allocators
+  - Fund Data
+featured: false
+markdown: |-
+  ## Overview
+
+  Dakota Marketplace is a ChatGPT app for institutional allocator and fund data.
+
+  ## Features
+
+  - Search institutional allocators
+  - Fund data for fundraising
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

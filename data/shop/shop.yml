@@ -1,0 +1,33 @@
+name: Shop
+description: All your favorite brands. Shopify-powered product discovery and
+  tracking through ChatGPT.
+source_url: https://shop.app
+category: Partner Apps
+tags:
+  - shopify
+  - product-discovery
+  - order-tracking
+markdown: >-
+  ## Overview
+
+
+  Shop is a Shopify-powered product discovery and tracking app integrated with
+  ChatGPT. Users can shop all their favorite brands.
+
+
+  ## Features
+
+
+  - Product discovery
+
+  - Order tracking
+
+  - Shopify integration
+
+
+  ## Pricing
+
+
+  Products vary in price; free to browse, paid purchases.
+brand: Shopify
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,28 @@
+name: Product Hunt
+description: Product Hunt is a ChatGPT app for new tech product discovery. It
+  shows the latest trending products launching on Product Hunt today.
+source_url: https://chatgpt.com/apps/product-hunt/asdk_app_69b7bed23a9481919d2378ab225cddeb
+category: Partner Apps
+tags:
+  - product-discovery
+  - tech-products
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Product Hunt is a ChatGPT app for discovering new tech products.
+
+  ## Features
+
+  - Trending product discovery
+  - Product Hunt integration
+  - Daily product launches
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

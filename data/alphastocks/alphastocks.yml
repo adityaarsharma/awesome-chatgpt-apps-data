@@ -1,0 +1,25 @@
+name: AlphaStocks
+description: Stock analysis and earnings research app for ChatGPT. Lets users
+  analyze a stock's fundamentals and review its latest earnings.
+source_url: https://chatgpt.com/apps/alphastocks/asdk_app_69bac901b6208191a1127687846b56d5
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Stock Analysis
+  - Earnings
+featured: false
+markdown: |-
+  ## Overview
+
+  AlphaStocks is a ChatGPT app for stock analysis and earnings research.
+
+  ## Features
+
+  - Analyze stock fundamentals
+  - Review latest earnings
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

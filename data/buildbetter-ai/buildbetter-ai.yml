@@ -1,0 +1,37 @@
+name: BuildBetter.ai
+description: A product and customer insight context app that surfaces customer
+  feedback and product context from call recordings. It is listed under
+  Analytics and Data in the community ChatGPT apps directory. Pricing is
+  determined by the service provider and is not specified in the directory
+  listing.
+source_url: https://chatgpt.com/apps/buildbetter-ai/asdk_app_699e3e4e050881919b373090d3059dc5
+category: Community Apps
+tags:
+  - customer insights
+  - product insights
+featured: false
+markdown: >-
+  ## Overview
+
+
+  BuildBetter.ai is a product and customer insight context app built on OpenAI's
+  Apps SDK. It surfaces customer feedback and product context from call
+  recordings.
+
+
+  ## Features
+
+
+  - Surface customer feedback
+
+  - Product context from call recordings
+
+  - Use case: product and customer insight context
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

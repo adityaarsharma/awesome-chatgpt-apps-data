@@ -1,0 +1,31 @@
+name: Field Control
+description: Field Control is mobile field service management available at
+  app.fieldcontrol.com.br. It schedules technicians, optimizes routes, and
+  provides real-time geographic visibility for field-service teams.
+source_url: https://app.fieldcontrol.com.br
+category: Partner Apps
+tags:
+  - field-service
+  - mobile
+  - scheduling
+featured: false
+markdown: |-
+  ## Overview
+
+  Field Control is a mobile field service management platform.
+
+  ## Features
+
+  - Schedule technicians
+  - Route optimization
+  - Real-time geographic visibility for field-service teams
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based SaaS platform.
+brand: Field Control
+updated_at: 2026-11-29 04:00

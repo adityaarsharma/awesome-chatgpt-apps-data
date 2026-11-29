@@ -1,0 +1,34 @@
+name: BODi
+description: Find your best workout plan. Workout plan and fitness program
+  discovery through the official BODi website.
+source_url: https://www.bodi.com
+category: Partner Apps
+tags:
+  - workout-plans
+  - fitness-programs
+  - beachbody
+featured: false
+markdown: >-
+  ## Overview
+
+
+  BODi ChatGPT integration allows users to find workout plans and discover
+  fitness programs.
+
+
+  ## Key Features
+
+
+  - Workout plan discovery
+
+  - Fitness program search
+
+  - Exercise program recommendations
+
+
+  ## Pricing
+
+
+  Subscription required; users pay for BODi membership.
+brand: BODi
+updated_at: 2026-11-29 04:00

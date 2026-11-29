@@ -1,0 +1,25 @@
+name: InvestmentIQ
+description: Plan, project, and grow wealth app for ChatGPT. Supports modeling
+  investment scenarios and projecting wealth-growth outcomes.
+source_url: https://chatgpt.com/apps/investmentiq
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Wealth Planning
+  - Investment Modeling
+featured: false
+markdown: |-
+  ## Overview
+
+  InvestmentIQ is a ChatGPT app for planning, projecting, and growing wealth.
+
+  ## Features
+
+  - Model investment scenarios
+  - Project wealth-growth outcomes
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

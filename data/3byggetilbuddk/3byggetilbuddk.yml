@@ -1,0 +1,41 @@
+name: 3byggetilbud.dk
+description: Platform for finding local tradespeople and contractors in Denmark.
+  Helps users describe home projects and get matched with local Danish craftsmen
+  for quotes.
+source_url: https://chatgpt.com/apps/3byggetilbud-dk/asdk_app_6a31181dfff0819196a718a6558e5904
+category: Community Apps
+tags:
+  - Home Services
+  - Contractors
+  - Denmark
+featured: false
+markdown: >-
+  ## Overview
+
+
+  3byggetilbud.dk is a platform for finding local tradespeople and contractors
+  in Denmark.
+
+
+  ## Features
+
+
+  - Describe home projects
+
+  - Get matched with local Danish craftsmen
+
+  - Request quotes for home projects
+
+
+  ## Pricing
+
+
+  Not specified.
+
+
+  ## Deployment
+
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: 3byggetilbud.dk
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,28 @@
+name: Levanta
+description: Levanta is a ChatGPT app for affiliate marketing insights and
+  reports. It pulls affiliate program performance reports and partner insights.
+source_url: https://chatgpt.com/apps/levanta/asdk_app_6a0ccaff422c819196086a362692908f
+category: Partner Apps
+tags:
+  - affiliate-marketing
+  - partner-insights
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Levanta is a ChatGPT app for affiliate marketing insights and reports.
+
+  ## Features
+
+  - Affiliate program performance reports
+  - Partner insights
+  - Affiliate marketing analytics
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

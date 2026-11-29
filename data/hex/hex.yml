@@ -1,0 +1,37 @@
+name: Hex
+description: A data analysis app that enables SQL + Python notebooks and
+  collaborative data exploration. It is listed under Analytics and Data in the
+  community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://hex.tech
+category: Partner Apps
+tags:
+  - data notebooks
+  - SQL
+  - Python
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Hex is a data analysis app built on OpenAI's Apps SDK. It enables SQL + Python
+  notebooks and collaborative data exploration.
+
+
+  ## Features
+
+
+  - SQL + Python notebooks
+
+  - Collaborative data exploration
+
+  - Use case: data analysis
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Hex
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,27 @@
+name: Flashcards Space
+description: "Create language learning flashcards from ChatGPT. Use case: Create
+  flashcards to study a new language. Community App for language flashcards."
+source_url: https://chatgpt.com/apps/flashcards-space/asdk_app_698b6e07fd108191a836f403efe16b7a
+category: Community Apps
+tags:
+  - Community Apps
+  - Flashcards
+  - Language
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  Flashcards Space is a ChatGPT app for creating language learning flashcards.
+
+  ## Key Features
+
+  - Create flashcards
+  - Language learning
+  - Study new languages
+
+  ## Pricing
+
+  Free.
+brand: Flashcards Space
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,26 @@
+name: RemindMeIQ
+description: Reminder and follow-up assistant for setting smart reminders for
+  tasks, bills, and follow-ups through ChatGPT.
+source_url: https://chatgpt.com/apps/remindmeiq
+category: Community Apps
+tags:
+  - reminders
+  - follow-ups
+  - task-management
+featured: false
+markdown: |-
+  ## Overview
+
+  RemindMeIQ is a ChatGPT app for reminders and follow-ups.
+
+  ## Features
+
+  - Smart reminders
+  - Task reminders
+  - Bill and follow-up tracking
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

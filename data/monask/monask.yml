@@ -1,0 +1,35 @@
+name: Monask
+description: An ERP data reading app that enables querying and reading data from
+  an ERP system. It is listed under Analytics and Data in the community ChatGPT
+  apps directory. Pricing is determined by the service provider and is not
+  specified in the directory listing.
+source_url: https://chatgpt.com/apps/monask/asdk_app_69893af74b808191a27cf931802c3c37
+category: Community Apps
+tags:
+  - ERP
+  - data queries
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Monask is an ERP data reading app built on OpenAI's Apps SDK. It enables
+  querying and reading data from an ERP system.
+
+
+  ## Features
+
+
+  - Query ERP data
+
+  - Read ERP data
+
+  - Use case: ERP data access
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

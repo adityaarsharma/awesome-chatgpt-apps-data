@@ -1,0 +1,28 @@
+name: Guides
+description: Guides is a ChatGPT app for AI memory and notebooks. It captures
+  notes and builds a searchable knowledge notebook.
+source_url: https://chatgpt.com/apps/guides/asdk_app_6a2bf6e828548191a57e254ff333c6ea
+category: Partner Apps
+tags:
+  - ai-memory
+  - notebooks
+  - knowledge-management
+markdown: |-
+  ## Overview
+
+  Guides is a ChatGPT app for AI memory and notebooks.
+
+  ## Features
+
+  - Note capture
+  - Searchable knowledge notebook
+  - AI memory
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

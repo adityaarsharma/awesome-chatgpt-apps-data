@@ -1,0 +1,39 @@
+name: SkyWatch
+description: A satellite imagery search app that finds historical and current
+  satellite images by location and date. It is listed under Analytics and Data
+  in the community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/skywatch
+category: Community Apps
+tags:
+  - satellite imagery
+  - geospatial
+featured: false
+markdown: >-
+  ## Overview
+
+
+  SkyWatch is a satellite imagery search app built on OpenAI's Apps SDK. It
+  finds historical and current satellite images by location and date.
+
+
+  ## Features
+
+
+  - Satellite imagery search
+
+  - Historical images
+
+  - Current images
+
+  - Location and date search
+
+  - Use case: satellite imagery
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

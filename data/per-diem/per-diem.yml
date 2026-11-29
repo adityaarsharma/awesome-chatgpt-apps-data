@@ -1,0 +1,26 @@
+name: Per Diem
+description: AI personal finance analyzer app for ChatGPT. Lets users get
+  AI-driven insights into spending patterns and cash flow.
+source_url: https://chatgpt.com/apps/per-diem
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Personal Finance
+  - Spending Analysis
+  - Cash Flow
+featured: false
+markdown: |-
+  ## Overview
+
+  Per Diem is a ChatGPT app for AI personal finance analysis.
+
+  ## Features
+
+  - AI-driven insights into spending patterns
+  - Cash flow insights
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

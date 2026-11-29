@@ -1,0 +1,33 @@
+name: VoiceBit
+description: Order food from local shops. Order food and groceries from nearby
+  local shops through ChatGPT.
+source_url: https://chatgpt.com/apps/voicebit/asdk_app_6a07e9977c448191aca6c3a395d65bd1
+category: Community Apps
+tags:
+  - local-shops
+  - food-ordering
+  - grocery-ordering
+featured: false
+markdown: >-
+  ## Overview
+
+
+  VoiceBit is a ChatGPT app for ordering food and groceries from nearby local
+  shops.
+
+
+  ## Key Features
+
+
+  - Local shop ordering
+
+  - Food and grocery ordering
+
+  - Nearby merchant discovery
+
+
+  ## Pricing
+
+
+  Free to use; users pay for their orders.
+updated_at: 2026-11-29 04:00

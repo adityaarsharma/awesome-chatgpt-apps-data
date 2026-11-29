@@ -1,0 +1,33 @@
+name: WeightWise
+description: Body composition calculator. Compute BMI, body fat, and other body
+  composition metrics through ChatGPT.
+source_url: https://chatgpt.com/apps/weightwise
+category: Community Apps
+tags:
+  - body-composition
+  - bmi-calculator
+  - body-fat
+featured: false
+markdown: >-
+  ## Overview
+
+
+  WeightWise is a ChatGPT app for body composition calculation. Users can
+  compute BMI, body fat, and other body composition metrics.
+
+
+  ## Key Features
+
+
+  - BMI calculation
+
+  - Body fat measurement
+
+  - Body composition metrics
+
+
+  ## Pricing
+
+
+  Free to use.
+updated_at: 2026-11-29 04:00

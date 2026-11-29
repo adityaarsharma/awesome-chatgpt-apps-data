@@ -1,0 +1,38 @@
+name: BE-A
+description: Real-time direct hotel booking app for booking hotel rooms directly
+  with real-time availability and pricing. Users can book hotels directly with
+  properties through ChatGPT.
+source_url: https://chatgpt.com/apps/be-a
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Hotels
+  - Direct Booking
+  - Real-time
+featured: false
+markdown: >-
+  ## Overview
+
+
+  BE-A is a ChatGPT app that enables users to book hotel rooms directly with
+  real-time availability and pricing.
+
+
+  ## Features
+
+
+  - Real-time hotel booking
+
+  - Direct hotel reservation
+
+  - Real-time availability check
+
+  - Direct pricing comparison
+
+
+  ## Pricing
+
+
+  Pricing varies by property and dates. Free to search; paid bookings.
+brand: BE-A
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,25 @@
+name: PortfolioIQ
+description: Investment growth simulator app for ChatGPT. Lets users model
+  portfolio growth scenarios across different allocations.
+source_url: https://chatgpt.com/apps/portfolioiq
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Investment Growth
+  - Portfolio Simulation
+featured: false
+markdown: |-
+  ## Overview
+
+  PortfolioIQ is a ChatGPT app for investment growth simulation.
+
+  ## Features
+
+  - Model portfolio growth scenarios
+  - Different allocations
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

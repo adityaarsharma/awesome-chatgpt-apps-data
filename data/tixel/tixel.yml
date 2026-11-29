@@ -1,0 +1,29 @@
+name: Tixel
+description: A ChatGPT app for resale tickets for live events. Find and buy
+  tickets to concerts and live events.
+source_url: https://chatgpt.com/apps/tixel/asdk_app_6a33bb40ccbc81919e7e89ac89c7c80e
+category: Community Apps
+tags:
+  - resale-tickets
+  - concert-tickets
+  - live-events
+  - ticket-marketplace
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  Tixel is a ChatGPT app for resale tickets for live events.
+
+  ## Features
+
+  - Find resale tickets
+  - Buy tickets to concerts and live events
+  - Ticket resale marketplace
+
+  ## Pricing
+
+  Free to use as a ChatGPT app; ticket prices vary by event.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

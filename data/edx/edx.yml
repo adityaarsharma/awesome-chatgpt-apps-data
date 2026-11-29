@@ -1,0 +1,27 @@
+name: edX
+description: "Learn new skills online from ChatGPT. Use case: University-backed
+  course discovery and learning. Partner App for online learning."
+source_url: https://www.edx.org
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Online Learning
+  - Courses
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  edX is a ChatGPT app for learning new skills online.
+
+  ## Key Features
+
+  - University-backed course discovery
+  - Online learning
+  - Skill development
+
+  ## Pricing
+
+  Freemium (free tier available, paid for certificates).
+brand: edX
+updated_at: 2026-11-29 04:00

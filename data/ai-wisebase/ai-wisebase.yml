@@ -1,0 +1,30 @@
+name: AI Wisebase
+description: AI Wisebase is Sider's AI-powered knowledge base. It collects
+  documents, web pages, and notes; chats with files; generates drafts and
+  outlines from your knowledge.
+source_url: https://sider.ai/wisebase
+category: Partner Apps
+tags:
+  - knowledge-base
+  - AI-Powered
+  - document-management
+markdown: |-
+  ## Overview
+
+  AI Wisebase is Sider's AI-powered knowledge base.
+
+  ## Features
+
+  - Document, web page, and note collection
+  - File chat
+  - Draft and outline generation
+  - Knowledge base management
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service.
+updated_at: 2026-11-29 04:00

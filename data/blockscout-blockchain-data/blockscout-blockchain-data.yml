@@ -1,0 +1,42 @@
+name: Blockscout Blockchain Data
+description: A multichain block explorer with smart-contract verification that
+  inspects transactions, verifies smart contracts, and analyzes token movements
+  across multiple chains. It is listed under Analytics and Data in the community
+  ChatGPT apps directory. Pricing is determined by the service provider and is
+  not specified in the directory listing.
+source_url: https://www.blockscout.com
+category: Partner Apps
+tags:
+  - blockchain
+  - block explorer
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Blockscout Blockchain Data is a multichain block explorer with smart-contract
+  verification built on OpenAI's Apps SDK. It inspects transactions, verifies
+  smart contracts, and analyzes token movements across multiple chains.
+
+
+  ## Features
+
+
+  - Multichain block explorer
+
+  - Smart-contract verification
+
+  - Inspect transactions
+
+  - Analyze token movements
+
+  - Use case: blockchain data
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Blockscout
+updated_at: 2026-11-29 04:00

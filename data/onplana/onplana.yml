@@ -1,0 +1,29 @@
+name: Onplana
+description: Onplana is a ChatGPT app for managing project portfolios. It tracks
+  multiple projects and monitors portfolio progress. Available through the
+  ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/onplana/asdk_app_6a27130db8348191a67935d531be4d2d
+category: Community Apps
+tags:
+  - project-portfolio
+  - portfolio-management
+featured: false
+markdown: |-
+  ## Overview
+
+  Onplana is a ChatGPT app for managing project portfolios.
+
+  ## Features
+
+  - Track multiple projects
+  - Monitor portfolio progress
+  - Project portfolio management within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

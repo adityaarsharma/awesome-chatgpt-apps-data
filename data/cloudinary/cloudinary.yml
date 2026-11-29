@@ -1,0 +1,36 @@
+name: Cloudinary
+description: Manage, modify, and host images and video. Provides image and video
+  CDN, transformations, and asset management through ChatGPT integration.
+source_url: https://cloudinary.com
+category: Partner Apps
+tags:
+  - Design
+  - Media Management
+  - CDN
+markdown: >
+  ## Overview
+
+
+  Cloudinary enables managing, modifying, and hosting images and video,
+  providing image and video CDN, transformations, and asset management via
+  ChatGPT.
+
+
+  ## Features
+
+
+  - Manage, modify, and host images and video
+
+  - Image and video CDN
+
+  - Transformations
+
+  - Asset management
+
+
+  ## Pricing
+
+
+  Free plan available; paid plans from Cloudinary.
+brand: Cloudinary
+updated_at: 2026-11-29 04:00

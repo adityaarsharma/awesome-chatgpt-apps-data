@@ -1,0 +1,26 @@
+name: Wialon
+description: Fleet tracking and telematics platform for monitoring vehicle fleet
+  location and status through ChatGPT.
+source_url: https://chatgpt.com/apps/wialon/asdk_app_6a22c7a4ffe08191a19866c3f76fb0c7
+category: Community Apps
+tags:
+  - automotive
+  - fleet-tracking
+  - telematics
+featured: false
+markdown: |-
+  ## Overview
+
+  Wialon is a ChatGPT app for fleet tracking and telematics.
+
+  ## Features
+
+  - Vehicle fleet location monitoring
+  - Fleet status tracking
+  - Telematics data
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: Wialon
+updated_at: 2026-11-29 04:01

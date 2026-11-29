@@ -1,0 +1,30 @@
+name: Goodnotes
+description: Goodnotes is an AI-powered note-taking and document insights app.
+  It provides handwritten note analysis, document search, and study-note
+  management on Apple devices.
+source_url: https://www.goodnotes.com
+category: Partner Apps
+tags:
+  - note-taking
+  - handwritten-notes
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Goodnotes is an AI-powered note-taking and document insights app.
+
+  ## Features
+
+  - Handwritten note analysis
+  - Document search
+  - Study-note management
+  - Apple device support
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service, mobile app.
+updated_at: 2026-11-29 04:00

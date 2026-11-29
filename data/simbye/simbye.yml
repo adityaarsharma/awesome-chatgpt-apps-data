@@ -1,0 +1,29 @@
+name: Simbye
+description: A platform for finding travel eSIM plans. Compare and buy travel
+  eSIM data plans.
+source_url: https://simbye.com
+category: Community Apps
+tags:
+  - esim
+  - travel
+  - data-plans
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  Simbye is a platform for finding and buying travel eSIM data plans.
+
+  ## Features
+
+  - Compare travel eSIM data plans
+  - Buy eSIMs for travel
+  - eSIM plan discovery
+
+  ## Pricing
+
+  Free to browse; eSIM data plans are paid.
+brand: Simbye
+brand_logo_url: https://simbye.com/favicon.ico
+images: []
+updated_at: 2026-11-29 04:00

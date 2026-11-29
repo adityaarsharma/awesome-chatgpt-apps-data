@@ -1,0 +1,27 @@
+name: Slack
+description: Team messaging platform for sending messages and fetching data,
+  with channel and DM messaging and message search across workspaces.
+source_url: https://slack.com
+category: Partner Apps
+tags:
+  - team-messaging
+  - chat
+  - collaboration
+  - workspaces
+featured: false
+markdown: |-
+  ## Overview
+
+  Slack is a team messaging platform for communication and collaboration.
+
+  ## Features
+
+  - Channel and DM messaging
+  - Message search across workspaces
+  - Data fetching
+
+  ## Pricing
+
+  Free plan available; paid plans for advanced features.
+brand: Slack
+updated_at: 2026-11-29 04:00

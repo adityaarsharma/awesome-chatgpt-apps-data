@@ -1,0 +1,31 @@
+name: Formula Genius
+description: Formula Genius is a ChatGPT app that serves as an Excel, Sheets,
+  SQL, and regex assistant. It generates formulas and queries for spreadsheets,
+  SQL, and pattern matching.
+source_url: https://chatgpt.com/apps/formula-genius
+category: Partner Apps
+tags:
+  - formula-assistant
+  - spreadsheet
+  - sql
+  - regex
+markdown: |-
+  ## Overview
+
+  Formula Genius is a ChatGPT app for Excel, Sheets, SQL, and regex assistance.
+
+  ## Features
+
+  - Spreadsheet formula generation
+  - SQL query generation
+  - Regex pattern matching
+  - Sheets assistance
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

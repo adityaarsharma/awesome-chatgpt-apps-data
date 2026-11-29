@@ -1,0 +1,28 @@
+name: HubProsper
+description: HubProsper is a ChatGPT app for HubSpot optimization. It audits and
+  improves HubSpot setup, workflows, and reporting.
+source_url: https://chatgpt.com/apps/hubprosper
+category: Partner Apps
+tags:
+  - hubspot
+  - CRM-optimization
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  HubProsper is a ChatGPT app for HubSpot optimization.
+
+  ## Features
+
+  - HubSpot setup auditing
+  - Workflow improvement
+  - Reporting optimization
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

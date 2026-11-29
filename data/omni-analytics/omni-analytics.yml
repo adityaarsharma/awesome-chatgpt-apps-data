@@ -1,0 +1,36 @@
+name: Omni Analytics
+description: A data answers app that enables asking trusted, source-linked
+  questions across BI tools and warehouses. It is listed under Analytics and
+  Data in the community ChatGPT apps directory. Pricing is determined by the
+  service provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/omni-analytics
+category: Partner Apps
+tags:
+  - BI
+  - data queries
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Omni Analytics is a data answers app built on OpenAI's Apps SDK. It enables
+  asking trusted, source-linked questions across BI tools and warehouses.
+
+
+  ## Features
+
+
+  - Ask trusted questions across BI tools and warehouses
+
+  - Source-linked answers
+
+  - Use case: data answers
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Omni
+updated_at: 2026-11-29 04:00

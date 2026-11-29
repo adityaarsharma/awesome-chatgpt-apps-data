@@ -1,0 +1,29 @@
+name: Simera
+description: Global job candidate search and vetting platform for searching job candidates.
+source_url: https://www.simera.com
+category: Partner Apps
+tags:
+  - Recruiting
+  - Talent Sourcing
+  - Global
+featured: false
+markdown: |-
+  ## Overview
+
+  Simera is a platform for searching and vetting global job candidates.
+
+  ## Features
+
+  - Search job candidates globally
+  - Vet candidates for hiring
+  - Talent discovery
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted web platform.
+brand: Simera
+updated_at: 2026-11-29 04:00

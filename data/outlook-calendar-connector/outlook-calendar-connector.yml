@@ -1,0 +1,34 @@
+name: Outlook Calendar Connector
+description: Microsoft 365 calendar connector for looking up events and availability.
+source_url: https://outlook.live.com/calendar
+category: Partner Apps
+tags:
+  - connector
+  - outlook-calendar
+  - microsoft-365
+  - calendar
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Outlook Calendar Connector is an OpenAI Connector for Microsoft 365 calendar
+  access.
+
+
+  ## Features
+
+
+  - Event lookup
+
+  - Availability checking
+
+  - Microsoft 365 calendar integration
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT.
+brand: Microsoft
+updated_at: 2026-11-29 04:00

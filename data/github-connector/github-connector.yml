@@ -1,0 +1,27 @@
+name: GitHub Connector
+description: Source code hosting connector for accessing repositories, issues,
+  and pull requests. Required for some features such as Codex.
+source_url: https://github.com
+category: Partner Apps
+tags:
+  - connector
+  - github
+  - source-code
+  - repositories
+featured: false
+markdown: |-
+  ## Overview
+
+  GitHub Connector is an OpenAI Connector for source code hosting integration.
+
+  ## Features
+
+  - Repository access
+  - Issues and pull requests
+  - Required for Codex features
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: GitHub
+updated_at: 2026-11-29 04:00

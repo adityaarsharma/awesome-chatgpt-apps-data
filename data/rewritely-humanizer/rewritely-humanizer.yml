@@ -1,0 +1,34 @@
+name: RewriteLy Humanizer
+description: An app that rewrites AI text to sound natural by rewriting
+  AI-generated text so it reads more naturally. It is listed under AI and ML in
+  the community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/rewritely-humanizer/asdk_app_695fee383efc819190bc18e9d20289e3
+category: Community Apps
+tags:
+  - AI-Powered
+  - text rewriting
+featured: false
+markdown: >-
+  ## Overview
+
+
+  RewriteLy Humanizer is a ChatGPT app built on OpenAI's Apps SDK that rewrites
+  AI text to sound natural by rewriting AI-generated text so it reads more
+  naturally.
+
+
+  ## Features
+
+
+  - Rewrite AI-generated text to sound natural
+
+  - Use case: AI text humanization
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

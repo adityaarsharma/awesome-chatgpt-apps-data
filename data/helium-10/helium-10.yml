@@ -1,0 +1,28 @@
+name: Helium 10
+description: Helium 10 is a ChatGPT app for Amazon seller research tools. It
+  researches products and keywords to optimize Amazon listings.
+source_url: https://chatgpt.com/apps/helium-10/asdk_app_69b9f38bfa248191877ad584f5608b92
+category: Partner Apps
+tags:
+  - amazon-seller
+  - product-research
+  - keyword-research
+markdown: |-
+  ## Overview
+
+  Helium 10 is a ChatGPT app providing Amazon seller research tools.
+
+  ## Features
+
+  - Product research for Amazon
+  - Keyword research
+  - Amazon listing optimization
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

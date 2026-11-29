@@ -1,0 +1,25 @@
+name: Venturu
+description: Search businesses for sale app for ChatGPT. Lets users find
+  businesses and acquisition targets to buy that match their criteria.
+source_url: https://chatgpt.com/apps/venturu/asdk_app_69c270fef8088191b28fe11b34077dfb
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Businesses for Sale
+  - Acquisition
+featured: false
+markdown: |-
+  ## Overview
+
+  Venturu is a ChatGPT app for searching businesses for sale.
+
+  ## Features
+
+  - Find businesses for sale
+  - Find acquisition targets
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

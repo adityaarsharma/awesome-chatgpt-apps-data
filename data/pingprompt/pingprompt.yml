@@ -1,0 +1,34 @@
+name: PingPrompt
+description: An app to manage and organize AI prompts by storing and retrieving
+  reusable prompts while working in ChatGPT. It is listed under AI and ML in the
+  community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/pingprompt/asdk_app_6a3605b0d07c81919327aa6c29b3af96
+category: Community Apps
+tags:
+  - AI-Powered
+  - prompts
+featured: false
+markdown: >-
+  ## Overview
+
+
+  PingPrompt is a ChatGPT app built on OpenAI's Apps SDK that manages and
+  organizes AI prompts by storing and retrieving reusable prompts while working
+  in ChatGPT.
+
+
+  ## Features
+
+
+  - Store and retrieve reusable prompts
+
+  - Use case: prompt management
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

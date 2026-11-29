@@ -1,0 +1,27 @@
+name: Interactive Brokers (IBKR)
+description: Analyze global markets app for ChatGPT. Lets users look up quotes
+  and analyze global stocks and markets from their IBKR data.
+source_url: https://chatgpt.com/apps/interactive-brokers-ibkr/asdk_app_69bc11db874881918718abaca20b68ce
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Global Markets
+  - Stocks
+  - IBKR
+featured: false
+markdown: |-
+  ## Overview
+
+  Interactive Brokers (IBKR) is a ChatGPT app for analyzing global markets.
+
+  ## Features
+
+  - Look up quotes
+  - Analyze global stocks and markets
+  - IBKR data integration
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

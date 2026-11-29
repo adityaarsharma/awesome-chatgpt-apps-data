@@ -1,0 +1,31 @@
+name: Ticketmaster
+description: A platform for searching Ticketmaster for events. Primary ticket
+  marketplace for events.
+source_url: https://www.ticketmaster.com
+category: Community Apps
+tags:
+  - event-tickets
+  - primary-ticket-marketplace
+  - concerts
+  - sports
+  - theater
+  - paid
+featured: false
+markdown: |-
+  ## Overview
+
+  Ticketmaster is a primary ticket marketplace for events.
+
+  ## Features
+
+  - Search for events
+  - Buy tickets to concerts, sports, and theater
+  - Primary ticket marketplace
+
+  ## Pricing
+
+  Paid - ticket prices vary by event.
+brand: Ticketmaster
+brand_logo_url: https://www.ticketmaster.com/favicon.ico
+images: []
+updated_at: 2026-11-29 04:00

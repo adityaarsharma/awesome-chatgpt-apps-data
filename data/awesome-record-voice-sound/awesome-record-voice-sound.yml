@@ -1,0 +1,35 @@
+name: Awesome Record (voice + sound)
+description: A voice recording app that records audio and voice via microphone
+  during a chat. It is listed under Audio and Music in the community ChatGPT
+  apps directory. Pricing is determined by the service provider and is not
+  specified in the directory listing.
+source_url: https://chatgpt.com/apps/awesome-record-voice-sound/asdk_app_69b40a2508288191b34eb1a143bb222e
+category: Community Apps
+tags:
+  - voice recording
+  - audio recording
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Awesome Record (voice + sound) is a voice recording app built on OpenAI's Apps
+  SDK. It records audio and voice via microphone during a chat.
+
+
+  ## Features
+
+
+  - Record audio and voice
+
+  - Microphone recording
+
+  - Use case: voice recording
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

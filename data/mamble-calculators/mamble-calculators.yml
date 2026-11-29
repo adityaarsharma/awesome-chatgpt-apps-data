@@ -1,0 +1,26 @@
+name: Mamble Calculators
+description: AI financial calculators app for ChatGPT. Lets users run financial
+  calculations like loans, interest, or savings.
+source_url: https://chatgpt.com/apps/mamble-calculators/asdk_app_6a133231cea481918ab2a2e17045f4ec
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Financial Calculators
+featured: false
+markdown: |-
+  ## Overview
+
+  Mamble Calculators is a ChatGPT app for AI financial calculators.
+
+  ## Features
+
+  - Run financial calculations
+  - Loan calculations
+  - Interest calculations
+  - Savings calculations
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

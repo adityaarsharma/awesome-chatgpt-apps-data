@@ -1,0 +1,27 @@
+name: Ace Quiz Maker
+description: "Turn PDFs and notes to quizzes from ChatGPT. Use case:
+  Auto-generating practice quizzes from notes. Community App for quiz
+  generation."
+source_url: https://acequiz.ai
+category: Community Apps
+tags:
+  - Community Apps
+  - Quiz
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  Ace Quiz Maker is a ChatGPT app for turning PDFs and notes into quizzes.
+
+  ## Key Features
+
+  - Auto-generate practice quizzes from notes
+  - Convert PDFs to quizzes
+  - Quiz generation
+
+  ## Pricing
+
+  Free.
+brand: Ace Quiz Maker
+updated_at: 2026-11-29 04:00

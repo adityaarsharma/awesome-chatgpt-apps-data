@@ -1,0 +1,30 @@
+name: Caipi
+description: Caipi is an agent-native team workspace available as a ChatGPT app.
+  It organizes tasks and work in a workspace built for AI agents. Available
+  through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/caipi/asdk_app_6a30fe8c7da88191a4d5feacb465e3a2
+category: Community Apps
+tags:
+  - AI-Powered
+  - team-workspace
+  - agents
+featured: false
+markdown: |-
+  ## Overview
+
+  Caipi is a ChatGPT app providing an agent-native team workspace.
+
+  ## Features
+
+  - Agent-native team workspace
+  - Organize tasks and work for AI agents
+  - Workspace within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

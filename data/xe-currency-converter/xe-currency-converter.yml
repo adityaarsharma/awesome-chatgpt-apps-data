@@ -1,0 +1,25 @@
+name: XE Currency Converter
+description: Live currency conversion app for ChatGPT. Lets users convert
+  amounts between currencies at live exchange rates.
+source_url: https://chatgpt.com/apps/xe-currency-converter/asdk_app_6984b006a6e08191a68ffd63b5a37ca6
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Currency Converter
+  - Exchange Rates
+featured: false
+markdown: |-
+  ## Overview
+
+  XE Currency Converter is a ChatGPT app for live currency conversion.
+
+  ## Features
+
+  - Convert amounts between currencies
+  - Live exchange rates
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:01

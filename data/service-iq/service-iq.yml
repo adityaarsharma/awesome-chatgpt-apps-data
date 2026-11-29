@@ -1,0 +1,31 @@
+name: Service IQ
+description: Service IQ is a ChatGPT app for field service management. It
+  schedules technicians, tracks jobs, and manages field service work orders.
+  Available through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/service-iq/asdk_app_6a076ac2a23481918668e70cdc320d31
+category: Community Apps
+tags:
+  - field-service
+  - work-orders
+  - technician-scheduling
+featured: false
+markdown: |-
+  ## Overview
+
+  Service IQ is a ChatGPT app for field service management.
+
+  ## Features
+
+  - Schedule technicians
+  - Track jobs
+  - Manage field service work orders
+  - Field service management within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

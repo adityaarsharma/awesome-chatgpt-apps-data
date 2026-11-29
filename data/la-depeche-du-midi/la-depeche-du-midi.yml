@@ -1,0 +1,29 @@
+name: La Dépêche du Midi
+description: La Dépêche du Midi is a ChatGPT app for French regional news,
+  updated continuously. It reads the latest French news and regional headlines
+  as they update.
+source_url: https://chatgpt.com/apps/la-d-p-che-du-midi/asdk_app_6a2a574dcadc819193e6e128f16f55e2
+category: Partner Apps
+tags:
+  - french-news
+  - regional-news
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  La Dépêche du Midi is a ChatGPT app for French regional news.
+
+  ## Features
+
+  - French regional news
+  - Continuous news updates
+  - Regional headlines
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

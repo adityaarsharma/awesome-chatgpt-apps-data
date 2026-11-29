@@ -1,0 +1,32 @@
+name: Course Studio
+description: "Generate full course outlines from a topic from ChatGPT. Use case:
+  Generate Course Outlines. Community App for course creation."
+source_url: https://chatgpt.com/apps/course-studio
+category: Community Apps
+tags:
+  - Community Apps
+  - Course Creation
+  - Education
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Course Studio is a ChatGPT app for generating full course outlines from a
+  topic.
+
+
+  ## Key Features
+
+
+  - Generate course outlines
+
+  - Topic-based course creation
+
+
+  ## Pricing
+
+
+  Free.
+brand: Course Studio
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,25 @@
+name: OTOMOTO
+description: Polish vehicle marketplace for finding new and used cars for sale in Poland.
+source_url: https://www.otomoto.pl
+category: Partner Apps
+tags:
+  - automotive
+  - marketplace
+  - poland
+featured: false
+markdown: |-
+  ## Overview
+
+  OTOMOTO is a Polish vehicle marketplace.
+
+  ## Features
+
+  - Polish car marketplace search
+  - New and used vehicle listings
+  - Vehicle browsing
+
+  ## Pricing
+
+  Free to browse; paid listings for dealers.
+brand: OTOMOTO
+updated_at: 2026-11-29 04:00

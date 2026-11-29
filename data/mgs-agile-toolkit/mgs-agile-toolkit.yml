@@ -1,0 +1,30 @@
+name: MGS Agile Toolkit
+description: MGS Agile Toolkit is a ChatGPT app for agile coaching reference and
+  templates. It provides retro formats, ceremony agendas, and coaching prompts
+  for scrum teams. Available through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/mgs-agile-toolkit
+category: Community Apps
+tags:
+  - agile
+  - scrum
+  - coaching
+featured: false
+markdown: |-
+  ## Overview
+
+  MGS Agile Toolkit is a ChatGPT app for agile coaching reference and templates.
+
+  ## Features
+
+  - Retro formats and ceremony agendas
+  - Coaching prompts for scrum teams
+  - Agile coaching within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

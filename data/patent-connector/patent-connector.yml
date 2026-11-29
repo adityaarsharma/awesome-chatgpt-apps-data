@@ -1,0 +1,30 @@
+name: Patent Connector
+description: Platform for searching patents and trademarks. Enables users to
+  search patent and trademark records for prior art or a brand name.
+source_url: https://chatgpt.com/apps/patent-connector/asdk_app_69b3aaf82bb0819188b2fc5a2b69280e
+category: Community Apps
+tags:
+  - Patents
+  - Trademarks
+  - Legal Research
+featured: false
+markdown: |-
+  ## Overview
+
+  Patent Connector is a platform for searching patents and trademarks.
+
+  ## Features
+
+  - Search patent records
+  - Search trademark records
+  - Prior art and brand name research
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Patent Connector
+updated_at: 2026-11-29 04:00

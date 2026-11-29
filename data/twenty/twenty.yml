@@ -1,0 +1,47 @@
+name: Twenty
+description: Open-source modern CRM for sales and revenue teams. Provides CRM
+  workspace tools through ChatGPT integration.
+source_url: https://twenty.com
+category: Partner Apps
+tags:
+  - Open Source
+  - CRM
+  - Self-Hosted
+markdown: >
+  ## Overview
+
+
+  Twenty is an open-source modern CRM for sales and revenue teams, providing CRM
+  workspace tools via ChatGPT.
+
+
+  ## Features
+
+
+  - Open-source modern CRM
+
+  - CRM workspace tools
+
+  - For sales and revenue teams
+
+  - Integrated with ChatGPT
+
+
+  ## License
+
+
+  MIT License
+
+
+  ## Repository
+
+
+  https://github.com/twentyhq/twenty
+
+
+  ## Pricing
+
+
+  Free and open-source under the MIT license.
+brand: Twenty
+updated_at: 2026-11-29 04:00

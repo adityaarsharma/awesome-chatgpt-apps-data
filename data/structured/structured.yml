@@ -1,0 +1,26 @@
+name: Structured
+description: All-in-one daily planner for organizing your day into a timeline of
+  tasks and events.
+source_url: https://chatgpt.com/apps/structured/asdk_app_69df87e6e6748191aca3ebded268f03b
+category: Community Apps
+tags:
+  - daily-planner
+  - task-management
+  - timeline
+featured: false
+markdown: |-
+  ## Overview
+
+  Structured is a ChatGPT app for daily planning and task organization.
+
+  ## Features
+
+  - Daily timeline organization
+  - Task and event scheduling
+  - Day planner
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

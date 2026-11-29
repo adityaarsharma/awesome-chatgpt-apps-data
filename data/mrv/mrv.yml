@@ -1,0 +1,30 @@
+name: MRV
+description: MRV is a ChatGPT app for finding your ideal apartment. It helps
+  browse MRV apartment developments and find a unit that fits your budget.
+  Available through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/mrv/asdk_app_6a1750c61e00819187aba1cd9b56ad57
+category: Community Apps
+tags:
+  - real-estate
+  - apartments
+  - brazil
+featured: false
+markdown: |-
+  ## Overview
+
+  MRV is a ChatGPT app for finding your ideal apartment.
+
+  ## Features
+
+  - Browse MRV apartment developments
+  - Find a unit that fits your budget
+  - Apartment search within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

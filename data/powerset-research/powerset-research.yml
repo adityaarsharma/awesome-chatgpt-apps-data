@@ -1,0 +1,35 @@
+name: Powerset Research
+description: A research data access app that pulls data and insights from
+  Powerset Research for analysis. It is listed under Analytics and Data in the
+  community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/powerset-research/asdk_app_6a14890167bc8191b77dea0507fb2af6
+category: Community Apps
+tags:
+  - research data
+  - insights
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Powerset Research is a research data access app built on OpenAI's Apps SDK. It
+  pulls data and insights from Powerset Research for analysis.
+
+
+  ## Features
+
+
+  - Pull data from Powerset Research
+
+  - Research insights
+
+  - Use case: research data access
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

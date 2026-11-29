@@ -1,0 +1,33 @@
+name: Walmart
+description: Big-box retailer with online shopping. Shop groceries and household
+  goods at everyday low prices through ChatGPT.
+source_url: https://www.walmart.com
+category: Partner Apps
+tags:
+  - retail
+  - groceries
+  - household-goods
+markdown: >-
+  ## Overview
+
+
+  Walmart is a big-box retailer app integrated with ChatGPT. Users can shop
+  groceries and household goods at everyday low prices.
+
+
+  ## Features
+
+
+  - Shop groceries
+
+  - Browse household goods
+
+  - Everyday low prices
+
+
+  ## Pricing
+
+
+  Products vary in price; free to browse, paid purchases.
+brand: Walmart
+updated_at: 2026-11-29 04:00

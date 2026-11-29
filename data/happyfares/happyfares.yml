@@ -1,0 +1,38 @@
+name: HappyFares
+description: AI flight booking app for searching and booking flights
+  conversationally. Users can search and book flights through conversation
+  through ChatGPT.
+source_url: https://chatgpt.com/apps/happyfares/asdk_app_6a0af108ffd08191ad1543ad0945e10b
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Flights
+  - AI Booking
+  - Conversational
+featured: false
+markdown: >-
+  ## Overview
+
+
+  HappyFares is a ChatGPT app that enables users to search and book flights
+  conversationally through ChatGPT.
+
+
+  ## Features
+
+
+  - Conversational flight search
+
+  - Conversational flight booking
+
+  - AI flight booking
+
+  - Chat-based flight search
+
+
+  ## Pricing
+
+
+  Pricing varies by route and airline. Free to search; paid ticket bookings.
+brand: HappyFares
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,35 @@
+name: Symbol
+description: A persistent context app for AI workflows that lets users reuse
+  personal context so they stop re-explaining themselves across chats. It is
+  listed under AI and ML in the community ChatGPT apps directory. Pricing is
+  determined by the service provider and is not specified in the directory
+  listing.
+source_url: https://chatgpt.com/apps/symbol
+category: Community Apps
+tags:
+  - AI-Powered
+  - context
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Symbol is a persistent context app for AI workflows built on OpenAI's Apps
+  SDK. It lets users reuse personal context so they stop re-explaining
+  themselves across chats.
+
+
+  ## Features
+
+
+  - Reuse personal context across chats
+
+  - Use case: persistent context for AI workflows
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

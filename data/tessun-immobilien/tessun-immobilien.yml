@@ -1,0 +1,31 @@
+name: Tessun Immobilien
+description: Tessun Immobilien is a ChatGPT app for Munich-area property
+  listings. It browses property listings in Munich and the surrounding region.
+  Available through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/tessun-immobilien/asdk_app_6a0ec1f7d2ac8191823fcd77e57efa3c
+category: Community Apps
+tags:
+  - real-estate
+  - munich
+  - germany
+  - property-listings
+featured: false
+markdown: |-
+  ## Overview
+
+  Tessun Immobilien is a ChatGPT app for Munich-area property listings.
+
+  ## Features
+
+  - Browse property listings in Munich
+  - Surrounding region coverage
+  - Property listings within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

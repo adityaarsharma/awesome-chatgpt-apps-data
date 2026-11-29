@@ -1,0 +1,25 @@
+name: Gainium
+description: Read crypto trading data app for ChatGPT. Lets users review their
+  trading-bot performance and market data from Gainium.
+source_url: https://chatgpt.com/apps/gainium/asdk_app_6a337feea93881918126d268f9360fc7
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Crypto Trading
+  - Trading Bots
+featured: false
+markdown: |-
+  ## Overview
+
+  Gainium is a ChatGPT app for reading crypto trading data.
+
+  ## Features
+
+  - Review trading-bot performance
+  - Market data from Gainium
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

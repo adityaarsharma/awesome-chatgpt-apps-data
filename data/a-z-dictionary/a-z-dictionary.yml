@@ -1,0 +1,25 @@
+name: A-Z Dictionary
+description: "Look up word definitions from ChatGPT. Use case: Quick dictionary
+  lookup inside ChatGPT. Community App for dictionary reference."
+source_url: https://chatgpt.com/apps/a-z-dictionary
+category: Community Apps
+tags:
+  - Community Apps
+  - Dictionary
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  A-Z Dictionary is a ChatGPT app for looking up word definitions.
+
+  ## Key Features
+
+  - Quick dictionary lookup
+  - Word definitions
+
+  ## Pricing
+
+  Free.
+brand: A-Z Dictionary
+updated_at: 2026-11-29 04:00

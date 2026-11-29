@@ -1,0 +1,26 @@
+name: MiniUp
+description: Web app publisher for building and publishing a web app from your
+  chat through ChatGPT.
+source_url: https://chatgpt.com/apps/miniup/asdk_app_69f34601480881919e50c661b9f70084
+category: Community Apps
+tags:
+  - web-app
+  - publishing
+  - chat-based
+featured: false
+markdown: |-
+  ## Overview
+
+  MiniUp is a ChatGPT app for publishing web apps.
+
+  ## Features
+
+  - Web app building
+  - Publishing
+  - Chat-based creation
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

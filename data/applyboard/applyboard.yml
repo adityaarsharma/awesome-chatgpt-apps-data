@@ -1,0 +1,26 @@
+name: ApplyBoard
+description: "Find educational programs from ChatGPT. Use case: International
+  student program discovery and application. Partner App for education."
+source_url: https://www.applyboard.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Education
+  - Study Abroad
+featured: false
+markdown: |-
+  ## Overview
+
+  ApplyBoard is a ChatGPT app for finding educational programs.
+
+  ## Key Features
+
+  - International student program discovery
+  - Application support
+  - Educational program search
+
+  ## Pricing
+
+  Free.
+brand: ApplyBoard
+updated_at: 2026-11-29 04:00

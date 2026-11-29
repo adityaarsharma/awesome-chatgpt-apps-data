@@ -1,0 +1,26 @@
+name: Obolus
+description: Cross-country net-income and tax comparison app for ChatGPT. Helps
+  calculate take-home pay from gross salary and compare tax burdens across
+  countries.
+source_url: https://chatgpt.com/apps/obolus
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Tax Comparison
+  - Net Income
+featured: false
+markdown: |-
+  ## Overview
+
+  Obolus is a ChatGPT app for cross-country net-income and tax comparison.
+
+  ## Features
+
+  - Calculate take-home pay from gross salary
+  - Compare tax burdens across countries
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

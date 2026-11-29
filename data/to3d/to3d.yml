@@ -1,0 +1,35 @@
+name: to3D
+description: 2D image to 3D glTF converter. Enables converting photos and flat
+  images into 3D-printable or AR-ready glTF models through ChatGPT integration.
+source_url: https://chatgpt.com/apps/to3d
+category: Partner Apps
+tags:
+  - Design
+  - 3D
+  - Conversion
+markdown: >
+  ## Overview
+
+
+  to3D is a 2D image to 3D glTF converter that enables converting photos and
+  flat images into 3D-printable or AR-ready glTF models via ChatGPT.
+
+
+  ## Features
+
+
+  - 2D image to 3D glTF conversion
+
+  - Convert photos and flat images
+
+  - 3D-printable or AR-ready models
+
+  - Integrated as a ChatGPT app connector
+
+
+  ## Pricing
+
+
+  Contact the vendor for pricing details.
+brand: to3D
+updated_at: 2026-11-29 04:00

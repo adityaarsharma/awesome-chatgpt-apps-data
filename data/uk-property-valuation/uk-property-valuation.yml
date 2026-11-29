@@ -1,0 +1,30 @@
+name: UK Property Valuation
+description: UK Property Valuation is a ChatGPT app for UK house and flat
+  valuations. It provides estimated valuations for UK houses or flats. Available
+  through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/uk-property-valuation/asdk_app_6a0c1d6b65d48191ae6458f5b78aca1c
+category: Community Apps
+tags:
+  - property-valuation
+  - uk
+  - house-valuation
+  - flat-valuation
+featured: false
+markdown: |-
+  ## Overview
+
+  UK Property Valuation is a ChatGPT app for UK house and flat valuations.
+
+  ## Features
+
+  - Get estimated valuation for UK house or flat
+  - Property valuation within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

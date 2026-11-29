@@ -1,0 +1,35 @@
+name: Steep
+description: A workspace metrics query app that enables asking questions about
+  Steep workspace data and getting metrics back. It is listed under Analytics
+  and Data in the community ChatGPT apps directory. Pricing is determined by the
+  service provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/steep/asdk_app_6a0ed52f792c8191a57a8423306bcba8
+category: Community Apps
+tags:
+  - workspace metrics
+  - data queries
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Steep is a workspace metrics query app built on OpenAI's Apps SDK. It enables
+  asking questions about Steep workspace data and getting metrics back.
+
+
+  ## Features
+
+
+  - Ask questions about workspace data
+
+  - Get metrics
+
+  - Use case: workspace metrics
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

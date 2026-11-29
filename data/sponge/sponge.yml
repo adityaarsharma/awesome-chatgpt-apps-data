@@ -1,0 +1,26 @@
+name: Sponge
+description: Payment wallet for AI agents app for ChatGPT. Lets users set up a
+  wallet so their AI agent can hold funds and make payments.
+source_url: https://chatgpt.com/apps/sponge/asdk_app_6972bfc8fd688191ac4b572add829ec5
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Payment Wallet
+  - AI Agents
+featured: false
+markdown: |-
+  ## Overview
+
+  Sponge is a ChatGPT app for payment wallet for AI agents.
+
+  ## Features
+
+  - Set up wallet for AI agent
+  - AI agent hold funds
+  - AI agent make payments
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

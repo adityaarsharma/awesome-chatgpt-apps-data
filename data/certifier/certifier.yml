@@ -1,0 +1,28 @@
+name: Certifier
+description: "Digital certificate and badge issuing platform from ChatGPT. Use
+  case: Creating, issuing, and verifying course credentials and badges from
+  inside ChatGPT. Partner App for credentials."
+source_url: https://certifier.io/
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Certificates
+  - Badges
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  Certifier is a ChatGPT app for digital certificate and badge issuing.
+
+  ## Key Features
+
+  - Create digital certificates
+  - Issue badges
+  - Verify course credentials
+
+  ## Pricing
+
+  Freemium (free tier available, paid for advanced features).
+brand: Certifier
+updated_at: 2026-11-29 04:00

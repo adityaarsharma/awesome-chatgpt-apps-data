@@ -1,0 +1,33 @@
+name: Content Brief Extractor
+description: A ChatGPT app that extracts content brief fields, pulling
+  structured fields out of a content brief document. Built on the OpenAI Apps
+  SDK. Free to use within ChatGPT; no separate pricing listed.
+source_url: https://chatgpt.com/apps/content-brief-extractor/asdk_app_6a2627e8dd008191bd2677adb12151b9
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  Content Brief Extractor is a ChatGPT app for extracting structured fields from
+  content brief documents.
+
+
+  ## Features
+
+
+  - Extract content brief fields
+
+  - Pull structured fields from documents
+
+  - Document field extraction within ChatGPT
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

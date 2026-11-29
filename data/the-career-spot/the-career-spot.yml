@@ -1,0 +1,30 @@
+name: The Career Spot
+description: Career coaching connection platform for connecting with career
+  coaches and getting job-search guidance.
+source_url: https://chatgpt.com/apps/the-career-spot/asdk_app_6a1db12e36448191ab2d802648d52b82
+category: Community Apps
+tags:
+  - Career Coaching
+  - Job Search Guidance
+  - Professional Development
+featured: false
+markdown: |-
+  ## Overview
+
+  The Career Spot connects users with career coaches for job-search guidance.
+
+  ## Features
+
+  - Connect with career coaches
+  - Get job-search guidance
+  - Career development support
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: The Career Spot
+updated_at: 2026-11-29 04:00

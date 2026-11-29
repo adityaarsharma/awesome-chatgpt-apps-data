@@ -1,0 +1,33 @@
+name: "Pacing: Run Coach & Tracker"
+description: Running coach and workout tracker. Generate a running workout plan
+  and track runs on a phone through ChatGPT.
+source_url: https://chatgpt.com/apps/pacing-run-coach-tracker/asdk_app_6a1c40469b288191949dd4cbd593062f
+category: Community Apps
+tags:
+  - running-coach
+  - run-tracking
+  - workout-tracker
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Pacing: Run Coach & Tracker is a ChatGPT app for running coaching and workout
+  tracking. Users can generate a running workout plan and track runs on a phone.
+
+
+  ## Key Features
+
+
+  - Running workout plans
+
+  - Run tracking
+
+  - Workout tracking
+
+
+  ## Pricing
+
+
+  Free to use.
+updated_at: 2026-11-29 04:00

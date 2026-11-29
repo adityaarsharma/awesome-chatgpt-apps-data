@@ -1,0 +1,25 @@
+name: Elevate Invoices
+description: Create and manage invoices app for ChatGPT. Lets users create an
+  invoice and track its payment status.
+source_url: https://chatgpt.com/apps/elevate-invoices/asdk_app_69614a5706bc8191affb979e798f67f0
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Invoicing
+  - Payment Tracking
+featured: false
+markdown: |-
+  ## Overview
+
+  Elevate Invoices is a ChatGPT app for creating and managing invoices.
+
+  ## Features
+
+  - Create invoices
+  - Track payment status
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

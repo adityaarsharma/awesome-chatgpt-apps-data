@@ -1,0 +1,30 @@
+name: Upplai
+description: Resume ATS scoring tool for checking how well resumes parse through
+  ATS systems.
+source_url: https://chatgpt.com/apps/upplai
+category: Community Apps
+tags:
+  - Resume Scoring
+  - ATS
+  - Job Search
+featured: false
+markdown: |-
+  ## Overview
+
+  Upplai helps users check how well their resumes parse through ATS systems.
+
+  ## Features
+
+  - Resume ATS scoring
+  - Check resume parsing compatibility
+  - Optimize resumes for ATS systems
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Upplai
+updated_at: 2026-11-29 04:00

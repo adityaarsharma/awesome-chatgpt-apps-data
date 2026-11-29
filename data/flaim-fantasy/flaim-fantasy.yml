@@ -1,0 +1,27 @@
+name: Flaim Fantasy
+description: A ChatGPT app for fantasy sports analysis. Analyzes fantasy sports
+  rosters and matchups to provide insights.
+source_url: https://chatgpt.com/apps/flaim-fantasy/asdk_app_69a8f78087e081919e52cacacf00ff36
+category: Community Apps
+tags:
+  - fantasy-sports
+  - roster-analysis
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  Flaim Fantasy is a ChatGPT app for fantasy sports roster and matchup analysis.
+
+  ## Features
+
+  - Analyze fantasy sports rosters
+  - Matchup analysis
+  - Fantasy sports insights
+
+  ## Pricing
+
+  Free to use as a ChatGPT app.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

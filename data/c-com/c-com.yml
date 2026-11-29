@@ -1,0 +1,28 @@
+name: C-com
+description: C-com is a ChatGPT app to connect with an AI consultant. It talks
+  through business strategy and operations questions with a consultant persona.
+source_url: https://chatgpt.com/apps/c-com
+category: Partner Apps
+tags:
+  - ai-consultant
+  - business-strategy
+  - operations
+markdown: |-
+  ## Overview
+
+  C-com is a ChatGPT app for connecting with an AI consultant.
+
+  ## Features
+
+  - AI consultant interaction
+  - Business strategy discussion
+  - Operations Q&A
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

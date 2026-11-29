@@ -1,0 +1,28 @@
+name: emaqi
+description: "Manga discovery and recommendations from ChatGPT. Use case:
+  Finding and recommending manga titles by genre, theme, or mood. Community App
+  for manga."
+source_url: https://chatgpt.com/apps/emaqi
+category: Community Apps
+tags:
+  - Community Apps
+  - Manga
+  - Recommendations
+  - Entertainment
+featured: false
+markdown: |-
+  ## Overview
+
+  emaqi is a ChatGPT app for manga discovery and recommendations.
+
+  ## Key Features
+
+  - Find manga titles
+  - Recommend manga
+  - By genre, theme, or mood
+
+  ## Pricing
+
+  Free.
+brand: emaqi
+updated_at: 2026-11-29 04:00

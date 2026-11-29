@@ -1,0 +1,36 @@
+name: MyChoice Insurance
+description: Canadian insurance quote comparison. Compare auto, home, and life
+  insurance rates across Canadian carriers.
+source_url: https://www.mychoice.ca
+category: Partner Apps
+tags:
+  - canadian-insurance
+  - auto-insurance
+  - home-insurance
+  - life-insurance
+featured: false
+markdown: >-
+  ## Overview
+
+
+  MyChoice Insurance is a platform for Canadian insurance quote comparison.
+  Users can compare auto, home, and life insurance rates across Canadian
+  carriers.
+
+
+  ## Key Features
+
+
+  - Canadian insurance comparison
+
+  - Auto, home, and life insurance quotes
+
+  - Multi-carrier comparison
+
+
+  ## Pricing
+
+
+  Free to use.
+brand: MyChoice
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,28 @@
+name: Haaretz
+description: Haaretz is a ChatGPT app to query Haaretz news coverage. It lets
+  you ask about current news and articles from Haaretz.
+source_url: https://chatgpt.com/apps/haaretz/asdk_app_69edff348084819194ce1b72b0cce735
+category: Partner Apps
+tags:
+  - news
+  - israeli-news
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Haaretz is a ChatGPT app for querying Haaretz news coverage.
+
+  ## Features
+
+  - Haaretz news queries
+  - Current news articles
+  - News coverage search
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

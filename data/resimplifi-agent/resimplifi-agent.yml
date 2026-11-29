@@ -1,0 +1,30 @@
+name: Resimplifi Agent
+description: Resimplifi Agent is a ChatGPT app for searching and analyzing CRE
+  listings. It searches commercial real estate listings and analyzes the
+  options. Available through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/resimplifi-agent/asdk_app_69f4e096af108191a28bce7711bbc4af
+category: Community Apps
+tags:
+  - commercial-real-estate
+  - property-analysis
+  - cre-listings
+featured: false
+markdown: |-
+  ## Overview
+
+  Resimplifi Agent is a ChatGPT app for searching and analyzing CRE listings.
+
+  ## Features
+
+  - Search commercial real estate listings
+  - Analyze options
+  - CRE listing analysis within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

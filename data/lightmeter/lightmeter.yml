@@ -1,0 +1,28 @@
+name: Lightmeter
+description: Lightmeter is a ChatGPT app to manage outbound campaigns. It sets
+  up and tracks outbound marketing and email campaigns.
+source_url: https://chatgpt.com/apps/lightmeter/asdk_app_6a22f26cef0c81919770a9717af3f9b2
+category: Partner Apps
+tags:
+  - outbound-marketing
+  - email-campaigns
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Lightmeter is a ChatGPT app for managing outbound campaigns.
+
+  ## Features
+
+  - Outbound campaign setup
+  - Email campaign tracking
+  - Campaign management
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,26 @@
+name: SIXT
+description: Premium car rental booking service for booking and managing SIXT
+  rental car reservations worldwide.
+source_url: https://www.sixt.com
+category: Partner Apps
+tags:
+  - automotive
+  - car-rental
+  - travel
+featured: false
+markdown: |-
+  ## Overview
+
+  SIXT is a premium car rental booking service.
+
+  ## Features
+
+  - Car rental booking
+  - Reservation management
+  - Worldwide rental locations
+
+  ## Pricing
+
+  Paid rental service.
+brand: SIXT
+updated_at: 2026-11-29 04:00

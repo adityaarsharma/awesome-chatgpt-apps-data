@@ -1,0 +1,27 @@
+name: Sportily
+description: A ChatGPT app for horse racing insights. Provides analysis and
+  insights on horse races and runners.
+source_url: https://chatgpt.com/apps/sportily/asdk_app_6a2196f058f481918cfc08212d697532
+category: Community Apps
+tags:
+  - horse-racing
+  - racing-insights
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  Sportily is a ChatGPT app for horse racing insights and analysis.
+
+  ## Features
+
+  - Horse race analysis
+  - Runner insights
+  - Racing information
+
+  ## Pricing
+
+  Free to use as a ChatGPT app.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

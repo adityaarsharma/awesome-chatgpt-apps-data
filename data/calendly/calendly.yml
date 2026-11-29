@@ -1,0 +1,34 @@
+name: Calendly
+description: Meeting scheduling platform for sharing scheduling links, managing
+  meeting availability, and booking calls.
+source_url: https://calendly.com
+category: Partner Apps
+tags:
+  - scheduling
+  - meetings
+  - calendar
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Calendly is a meeting scheduling platform for managing availability and
+  bookings.
+
+
+  ## Features
+
+
+  - Scheduling links
+
+  - Meeting availability management
+
+  - Call booking
+
+
+  ## Pricing
+
+
+  Free plan available; paid plans for advanced features.
+brand: Calendly
+updated_at: 2026-11-29 04:00

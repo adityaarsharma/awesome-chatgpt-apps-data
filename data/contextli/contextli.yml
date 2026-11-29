@@ -1,0 +1,28 @@
+name: Contextli
+description: Contextli is a ChatGPT app to search your dictation notes. It
+  searches and retrieves from your dictated voice notes.
+source_url: https://chatgpt.com/apps/contextli/asdk_app_6a3aee29d9c48191885b42ba1f89a108
+category: Partner Apps
+tags:
+  - dictation-notes
+  - voice-notes
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Contextli is a ChatGPT app for searching dictation notes.
+
+  ## Features
+
+  - Dictated voice note search
+  - Voice note retrieval
+  - Dictation note management
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

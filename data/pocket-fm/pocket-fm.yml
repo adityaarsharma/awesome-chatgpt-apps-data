@@ -1,0 +1,36 @@
+name: Pocket FM
+description: An audio series app that streams serialized audio dramas and
+  audiobooks. It is listed under Audio and Music in the community ChatGPT apps
+  directory. Pricing is determined by the service provider and is not specified
+  in the directory listing.
+source_url: https://www.pocketfm.com
+category: Partner Apps
+tags:
+  - audio dramas
+  - audiobooks
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Pocket FM is an audio series app built on OpenAI's Apps SDK. It streams
+  serialized audio dramas and audiobooks.
+
+
+  ## Features
+
+
+  - Stream serialized audio dramas
+
+  - Audiobooks
+
+  - Use case: audio series
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Pocket FM
+updated_at: 2026-11-29 04:00

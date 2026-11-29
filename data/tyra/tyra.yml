@@ -1,0 +1,29 @@
+name: Tyra
+description: A ChatGPT app for NYC event discovery. Discover events happening
+  around New York City.
+source_url: https://chatgpt.com/apps/tyra/asdk_app_6a25a216b6888191b0c1394ab9e88529
+category: Community Apps
+tags:
+  - nyc-events
+  - event-discovery
+  - new-york-city
+  - local-events
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  Tyra is a ChatGPT app for NYC event discovery.
+
+  ## Features
+
+  - Discover events in New York City
+  - Local event discovery
+  - NYC event information
+
+  ## Pricing
+
+  Free to use as a ChatGPT app.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

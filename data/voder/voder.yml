@@ -1,0 +1,26 @@
+name: Voder
+description: Query Xero accounting data in plain English app for ChatGPT. Lets
+  users ask plain-language questions about their Xero books and financials.
+source_url: https://chatgpt.com/apps/voder/asdk_app_6a1e356769c08191b9fcfa76e35ef142
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Xero
+  - Accounting
+  - Plain English
+featured: false
+markdown: |-
+  ## Overview
+
+  Voder is a ChatGPT app for querying Xero accounting data in plain English.
+
+  ## Features
+
+  - Ask plain-language questions about Xero books
+  - Ask about financials
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

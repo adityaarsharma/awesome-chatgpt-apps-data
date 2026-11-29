@@ -1,0 +1,26 @@
+name: AutoMotion
+description: Car maintenance and repair guide that helps users look up
+  maintenance schedules and repair guidance for their vehicles.
+source_url: https://chatgpt.com/apps/automotion
+category: Community Apps
+tags:
+  - automotive
+  - maintenance
+  - repair
+featured: false
+markdown: |-
+  ## Overview
+
+  AutoMotion is a ChatGPT app providing car maintenance and repair information.
+
+  ## Features
+
+  - Vehicle maintenance schedule lookup
+  - Repair guidance and instructions
+  - Automotive maintenance reference
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

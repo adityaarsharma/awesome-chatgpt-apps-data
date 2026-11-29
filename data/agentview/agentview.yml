@@ -1,0 +1,33 @@
+name: agentView
+description: A ChatGPT app that sends content to any screen, pushing text,
+  images, or documents to a connected display from chat. Built on the OpenAI
+  Apps SDK. Free to use within ChatGPT; no separate pricing listed.
+source_url: https://chatgpt.com/apps/agentview/asdk_app_69efda3b3efc8191bca4f8709c2cd046
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  agentView is a ChatGPT app that pushes text, images, or documents to a
+  connected screen or display from a chat.
+
+
+  ## Features
+
+
+  - Send content to any connected screen
+
+  - Push text, images, or documents from chat
+
+  - Display content on connected devices
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

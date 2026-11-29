@@ -1,0 +1,30 @@
+name: Mosquito Hunters St. Aug
+description: Local mosquito and pest control platform for scheduling mosquito
+  and pest treatment for St. Augustine properties.
+source_url: https://chatgpt.com/apps/mosquito-hunters-st-aug/asdk_app_6a205589969c81918dbd06153c07ff33
+category: Community Apps
+tags:
+  - Pest Control
+  - Mosquito Control
+  - Local Services
+featured: false
+markdown: |-
+  ## Overview
+
+  Mosquito Hunters St. Aug provides local mosquito and pest control services.
+
+  ## Features
+
+  - Schedule mosquito treatment
+  - Pest control services
+  - St. Augustine property service
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Mosquito Hunters
+updated_at: 2026-11-29 04:00

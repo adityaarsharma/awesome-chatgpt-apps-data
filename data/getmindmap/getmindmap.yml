@@ -1,0 +1,28 @@
+name: getMindmap
+description: getMindmap is a ChatGPT app to create mind maps from conversations.
+  It turns a chat thread into a structured visual mind map.
+source_url: https://chatgpt.com/apps/getmindmap/asdk_app_699d94f12000819184b98ad62c60f52d
+category: Partner Apps
+tags:
+  - mind-mapping
+  - conversation-visualization
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  getMindmap is a ChatGPT app for creating mind maps from conversations.
+
+  ## Features
+
+  - Chat thread to mind map conversion
+  - Visual mind map creation
+  - Conversation structuring
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

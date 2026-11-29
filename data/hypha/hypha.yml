@@ -1,0 +1,28 @@
+name: Hypha
+description: Hypha is a ChatGPT app for question answering over your documents.
+  It asks questions and gets answers pulled from your uploaded documents.
+source_url: https://chatgpt.com/apps/hypha/asdk_app_6a2830acc9a88191b5fb4d98b7068851
+category: Partner Apps
+tags:
+  - document-qa
+  - document-analysis
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Hypha is a ChatGPT app for question answering over your documents.
+
+  ## Features
+
+  - Document question answering
+  - Uploaded document analysis
+  - Answer extraction from documents
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

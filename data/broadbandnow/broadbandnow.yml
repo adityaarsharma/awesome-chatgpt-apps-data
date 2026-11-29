@@ -1,0 +1,30 @@
+name: BroadbandNow
+description: A platform for comparing local internet providers and plans. Check
+  ISP availability by address, compare speeds and pricing, and find broadband
+  options in your area.
+source_url: https://broadbandnow.com
+category: Community Apps
+tags:
+  - internet
+  - isp-comparison
+  - broadband
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  BroadbandNow is a platform for comparing local internet providers and plans.
+
+  ## Features
+
+  - Check ISP availability by address
+  - Compare internet speeds and pricing
+  - Find broadband options in your area
+
+  ## Pricing
+
+  Free to use.
+brand: BroadbandNow
+brand_logo_url: https://broadbandnow.com/favicon.ico
+images: []
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,34 @@
+name: CorpusIQ
+description: "Query a corpus of files with natural language from ChatGPT. Use
+  case: Ask questions across files. Partner App for document querying."
+source_url: https://chatgpt.com/apps/corpusiq
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Document Search
+  - AI-Powered
+featured: false
+markdown: >-
+  ## Overview
+
+
+  CorpusIQ is a ChatGPT app for querying a corpus of files with natural
+  language.
+
+
+  ## Key Features
+
+
+  - Natural language queries across files
+
+  - Ask questions across multiple documents
+
+  - Corpus search
+
+
+  ## Pricing
+
+
+  Paid.
+brand: CorpusIQ
+updated_at: 2026-11-29 04:00

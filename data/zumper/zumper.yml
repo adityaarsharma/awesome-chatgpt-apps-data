@@ -1,0 +1,28 @@
+name: Zumper
+description: Zumper is a platform for finding your perfect rental, providing US
+  apartment rental search. The platform is available at zumper.com.
+source_url: https://www.zumper.com
+category: Partner Apps
+tags:
+  - apartment-rental
+  - us
+  - rental-search
+featured: false
+markdown: |-
+  ## Overview
+
+  Zumper is a platform for finding your perfect rental.
+
+  ## Features
+
+  - US apartment rental search
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based SaaS platform.
+brand: Zumper
+updated_at: 2026-11-29 04:01

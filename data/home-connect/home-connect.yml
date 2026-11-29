@@ -1,0 +1,34 @@
+name: Home Connect
+description: A ChatGPT app to control Bosch, Siemens, and NEFF appliances,
+  checking and controlling connected home appliances from chat. Built on the
+  OpenAI Apps SDK. Free to use within ChatGPT; no separate pricing listed.
+source_url: https://chatgpt.com/apps/home-connect/asdk_app_69aeca1f4fb081919ca4ac208d305a5a
+category: Community Apps
+tags:
+  - Free Plan
+  - API
+  - AI-Powered
+markdown: >-
+  ## Overview
+
+
+  Home Connect is a ChatGPT app for checking and controlling Bosch, Siemens, and
+  NEFF connected home appliances from chat.
+
+
+  ## Features
+
+
+  - Control connected home appliances
+
+  - Support for Bosch, Siemens, and NEFF appliances
+
+  - Appliance control from ChatGPT
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+brand: BSH Home Appliances
+updated_at: 2026-11-29 04:00

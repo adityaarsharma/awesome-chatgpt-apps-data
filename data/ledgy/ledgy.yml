@@ -1,0 +1,26 @@
+name: Ledgy
+description: Track expenses and plan budgets app for ChatGPT. Lets users log
+  spending and set up budgets to monitor their personal finances.
+source_url: https://chatgpt.com/apps/ledgy/asdk_app_6a037e4f480081919938b01d5943dec4
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Expense Tracking
+  - Budgeting
+featured: false
+markdown: |-
+  ## Overview
+
+  Ledgy is a ChatGPT app for tracking expenses and planning budgets.
+
+  ## Features
+
+  - Log spending
+  - Set up budgets
+  - Monitor personal finances
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

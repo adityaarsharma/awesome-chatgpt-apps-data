@@ -1,0 +1,29 @@
+name: HouseToSpot Immobilien
+description: HouseToSpot Immobilien is a ChatGPT app for property search and
+  matching. It helps describe budget and needs to find matching properties
+  faster. Available through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/housetospot-immobilien/asdk_app_69c15630184081919f01076d56dab4e0
+category: Community Apps
+tags:
+  - real-estate
+  - germany
+  - property-matching
+featured: false
+markdown: |-
+  ## Overview
+
+  HouseToSpot Immobilien is a ChatGPT app for property search and matching.
+
+  ## Features
+
+  - Describe budget and needs to find matching properties
+  - Property matching within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

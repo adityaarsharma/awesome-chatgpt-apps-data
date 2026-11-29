@@ -1,0 +1,27 @@
+name: Backstage
+description: "Find casting calls and jobs from ChatGPT. Use case: Acting and
+  crew casting call discovery. Partner App for casting."
+source_url: https://www.backstage.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Casting
+  - Acting
+  - Entertainment
+featured: false
+markdown: |-
+  ## Overview
+
+  Backstage is a ChatGPT app for finding casting calls and jobs.
+
+  ## Key Features
+
+  - Acting casting calls
+  - Crew casting calls
+  - Job discovery
+
+  ## Pricing
+
+  Freemium (free tier available, paid for advanced features).
+brand: Backstage
+updated_at: 2026-11-29 04:00

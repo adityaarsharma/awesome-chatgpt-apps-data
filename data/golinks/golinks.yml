@@ -1,0 +1,34 @@
+name: GoLinks
+description: A ChatGPT app for memorable short links to company resources,
+  creating and looking up go-links to reach internal company resources fast.
+  Built on the OpenAI Apps SDK. Free to use within ChatGPT; no separate pricing
+  listed.
+source_url: https://chatgpt.com/apps/golinks/asdk_app_6a2c9f4e240c8191b5ae7c28b0dde153
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  GoLinks is a ChatGPT app for creating and looking up memorable short links
+  (go-links) to internal company resources.
+
+
+  ## Features
+
+
+  - Create short links to company resources
+
+  - Look up go-links
+
+  - Fast access to internal resources
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

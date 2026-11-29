@@ -1,0 +1,31 @@
+name: Lots of Lotteries
+description: Lottery results aggregator for checking Powerball, Mega Millions,
+  and state lotto results without leaving chat.
+source_url: https://chatgpt.com/apps/lots-of-lotteries
+category: Community Apps
+tags:
+  - Lottery
+  - Results
+  - Gambling
+featured: false
+markdown: |-
+  ## Overview
+
+  Lots of Lotteries is a lottery results aggregator.
+
+  ## Features
+
+  - Check Powerball results
+  - Check Mega Millions results
+  - State lotto results
+  - Lottery result aggregation
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Lots of Lotteries
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,28 @@
+name: Meeting Mate
+description: Meeting Mate is a ChatGPT app to access meeting recordings. It
+  finds and reviews recordings and details from past meetings.
+source_url: https://chatgpt.com/apps/meeting-mate/asdk_app_6a33481f1f4081918f931bd9da5e021e
+category: Partner Apps
+tags:
+  - meeting-recordings
+  - meeting-review
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Meeting Mate is a ChatGPT app for accessing meeting recordings.
+
+  ## Features
+
+  - Meeting recording access
+  - Recording review
+  - Meeting detail retrieval
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

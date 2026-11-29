@@ -1,0 +1,26 @@
+name: Sign.com
+description: "Create and sign documents online from ChatGPT. Use case: Create
+  and sign documents. Partner App for document signing."
+source_url: https://www.sign.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - E-Signature
+  - Document Signing
+featured: false
+markdown: |-
+  ## Overview
+
+  Sign.com is a ChatGPT app for creating and signing documents online.
+
+  ## Key Features
+
+  - Create documents
+  - Sign documents
+  - Online document signing
+
+  ## Pricing
+
+  Freemium (free tier available, paid for advanced features).
+brand: Sign.com
+updated_at: 2026-11-29 04:00

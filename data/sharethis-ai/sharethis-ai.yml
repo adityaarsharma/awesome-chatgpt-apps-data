@@ -1,0 +1,28 @@
+name: ShareThis AI
+description: ShareThis AI is a tool to manage ShareThis sharing widgets and
+  reporting. It manages your ShareThis account.
+source_url: https://sharethis.com
+category: Partner Apps
+tags:
+  - social-sharing
+  - widget-management
+  - reporting
+markdown: |-
+  ## Overview
+
+  ShareThis AI is a tool for managing ShareThis sharing widgets and reporting.
+
+  ## Features
+
+  - ShareThis widget management
+  - Reporting
+  - Account management
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service.
+updated_at: 2026-11-29 04:00

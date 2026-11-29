@@ -1,0 +1,28 @@
+name: Qu Review
+description: "Get a reviewed second opinion from ChatGPT. Use case: Submit your
+  work to get a reviewed second opinion and feedback. Community App for work
+  review."
+source_url: https://chatgpt.com/apps/qu-review/asdk_app_699f1bb1c5ac819182dfee0b2d2ed99f
+category: Community Apps
+tags:
+  - Community Apps
+  - Review
+  - Feedback
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  Qu Review is a ChatGPT app for getting a reviewed second opinion.
+
+  ## Key Features
+
+  - Submit work for review
+  - Get second opinion
+  - Feedback
+
+  ## Pricing
+
+  Free.
+brand: Qu Review
+updated_at: 2026-11-29 04:00

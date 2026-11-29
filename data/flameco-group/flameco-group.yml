@@ -1,0 +1,29 @@
+name: Flameco Group
+description: Flameco Group is a ChatGPT app for discovering sustainable
+  materials. It helps find sustainable building materials and architectural
+  finishes. Available through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/flameco-group
+category: Community Apps
+tags:
+  - building-materials
+  - sustainable-architecture
+featured: false
+markdown: |-
+  ## Overview
+
+  Flameco Group is a ChatGPT app for discovering sustainable materials.
+
+  ## Features
+
+  - Find sustainable building materials
+  - Architectural finishes
+  - Sustainable materials discovery within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

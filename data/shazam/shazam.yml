@@ -1,0 +1,36 @@
+name: Shazam
+description: A song identification app that identifies tracks from audio
+  snippets or descriptions. It is listed under Audio and Music in the community
+  ChatGPT apps directory. Pricing is determined by the service provider and is
+  not specified in the directory listing.
+source_url: https://www.shazam.com
+category: Partner Apps
+tags:
+  - song identification
+  - music recognition
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Shazam is a song identification app built on OpenAI's Apps SDK. It identifies
+  tracks from audio snippets or descriptions.
+
+
+  ## Features
+
+
+  - Identify songs from audio snippets
+
+  - Identify songs from descriptions
+
+  - Use case: song identification
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Shazam
+updated_at: 2026-11-29 04:00

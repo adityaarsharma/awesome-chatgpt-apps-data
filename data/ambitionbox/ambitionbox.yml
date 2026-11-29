@@ -1,0 +1,40 @@
+name: AmbitionBox
+description: Company reviews and salary data platform. Enables users to research
+  company reviews and typical salaries before applying for jobs.
+source_url: https://chatgpt.com/apps/ambitionbox/asdk_app_698c7b3350e881919af205c1652a4503
+category: Community Apps
+tags:
+  - Company Reviews
+  - Salary Data
+  - Job Search
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AmbitionBox provides company reviews and salary data for job seekers to
+  research employers.
+
+
+  ## Features
+
+
+  - Access company reviews
+
+  - View typical salary data
+
+  - Research employers before applying
+
+
+  ## Pricing
+
+
+  Not specified.
+
+
+  ## Deployment
+
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: AmbitionBox
+updated_at: 2026-11-29 04:00

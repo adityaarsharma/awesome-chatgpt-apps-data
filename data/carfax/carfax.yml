@@ -1,0 +1,26 @@
+name: CARFAX
+description: Vehicle history reports and car shopping service. Users can shop
+  new and used cars and access vehicle history information.
+source_url: https://www.carfax.com
+category: Partner Apps
+tags:
+  - automotive
+  - vehicle-history
+  - car-shopping
+featured: false
+markdown: |-
+  ## Overview
+
+  CARFAX provides vehicle history reports and car shopping services.
+
+  ## Features
+
+  - Vehicle history reports
+  - New and used car shopping
+  - Vehicle information lookup
+
+  ## Pricing
+
+  Free browsing; paid vehicle history reports.
+brand: CARFAX
+updated_at: 2026-11-29 04:00

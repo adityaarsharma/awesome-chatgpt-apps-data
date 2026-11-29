@@ -1,0 +1,26 @@
+name: DoneDeal
+description: Irish vehicle and classifieds marketplace for finding new and used cars.
+source_url: https://www.donedeal.ie
+category: Partner Apps
+tags:
+  - automotive
+  - marketplace
+  - ireland
+  - classifieds
+featured: false
+markdown: |-
+  ## Overview
+
+  DoneDeal is an Irish vehicle and classifieds marketplace.
+
+  ## Features
+
+  - Irish vehicle marketplace
+  - New and used car listings
+  - Classifieds advertisements
+
+  ## Pricing
+
+  Free to browse; paid listings for dealers.
+brand: DoneDeal
+updated_at: 2026-11-29 04:00

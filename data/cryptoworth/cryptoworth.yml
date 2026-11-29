@@ -1,0 +1,26 @@
+name: Cryptoworth
+description: Crypto portfolio and accounting data app for ChatGPT. Lets users
+  read their crypto portfolio holdings and accounting data.
+source_url: https://chatgpt.com/apps/cryptoworth/asdk_app_6a050885bc648191a907c24ab91f8f24
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Crypto
+  - Portfolio
+  - Accounting
+featured: false
+markdown: |-
+  ## Overview
+
+  Cryptoworth is a ChatGPT app for crypto portfolio and accounting data.
+
+  ## Features
+
+  - Read crypto portfolio holdings
+  - Access crypto accounting data
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

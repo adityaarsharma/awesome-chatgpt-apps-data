@@ -1,0 +1,35 @@
+name: KrystalView
+description: A website analytics reporting app that pulls website analytics
+  evidence and traffic insights for a site. It is listed under Analytics and
+  Data in the community ChatGPT apps directory. Pricing is determined by the
+  service provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/krystalview/asdk_app_6a2534eb69588191a6e1a9d3dbff642d
+category: Community Apps
+tags:
+  - website analytics
+  - traffic insights
+featured: false
+markdown: >-
+  ## Overview
+
+
+  KrystalView is a website analytics reporting app built on OpenAI's Apps SDK.
+  It pulls website analytics evidence and traffic insights for a site.
+
+
+  ## Features
+
+
+  - Website analytics reporting
+
+  - Traffic insights
+
+  - Use case: website analytics
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,25 @@
+name: FinancialReports
+description: Company filings and financial data app for ChatGPT. Lets users look
+  up company filings and financial statements.
+source_url: https://chatgpt.com/apps/financialreports/asdk_app_6a310f6f81e08191b27429735ce3060c
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Company Filings
+  - Financial Statements
+featured: false
+markdown: |-
+  ## Overview
+
+  FinancialReports is a ChatGPT app for company filings and financial data.
+
+  ## Features
+
+  - Look up company filings
+  - Access financial statements
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

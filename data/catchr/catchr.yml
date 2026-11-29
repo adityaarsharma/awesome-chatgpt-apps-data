@@ -1,0 +1,28 @@
+name: Catchr
+description: Catchr is a ChatGPT app for marketing data analysis and reporting.
+  It pulls and analyzes marketing data into clear reports.
+source_url: https://chatgpt.com/apps/catchr/asdk_app_69e78df330808191bc4f4dec232da97e
+category: Partner Apps
+tags:
+  - marketing-analytics
+  - reporting
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Catchr is a ChatGPT app for marketing data analysis and reporting.
+
+  ## Features
+
+  - Marketing data analysis
+  - Reporting
+  - Data visualization
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

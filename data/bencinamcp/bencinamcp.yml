@@ -1,0 +1,27 @@
+name: BencinaMCP
+description: Chile fuel price monitor that lets users check current gas prices
+  at fuel stations across Chile through an MCP integration.
+source_url: https://chatgpt.com/apps/bencinamcp/asdk_app_6a06586802bc81919a1859a41eade139
+category: Community Apps
+tags:
+  - automotive
+  - fuel
+  - chile
+  - mcp
+featured: false
+markdown: |-
+  ## Overview
+
+  BencinaMCP is a ChatGPT app for monitoring fuel prices in Chile.
+
+  ## Features
+
+  - Chile fuel price monitoring
+  - Gas station price lookup
+  - Fuel cost comparison
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

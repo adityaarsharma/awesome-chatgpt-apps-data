@@ -1,0 +1,28 @@
+name: Kahoot!
+description: "Create interactive quizzes from ChatGPT. Use case: Generate a
+  Kahoot quiz game for a class or training session. Partner App for quiz
+  creation."
+source_url: https://chatgpt.com/apps/kahoot/asdk_app_6992711879b48191b818f44be2767fbe
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Quiz
+  - Education
+  - Interactive
+featured: false
+markdown: |-
+  ## Overview
+
+  Kahoot! is a ChatGPT app for creating interactive quizzes.
+
+  ## Key Features
+
+  - Generate Kahoot quiz games
+  - Class quizzes
+  - Training session quizzes
+
+  ## Pricing
+
+  Freemium (free tier available, paid for advanced features).
+brand: Kahoot
+updated_at: 2026-11-29 04:00

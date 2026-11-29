@@ -1,0 +1,34 @@
+name: Maersk
+description: A container shipment tracking service to track Maersk containers
+  and shipments by booking number. Official website is maersk.com.
+  Paid/commercial logistics service; pricing varies by shipment.
+source_url: https://www.maersk.com
+category: Partner Apps
+tags:
+  - Paid
+  - API
+  - AI-Powered
+markdown: >-
+  ## Overview
+
+
+  Maersk is a container shipment tracking service for tracking containers and
+  shipments by booking number.
+
+
+  ## Features
+
+
+  - Track Maersk containers
+
+  - Track shipments by booking number
+
+  - Container shipment visibility
+
+
+  ## Pricing
+
+
+  Paid/commercial logistics service; pricing varies by shipment and service.
+brand: Maersk
+updated_at: 2026-11-29 04:00

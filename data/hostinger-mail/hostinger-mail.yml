@@ -1,0 +1,26 @@
+name: Hostinger Mail
+description: Hostinger email service for reading and managing your Hostinger
+  email inbox from ChatGPT.
+source_url: https://chatgpt.com/apps/hostinger-mail/asdk_app_6a323a8a890c819190480c9044395170
+category: Community Apps
+tags:
+  - email
+  - inbox-management
+  - hostinger
+featured: false
+markdown: |-
+  ## Overview
+
+  Hostinger Mail is a ChatGPT app for Hostinger email service.
+
+  ## Features
+
+  - Email reading
+  - Inbox management
+  - Hostinger email integration
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: Hostinger
+updated_at: 2026-11-29 04:00

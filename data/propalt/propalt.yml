@@ -1,0 +1,31 @@
+name: Propalt
+description: Propalt is a ChatGPT app for UK property data and insights. It
+  looks up property data and market insights for a UK address. Available through
+  the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/propalt/asdk_app_69e5be7461d88191814dabaea57e77a1
+category: Community Apps
+tags:
+  - real-estate
+  - uk
+  - property-data
+  - market-insights
+featured: false
+markdown: |-
+  ## Overview
+
+  Propalt is a ChatGPT app for UK property data and insights.
+
+  ## Features
+
+  - Look up property data
+  - Market insights for UK address
+  - Property data within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

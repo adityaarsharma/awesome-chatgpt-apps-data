@@ -1,0 +1,27 @@
+name: PayPal
+description: Payments and business tools app for ChatGPT. Supports payment
+  processing, invoicing, and business tooling.
+source_url: https://www.paypal.com
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Payments
+  - Invoicing
+  - Business Tools
+featured: false
+markdown: |-
+  ## Overview
+
+  PayPal is a ChatGPT app for payments and business tools.
+
+  ## Features
+
+  - Payment processing
+  - Invoicing
+  - Business tooling
+
+  ## Pricing
+
+  Pricing details are available on the website.
+updated_at: 2026-11-29 04:00

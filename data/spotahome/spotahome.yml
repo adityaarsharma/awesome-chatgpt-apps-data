@@ -1,0 +1,30 @@
+name: Spotahome
+description: Spotahome is a ChatGPT app for finding rental homes. It searches
+  mid- to long-term rental homes in a city and shortlists listings. Available
+  through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/spotahome/asdk_app_6a15610ca5b081919a90e84aba7eceb6
+category: Community Apps
+tags:
+  - rental-homes
+  - mid-term-rental
+  - long-term-rental
+featured: false
+markdown: |-
+  ## Overview
+
+  Spotahome is a ChatGPT app for finding rental homes.
+
+  ## Features
+
+  - Search mid- to long-term rental homes
+  - Shortlist listings
+  - Rental home search within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

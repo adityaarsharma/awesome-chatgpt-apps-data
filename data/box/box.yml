@@ -1,0 +1,35 @@
+name: Box
+description: "Securely access Box content from ChatGPT. Use case: Enterprise
+  file storage, secure document access. Partner App for enterprise file
+  storage."
+source_url: https://www.box.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - File Storage
+  - Enterprise
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Box is a ChatGPT app for securely accessing Box content and enterprise file
+  storage.
+
+
+  ## Key Features
+
+
+  - Secure file access
+
+  - Enterprise document management
+
+  - Secure document sharing
+
+
+  ## Pricing
+
+
+  Paid (Box enterprise subscription).
+brand: Box
+updated_at: 2026-11-29 04:00

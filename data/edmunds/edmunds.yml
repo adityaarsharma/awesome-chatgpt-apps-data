@@ -1,0 +1,28 @@
+name: Edmunds
+description: Vehicle valuation and car research platform offering instant offers
+  for cars. Users can get trade-in, private-party, and Fair Purchase Price
+  values.
+source_url: https://www.edmunds.com
+category: Partner Apps
+tags:
+  - automotive
+  - vehicle-valuation
+  - car-research
+featured: false
+markdown: |-
+  ## Overview
+
+  Edmunds is a vehicle valuation and car research platform.
+
+  ## Features
+
+  - Vehicle valuation
+  - Instant offers for cars
+  - Trade-in and private-party pricing
+  - Fair Purchase Price values
+
+  ## Pricing
+
+  Free browsing; vehicle sales at market prices.
+brand: Edmunds
+updated_at: 2026-11-29 04:00

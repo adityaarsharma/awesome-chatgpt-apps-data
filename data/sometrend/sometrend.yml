@@ -1,0 +1,36 @@
+name: Sometrend
+description: A Korean social trends app that tracks Korean social media trends
+  and brand sentiment. It is listed under Analytics and Data in the community
+  ChatGPT apps directory. Pricing is determined by the service provider and is
+  not specified in the directory listing.
+source_url: https://some.co.kr
+category: Partner Apps
+tags:
+  - social trends
+  - Korea
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Sometrend is a Korean social trends app built on OpenAI's Apps SDK. It tracks
+  Korean social media trends and brand sentiment.
+
+
+  ## Features
+
+
+  - Korean social media trends
+
+  - Brand sentiment
+
+  - Use case: social trends analysis
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Sometrend
+updated_at: 2026-11-29 04:00

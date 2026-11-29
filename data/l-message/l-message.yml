@@ -1,0 +1,28 @@
+name: L Message
+description: LINE message archive search tool for searching saved LINE message
+  data and customer conversation history saved via L Message (LMe), the Japanese
+  SMB CRM.
+source_url: https://chatgpt.com/apps/l-message
+category: Community Apps
+tags:
+  - line
+  - message-archive
+  - crm
+  - japan
+featured: false
+markdown: |-
+  ## Overview
+
+  L Message is a ChatGPT app for searching saved LINE message data.
+
+  ## Features
+
+  - LINE message archive search
+  - Customer conversation history
+  - Japanese SMB CRM integration
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

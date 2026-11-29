@@ -1,0 +1,27 @@
+name: Primitive
+description: Email platform for AI agents for giving an AI agent an email inbox
+  to send and receive messages.
+source_url: https://chatgpt.com/apps/primitive/asdk_app_6a25e1d409008191a30d80366aaad5e5
+category: Community Apps
+tags:
+  - email
+  - ai-agents
+  - inbox
+  - agent-communication
+featured: false
+markdown: |-
+  ## Overview
+
+  Primitive is a ChatGPT app for AI agent email.
+
+  ## Features
+
+  - AI agent email inbox
+  - Message sending and receiving
+  - Agent communication
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

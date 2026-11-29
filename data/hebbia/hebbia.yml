@@ -1,0 +1,29 @@
+name: Hebbia
+description: AI platform built for finance app for ChatGPT. Supports deep
+  research over filings, earnings, and deal documents for banking, PE, and asset
+  management.
+source_url: https://www.hebbia.com/
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Finance
+  - Deep Research
+  - Filings
+featured: false
+markdown: |-
+  ## Overview
+
+  Hebbia is a ChatGPT app - an AI platform built for finance.
+
+  ## Features
+
+  - Deep research over filings
+  - Earnings research
+  - Deal documents research
+  - Banking, PE, and asset management
+
+  ## Pricing
+
+  Pricing details are available on the website.
+updated_at: 2026-11-29 04:00

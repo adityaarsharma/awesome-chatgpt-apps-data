@@ -1,0 +1,38 @@
+name: Flygresor.se
+description: Swedish flight price comparison app for comparing flight prices
+  across 800+ airlines and 35+ travel agencies for travel from Sweden. Users can
+  compare flight prices from Sweden through ChatGPT.
+source_url: https://www.flygresor.se
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Flights
+  - Sweden
+  - Price Comparison
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Flygresor.se is a ChatGPT app that enables users to compare flight prices
+  across 800+ airlines and 35+ travel agencies for travel from Sweden.
+
+
+  ## Features
+
+
+  - Swedish flight price comparison
+
+  - Airline price comparison
+
+  - Travel agency price comparison
+
+  - Flight search from Sweden
+
+
+  ## Pricing
+
+
+  Free to search within ChatGPT. Flight bookings vary by airline and agency.
+brand: Flygresor.se
+updated_at: 2026-11-29 04:00

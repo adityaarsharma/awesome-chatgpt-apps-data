@@ -1,0 +1,28 @@
+name: G2 MCP
+description: G2 MCP is a ChatGPT app that provides buyer-intent data from G2. It
+  surfaces real buyer behavior and intent signals from G2 for sales teams.
+source_url: https://chatgpt.com/apps/g2-mcp/asdk_app_6998622475e081918795d4f4c5e42df4
+category: Partner Apps
+tags:
+  - buyer-intent
+  - sales-intelligence
+  - G2
+markdown: |-
+  ## Overview
+
+  G2 MCP is a ChatGPT app that surfaces buyer-intent data from G2.
+
+  ## Features
+
+  - Buyer-intent data from G2
+  - Buyer behavior signals
+  - Sales team intelligence
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

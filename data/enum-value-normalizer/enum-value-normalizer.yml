@@ -1,0 +1,35 @@
+name: Enum Value Normalizer
+description: Normalize enum values in data. Enables standardizing inconsistent
+  enum values across a dataset through ChatGPT integration.
+source_url: https://chatgpt.com/apps/enum-value-normalizer/asdk_app_6a0809d7ba28819184457492936bd6dd
+category: Dev & Testing Tools
+tags:
+  - Data Cleaning
+  - AI-Powered
+  - Developer Tools
+markdown: >
+  ## Overview
+
+
+  Enum Value Normalizer enables normalizing enum values in data, allowing users
+  to standardize inconsistent enum values across a dataset via ChatGPT.
+
+
+  ## Features
+
+
+  - Normalize enum values in data
+
+  - Standardize inconsistent enum values
+
+  - Across a dataset
+
+  - Integrated as a ChatGPT app connector
+
+
+  ## Pricing
+
+
+  Contact the vendor for pricing details.
+brand: Enum Value Normalizer
+updated_at: 2026-11-29 04:00

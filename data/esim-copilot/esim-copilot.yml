@@ -1,0 +1,28 @@
+name: eSIM Copilot
+description: A ChatGPT app for buying and managing eSIMs. Browse and purchase
+  eSIM data plans for travel.
+source_url: https://chatgpt.com/apps/esim-copilot
+category: Community Apps
+tags:
+  - esim
+  - travel
+  - data-plans
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  eSIM Copilot is a ChatGPT app for buying and managing eSIMs.
+
+  ## Features
+
+  - Browse eSIM data plans
+  - Purchase eSIMs for travel
+  - Manage eSIM data plans
+
+  ## Pricing
+
+  Free to use as a ChatGPT app; eSIM data plans are paid.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

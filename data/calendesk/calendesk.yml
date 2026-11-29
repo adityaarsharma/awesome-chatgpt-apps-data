@@ -1,0 +1,26 @@
+name: Calendesk
+description: Scheduling and booking assistant for setting up appointment booking
+  and managing schedules through ChatGPT.
+source_url: https://chatgpt.com/apps/calendesk/asdk_app_69b111b3d72c81918128da7afb1318a3
+category: Community Apps
+tags:
+  - scheduling
+  - booking
+  - appointments
+featured: false
+markdown: |-
+  ## Overview
+
+  Calendesk is a ChatGPT app for scheduling and booking management.
+
+  ## Features
+
+  - Appointment booking setup
+  - Schedule management
+  - Booking assistant
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

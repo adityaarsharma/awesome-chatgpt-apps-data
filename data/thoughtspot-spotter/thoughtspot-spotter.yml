@@ -1,0 +1,36 @@
+name: ThoughtSpot Spotter
+description: An AI data analyst app that enables natural-language BI queries
+  against enterprise data. It is listed under Analytics and Data in the
+  community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://www.thoughtspot.com
+category: Partner Apps
+tags:
+  - BI
+  - natural language queries
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ThoughtSpot Spotter is an AI data analyst app built on OpenAI's Apps SDK. It
+  enables natural-language BI queries against enterprise data.
+
+
+  ## Features
+
+
+  - Natural-language BI queries
+
+  - Enterprise data analysis
+
+  - Use case: AI data analyst
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: ThoughtSpot
+updated_at: 2026-11-29 04:00

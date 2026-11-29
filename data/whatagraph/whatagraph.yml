@@ -1,0 +1,36 @@
+name: Whatagraph
+description: A marketing analytics and reporting app that pulls marketing
+  performance data together into reports. It is listed under Analytics and Data
+  in the community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/whatagraph/asdk_app_6a0db03032d081918aa53b131d9ee9ff
+category: Partner Apps
+tags:
+  - marketing analytics
+  - reporting
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Whatagraph is a marketing analytics and reporting app built on OpenAI's Apps
+  SDK. It pulls marketing performance data together into reports.
+
+
+  ## Features
+
+
+  - Marketing performance data
+
+  - Reports
+
+  - Use case: marketing analytics
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Whatagraph
+updated_at: 2026-11-29 04:00

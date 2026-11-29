@@ -1,0 +1,35 @@
+name: Error Log Parser
+description: Parse and analyze error logs. Enables pasting raw error logs to
+  extract and structure the key failures through ChatGPT integration.
+source_url: https://chatgpt.com/apps/error-log-parser/asdk_app_6a12a4ef27208191badcc52133b59f75
+category: Dev & Testing Tools
+tags:
+  - AI-Powered
+  - Error Logs
+  - Debugging
+markdown: >
+  ## Overview
+
+
+  Error Log Parser enables parsing and analyzing error logs, allowing users to
+  paste raw error logs to extract and structure the key failures via ChatGPT.
+
+
+  ## Features
+
+
+  - Parse and analyze error logs
+
+  - Paste raw error logs
+
+  - Extract and structure key failures
+
+  - Integrated as a ChatGPT app connector
+
+
+  ## Pricing
+
+
+  Contact the vendor for pricing details.
+brand: Error Log Parser
+updated_at: 2026-11-29 04:00

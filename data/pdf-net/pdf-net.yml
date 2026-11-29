@@ -1,0 +1,26 @@
+name: PDF net
+description: "Generate and edit PDFs from ChatGPT. Use case: Create, edit, and
+  convert PDF documents. Partner App for PDF generation."
+source_url: https://chatgpt.com/apps/pdf-net/asdk_app_6a1d92a960208191a307a35c35722eec
+category: Partner Apps
+tags:
+  - Partner Apps
+  - PDF
+  - Generation
+featured: false
+markdown: |-
+  ## Overview
+
+  PDF net is a ChatGPT app for generating and editing PDFs.
+
+  ## Key Features
+
+  - Generate PDF documents
+  - Edit PDFs
+  - Convert PDF documents
+
+  ## Pricing
+
+  Paid.
+brand: PDF net
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,37 @@
+name: Real-Time LCA MCP Server
+description: A full building life-cycle assessment app that calculates the
+  environmental life-cycle impact of a building design. It is listed under
+  Analytics and Data in the community ChatGPT apps directory. Pricing is
+  determined by the service provider and is not specified in the directory
+  listing.
+source_url: https://chatgpt.com/apps/real-time-lca-mcp-server/asdk_app_69f0459f7b508191a7cc3188d4f1a2ff
+category: Community Apps
+tags:
+  - life-cycle assessment
+  - environmental impact
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Real-Time LCA MCP Server is a full building life-cycle assessment app built on
+  OpenAI's Apps SDK. It calculates the environmental life-cycle impact of a
+  building design.
+
+
+  ## Features
+
+
+  - Building life-cycle assessment
+
+  - Environmental impact calculation
+
+  - Use case: LCA calculation
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

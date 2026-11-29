@@ -1,0 +1,31 @@
+name: SeatGeek
+description: A platform for buying event tickets. Sports, concert, and theater
+  ticket marketplace.
+source_url: https://seatgeek.com
+category: Community Apps
+tags:
+  - event-tickets
+  - sports-tickets
+  - concert-tickets
+  - theater-tickets
+  - ticket-marketplace
+  - paid
+featured: false
+markdown: |-
+  ## Overview
+
+  SeatGeek is a platform for buying event tickets.
+
+  ## Features
+
+  - Sports ticket marketplace
+  - Concert ticket marketplace
+  - Theater ticket marketplace
+
+  ## Pricing
+
+  Paid - ticket prices vary by event.
+brand: SeatGeek
+brand_logo_url: https://seatgeek.com/favicon.ico
+images: []
+updated_at: 2026-11-29 04:00

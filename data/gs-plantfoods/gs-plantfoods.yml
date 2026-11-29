@@ -1,0 +1,30 @@
+name: GS Plantfoods
+description: Organic plant care discovery platform for finding and using organic
+  plant-care products and routines.
+source_url: https://chatgpt.com/apps/gs-plantfoods
+category: Community Apps
+tags:
+  - Plant Care
+  - Organic
+  - Gardening
+featured: false
+markdown: |-
+  ## Overview
+
+  GS Plantfoods is an organic plant care discovery platform.
+
+  ## Features
+
+  - Find organic plant-care products
+  - Discover plant-care routines
+  - Organic gardening resources
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: GS Plantfoods
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,27 @@
+name: CardChain AI
+description: "Sports and Pokemon card AI from ChatGPT. Use case: Identifying,
+  valuing, and discussing trading cards. Community App for trading cards."
+source_url: https://chatgpt.com/apps/cardchain-ai
+category: Community Apps
+tags:
+  - Community Apps
+  - Trading Cards
+  - AI
+  - Entertainment
+featured: false
+markdown: |-
+  ## Overview
+
+  CardChain AI is a ChatGPT app for sports and Pokemon card AI.
+
+  ## Key Features
+
+  - Identify trading cards
+  - Value trading cards
+  - Discuss trading cards
+
+  ## Pricing
+
+  Free.
+brand: CardChain AI
+updated_at: 2026-11-29 04:00

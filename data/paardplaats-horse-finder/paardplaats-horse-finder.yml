@@ -1,0 +1,30 @@
+name: Paardplaats Horse Finder
+description: Horse marketplace search platform for finding horses for sale
+  worldwide by breed, discipline, and price.
+source_url: https://www.paardplaats.nl
+category: Partner Apps
+tags:
+  - Horses
+  - Marketplace
+  - Equestrian
+featured: false
+markdown: |-
+  ## Overview
+
+  Paardplaats Horse Finder is a horse marketplace search platform.
+
+  ## Features
+
+  - Find horses for sale worldwide
+  - Search by breed, discipline, and price
+  - Horse marketplace directory
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted web platform.
+brand: Paardplaats
+updated_at: 2026-11-29 04:00

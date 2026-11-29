@@ -1,0 +1,28 @@
+name: PageShare
+description: HTML page publisher for publishing and password-protecting
+  AI-generated HTML pages to share through ChatGPT.
+source_url: https://chatgpt.com/apps/pageshare/asdk_app_6a13a2500194819184429920c9b66c41
+category: Community Apps
+tags:
+  - html-publishing
+  - password-protected
+  - shareable
+  - ai-generated
+featured: false
+markdown: |-
+  ## Overview
+
+  PageShare is a ChatGPT app for sharing and protecting generated HTML.
+
+  ## Features
+
+  - HTML page publishing
+  - Password protection
+  - Shareable pages
+  - AI-generated HTML
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,35 @@
+name: Subdivide
+description: A metronome and click-track generator app that builds complex click
+  tracks and practice metronomes for musicians. It is listed under Audio and
+  Music in the community ChatGPT apps directory. Pricing is determined by the
+  service provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/subdivide
+category: Community Apps
+tags:
+  - click track
+  - metronome
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Subdivide is a metronome and click-track generator app built on OpenAI's Apps
+  SDK. It builds complex click tracks and practice metronomes for musicians.
+
+
+  ## Features
+
+
+  - Complex click tracks
+
+  - Practice metronomes
+
+  - Use case: click track generation
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,25 @@
+name: Billabex
+description: Manage payment follow-ups app for ChatGPT. Supports automated
+  invoice and payment follow-up workflows.
+source_url: https://billabex.com
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Invoicing
+  - Payments
+featured: false
+markdown: |-
+  ## Overview
+
+  Billabex is a ChatGPT app for managing payment follow-ups.
+
+  ## Features
+
+  - Automated invoice follow-up
+  - Automated payment follow-up workflows
+
+  ## Pricing
+
+  Pricing details are available on the website.
+updated_at: 2026-11-29 04:00

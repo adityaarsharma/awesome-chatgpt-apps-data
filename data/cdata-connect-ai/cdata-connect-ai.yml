@@ -1,0 +1,42 @@
+name: CData Connect AI
+description: A managed MCP for 350+ data sources that enables querying
+  databases, SaaS APIs, and warehouses through a single MCP endpoint without
+  writing connection code. It is listed under Analytics and Data in the
+  community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://cloud.cdata.com
+category: Partner Apps
+tags:
+  - MCP
+  - data connectors
+featured: false
+markdown: >-
+  ## Overview
+
+
+  CData Connect AI is a managed MCP for 350+ data sources built on OpenAI's Apps
+  SDK. It enables querying databases, SaaS APIs, and warehouses through a single
+  MCP endpoint without writing connection code.
+
+
+  ## Features
+
+
+  - Managed MCP
+
+  - 350+ data sources
+
+  - Query databases, SaaS APIs, and warehouses
+
+  - Single MCP endpoint
+
+  - Use case: data connectivity
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: CData
+updated_at: 2026-11-29 04:00

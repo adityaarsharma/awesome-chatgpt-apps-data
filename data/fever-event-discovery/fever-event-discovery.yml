@@ -1,0 +1,31 @@
+name: Fever Event Discovery
+description: A platform for live event and experience discovery. Finding
+  concerts, immersive experiences, and tours across 200+ cities.
+source_url: https://feverup.com
+category: Community Apps
+tags:
+  - event-discovery
+  - concerts
+  - immersive-experiences
+  - tours
+  - paid
+featured: false
+markdown: |-
+  ## Overview
+
+  Fever Event Discovery is a platform for live event and experience discovery.
+
+  ## Features
+
+  - Find concerts
+  - Discover immersive experiences
+  - Book tours
+  - Coverage across 200+ cities
+
+  ## Pricing
+
+  Free to browse; event and experience prices vary.
+brand: Fever
+brand_logo_url: https://feverup.com/favicon.ico
+images: []
+updated_at: 2026-11-29 04:00

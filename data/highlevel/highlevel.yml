@@ -1,0 +1,33 @@
+name: HighLevel
+description: Interact with your CRM data. Enables querying and updating leads
+  and contacts in your HighLevel CRM through ChatGPT integration.
+source_url: https://chatgpt.com/apps/highlevel/asdk_app_69402343886881919c40ceb13a6ea1c2
+category: Partner Apps
+tags:
+  - CRM
+  - AI-Powered
+  - Sales
+markdown: >
+  ## Overview
+
+
+  HighLevel enables interacting with CRM data, allowing users to query and
+  update leads and contacts in their HighLevel CRM through ChatGPT.
+
+
+  ## Features
+
+
+  - Query and update CRM data
+
+  - Manage leads and contacts
+
+  - Integrated as a ChatGPT app connector
+
+
+  ## Pricing
+
+
+  Contact the vendor for pricing details.
+brand: HighLevel
+updated_at: 2026-11-29 04:00

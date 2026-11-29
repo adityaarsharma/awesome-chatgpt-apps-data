@@ -1,0 +1,28 @@
+name: Sequel.io
+description: Sequel.io is a ChatGPT app that serves as a webinar repurposing
+  tool. It turns webinar recordings into clips, posts, and on-demand content.
+source_url: https://chatgpt.com/apps/sequel-io
+category: Partner Apps
+tags:
+  - webinar-repurposing
+  - content-repurposing
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Sequel.io is a ChatGPT app for repurposing webinar content.
+
+  ## Features
+
+  - Webinar recording to clips conversion
+  - Social post creation from webinars
+  - On-demand content generation
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

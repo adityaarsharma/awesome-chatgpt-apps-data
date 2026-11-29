@@ -1,0 +1,26 @@
+name: Standvirtual
+description: Portuguese vehicle marketplace for finding new and used cars for
+  sale in Portugal.
+source_url: https://www.standvirtual.com
+category: Partner Apps
+tags:
+  - automotive
+  - marketplace
+  - portugal
+featured: false
+markdown: |-
+  ## Overview
+
+  Standvirtual is a Portuguese vehicle marketplace.
+
+  ## Features
+
+  - Portuguese car marketplace search
+  - New and used vehicle listings
+  - Vehicle browsing
+
+  ## Pricing
+
+  Free to browse; paid listings for dealers.
+brand: Standvirtual
+updated_at: 2026-11-29 04:00

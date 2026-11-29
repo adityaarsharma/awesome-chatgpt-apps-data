@@ -1,0 +1,30 @@
+name: SonicJobs
+description: Hourly and gig job search and application platform for finding and
+  applying to jobs.
+source_url: https://sonicjobs.com
+category: Partner Apps
+tags:
+  - Hourly Jobs
+  - Gig Work
+  - Job Search
+featured: false
+markdown: |-
+  ## Overview
+
+  SonicJobs is a job search platform for hourly and gig work opportunities.
+
+  ## Features
+
+  - Find and apply to hourly and gig jobs
+  - Job search and application
+  - Flexible work opportunities
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted web platform.
+brand: SonicJobs
+updated_at: 2026-11-29 04:00

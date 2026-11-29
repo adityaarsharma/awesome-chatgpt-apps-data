@@ -1,0 +1,29 @@
+name: Notion
+description: Notion is a tool to create docs, tasks, databases. It provides
+  notes, docs, databases, and team wikis.
+source_url: https://www.notion.so
+category: Partner Apps
+tags:
+  - note-taking
+  - documentation
+  - team-wikis
+markdown: |-
+  ## Overview
+
+  Notion is a tool for creating docs, tasks, and databases.
+
+  ## Features
+
+  - Notes and docs creation
+  - Task management
+  - Database creation
+  - Team wikis
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service, desktop and mobile apps.
+updated_at: 2026-11-29 04:00

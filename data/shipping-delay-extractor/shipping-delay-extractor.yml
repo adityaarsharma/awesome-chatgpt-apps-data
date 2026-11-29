@@ -1,0 +1,33 @@
+name: Shipping Delay Extractor
+description: A ChatGPT app that extracts shipping delay details, pulling delay
+  reasons, dates, and tracking fields from shipping notifications. Built on the
+  OpenAI Apps SDK. Free to use within ChatGPT; no separate pricing listed.
+source_url: https://chatgpt.com/apps/shipping-delay-extractor/asdk_app_6a1d2782e0d081919f8ed98fa473ff09
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  Shipping Delay Extractor is a ChatGPT app for pulling delay reasons, dates,
+  and tracking fields from shipping notifications.
+
+
+  ## Features
+
+
+  - Extract shipping delay details
+
+  - Pull delay reasons and dates
+
+  - Tracking field extraction
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

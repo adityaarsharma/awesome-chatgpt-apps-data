@@ -1,0 +1,35 @@
+name: Adin Flights
+description: ChatGPT app for finding and booking flights in chat. Enables users
+  to search flight options and book tickets directly through the conversation.
+source_url: https://chatgpt.com/apps/adin-flights/asdk_app_6a0f0c6600ac8191adc1d94ee67bafc4
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Flights
+  - Travel
+  - Booking
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Adin Flights is a ChatGPT app that enables users to search flight options and
+  book tickets directly within the conversation.
+
+
+  ## Features
+
+
+  - Flight search
+
+  - Flight booking in chat
+
+  - Ticket purchase through conversation
+
+
+  ## Pricing
+
+
+  Pricing varies by route and airline. Free to search; paid flight bookings.
+brand: Adin Flights
+updated_at: 2026-11-29 04:00

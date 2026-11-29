@@ -1,0 +1,27 @@
+name: SharePoint Connector
+description: Document collaboration connector for searching and pulling from
+  shared sites and OneDrive.
+source_url: https://www.microsoft.com/sharepoint
+category: Partner Apps
+tags:
+  - connector
+  - sharepoint
+  - document-collaboration
+  - onedrive
+featured: false
+markdown: |-
+  ## Overview
+
+  SharePoint Connector is an OpenAI Connector for document collaboration access.
+
+  ## Features
+
+  - Shared site search
+  - OneDrive access
+  - Document collaboration
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: Microsoft
+updated_at: 2026-11-29 04:00

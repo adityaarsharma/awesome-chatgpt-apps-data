@@ -1,0 +1,29 @@
+name: Document360
+description: Document360 is a ChatGPT app to manage knowledge base content. It
+  searches, drafts, and updates articles in your knowledge base.
+source_url: https://chatgpt.com/apps/document360/asdk_app_6a27d8c19cd0819192c024710ccd05fc
+category: Partner Apps
+tags:
+  - knowledge-base
+  - documentation
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Document360 is a ChatGPT app for managing knowledge base content.
+
+  ## Features
+
+  - Knowledge base article search
+  - Article drafting
+  - Article updating
+  - Knowledge base management
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

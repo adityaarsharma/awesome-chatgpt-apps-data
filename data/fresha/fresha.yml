@@ -1,0 +1,31 @@
+name: Fresha
+description: Platform for booking local salon and spa services. Enables users to
+  find and book haircuts, massages, or beauty appointments nearby.
+source_url: https://chatgpt.com/apps/fresha/asdk_app_6a2030e52eb88191ad6a81fca66bed46
+category: Community Apps
+tags:
+  - Salon
+  - Spa
+  - Beauty
+  - Booking
+featured: false
+markdown: |-
+  ## Overview
+
+  Fresha is a platform for booking local salon and spa services.
+
+  ## Features
+
+  - Find salon and spa services
+  - Book haircuts, massages, beauty appointments
+  - Local service booking
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Fresha
+updated_at: 2026-11-29 04:00

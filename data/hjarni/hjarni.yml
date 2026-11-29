@@ -1,0 +1,28 @@
+name: Hjarni
+description: Hjarni is a ChatGPT app for notes that act as your AI's memory. It
+  persists personal notes that AI assistants can recall across conversations.
+source_url: https://chatgpt.com/apps/hjarni
+category: Partner Apps
+tags:
+  - ai-memory
+  - personal-notes
+  - persistent-memory
+markdown: |-
+  ## Overview
+
+  Hjarni is a ChatGPT app for notes that act as AI memory.
+
+  ## Features
+
+  - Personal note persistence
+  - AI recall across conversations
+  - Memory for AI assistants
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,27 @@
+name: mydeetz
+description: Digital contact card sharing tool for sharing your contact info
+  with a tap or QR code at events.
+source_url: https://chatgpt.com/apps/mydeetz
+category: Community Apps
+tags:
+  - contact-card
+  - digital-business-card
+  - qr-code
+  - networking
+featured: false
+markdown: |-
+  ## Overview
+
+  mydeetz is a ChatGPT app for digital contact card sharing.
+
+  ## Features
+
+  - Contact info sharing
+  - QR code sharing
+  - Event networking
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

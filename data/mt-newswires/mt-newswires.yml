@@ -1,0 +1,27 @@
+name: MT Newswires
+description: MT Newswires is a tool for real-time financial news. It provides a
+  real-time financial newswire.
+source_url: https://www.mtnewswires.com
+category: Partner Apps
+tags:
+  - financial-news
+  - newswire
+  - real-time
+markdown: |-
+  ## Overview
+
+  MT Newswires is a tool for real-time financial news.
+
+  ## Features
+
+  - Real-time financial newswire
+  - Financial news delivery
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service.
+updated_at: 2026-11-29 04:00

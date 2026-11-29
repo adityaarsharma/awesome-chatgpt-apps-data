@@ -1,0 +1,37 @@
+name: eDreams
+description: European flight booking app for finding the best deals on flights.
+  Users can search and book European flights through ChatGPT.
+source_url: https://www.edreams.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Flights
+  - Europe
+  - Booking
+featured: false
+markdown: >-
+  ## Overview
+
+
+  eDreams is a ChatGPT app that enables users to find the best deals on flights
+  and book European flights.
+
+
+  ## Features
+
+
+  - Flight search
+
+  - European flight booking
+
+  - Flight deal discovery
+
+  - Flight price comparison
+
+
+  ## Pricing
+
+
+  Pricing varies by route and airline. Free to search; paid flight bookings.
+brand: eDreams
+updated_at: 2026-11-29 04:00

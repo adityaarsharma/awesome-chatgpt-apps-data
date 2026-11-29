@@ -1,0 +1,30 @@
+name: SmartphoneKey
+description: SmartphoneKey is a ChatGPT app for smart-lock resident management.
+  It manages building access and resident permissions for smart locks. Available
+  through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/smartphonekey
+category: Community Apps
+tags:
+  - smart-locks
+  - resident-management
+  - building-access
+featured: false
+markdown: |-
+  ## Overview
+
+  SmartphoneKey is a ChatGPT app for smart-lock resident management.
+
+  ## Features
+
+  - Manage building access
+  - Manage resident permissions for smart locks
+  - Smart-lock management within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

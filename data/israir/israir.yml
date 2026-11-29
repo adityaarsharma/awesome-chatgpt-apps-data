@@ -1,0 +1,38 @@
+name: Israir
+description: Flights and vacation packages app for searching flights and
+  vacation packages. Users can find Israir flights and vacation deals for
+  destinations and dates through ChatGPT.
+source_url: https://chatgpt.com/apps/israir/asdk_app_6a00c08cf99081918e9e35635beb69af
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Flights
+  - Vacation Packages
+  - Israel
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Israir is a ChatGPT app that enables users to search for Israir flights and
+  vacation deals for destinations and dates.
+
+
+  ## Features
+
+
+  - Flight search
+
+  - Vacation package search
+
+  - Israir flight booking
+
+  - Vacation deal search
+
+
+  ## Pricing
+
+
+  Pricing varies by route and package. Free to search; paid bookings.
+brand: Israir
+updated_at: 2026-11-29 04:00

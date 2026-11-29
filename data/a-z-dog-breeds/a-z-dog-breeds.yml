@@ -1,0 +1,31 @@
+name: A-Z Dog Breeds
+description: Platform providing detailed information on every dog breed. Enables
+  users to look up breed temperament, size, grooming, and exercise needs.
+source_url: https://chatgpt.com/apps/a-z-dog-breeds
+category: Community Apps
+tags:
+  - Dog Breeds
+  - Pets
+  - Information
+featured: false
+markdown: |-
+  ## Overview
+
+  A-Z Dog Breeds provides detailed information on every dog breed.
+
+  ## Features
+
+  - Look up breed temperament
+  - View breed size information
+  - Grooming and exercise needs
+  - Comprehensive breed database
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: A-Z Dog Breeds
+updated_at: 2026-11-29 04:00

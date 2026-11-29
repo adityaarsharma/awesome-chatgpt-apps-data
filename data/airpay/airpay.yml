@@ -1,0 +1,25 @@
+name: airpay
+description: Payment insights and analytics app for ChatGPT. Lets users check
+  payment volumes and transaction insights for their business.
+source_url: https://chatgpt.com/apps/airpay/asdk_app_6a0d7e6523848191aa2a5f9e69dec22a
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Payments
+  - Analytics
+featured: false
+markdown: |-
+  ## Overview
+
+  airpay is a ChatGPT app for payment insights and analytics.
+
+  ## Features
+
+  - Check payment volumes
+  - Review transaction insights
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,33 @@
+name: MVP Adviser
+description: An app that assesses AI fit for an MVP by evaluating whether an AI
+  feature makes sense for a product MVP. It is listed under AI and ML in the
+  community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/mvp-adviser/asdk_app_69feec9028fc81919d28fd903c166cb0
+category: Community Apps
+tags:
+  - AI-Powered
+  - MVP
+featured: false
+markdown: >-
+  ## Overview
+
+
+  MVP Adviser is a ChatGPT app built on OpenAI's Apps SDK that helps assess AI
+  fit for an MVP.
+
+
+  ## Features
+
+
+  - Evaluate whether an AI feature makes sense for a product MVP
+
+  - Use case: AI fit assessment for MVP
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,33 @@
+name: Real Random
+description: A ChatGPT app that generates true random values, producing
+  cryptographically random numbers, picks, or strings. Built on the OpenAI Apps
+  SDK. Free to use within ChatGPT; no separate pricing listed.
+source_url: https://chatgpt.com/apps/real-random
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  Real Random is a ChatGPT app for generating cryptographically random numbers,
+  picks, or strings.
+
+
+  ## Features
+
+
+  - True random value generation
+
+  - Cryptographically random numbers
+
+  - Random picks and strings
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

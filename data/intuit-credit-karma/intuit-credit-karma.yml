@@ -1,0 +1,25 @@
+name: Intuit Credit Karma
+description: Credit insights and offers app for ChatGPT. Supports credit score
+  monitoring and financial product offers.
+source_url: https://www.creditkarma.com
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Credit Score
+  - Financial Products
+featured: false
+markdown: |-
+  ## Overview
+
+  Intuit Credit Karma is a ChatGPT app for credit insights and offers.
+
+  ## Features
+
+  - Credit score monitoring
+  - Financial product offers
+
+  ## Pricing
+
+  Pricing details are available on the website.
+updated_at: 2026-11-29 04:00

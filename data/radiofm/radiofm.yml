@@ -1,0 +1,37 @@
+name: RadioFM
+description: A live radio and podcast streaming app that tunes in to live radio
+  stations and podcasts worldwide. It is listed under Audio and Music in the
+  community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/radiofm
+category: Community Apps
+tags:
+  - radio
+  - podcast streaming
+featured: false
+markdown: >-
+  ## Overview
+
+
+  RadioFM is a live radio and podcast streaming app built on OpenAI's Apps SDK.
+  It tunes in to live radio stations and podcasts worldwide.
+
+
+  ## Features
+
+
+  - Live radio streaming
+
+  - Podcast streaming
+
+  - Worldwide stations
+
+  - Use case: radio streaming
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

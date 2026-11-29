@@ -1,0 +1,31 @@
+name: Realtor.com
+description: Realtor.com is a platform for home and rental listings, enabling
+  search of homes for sale and rentals across the US. The platform is available
+  at realtor.com.
+source_url: https://www.realtor.com
+category: Partner Apps
+tags:
+  - real-estate
+  - home-listings
+  - rental-listings
+  - us
+featured: true
+markdown: |-
+  ## Overview
+
+  Realtor.com is a platform for home and rental listings.
+
+  ## Features
+
+  - Search homes for sale and rentals across the US
+  - Home and rental listings
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based SaaS platform.
+brand: Realtor.com
+updated_at: 2026-11-29 04:00

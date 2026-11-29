@@ -1,0 +1,30 @@
+name: Whoovia
+description: Whoovia is a ChatGPT app for managing homebuyer profiles. It
+  organizes and manages homebuyer profiles and preferences. Available through
+  the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/whoovia/asdk_app_69fd83a393388191a0df056248d0b546
+category: Community Apps
+tags:
+  - homebuyer-profiles
+  - real-estate
+  - client-management
+featured: false
+markdown: |-
+  ## Overview
+
+  Whoovia is a ChatGPT app for managing homebuyer profiles.
+
+  ## Features
+
+  - Organize homebuyer profiles
+  - Manage homebuyer preferences
+  - Homebuyer profile management within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:01

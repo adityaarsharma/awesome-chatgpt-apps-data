@@ -1,0 +1,30 @@
+name: Resume.io
+description: Online resume builder for creating, editing, and downloading
+  recruiter-ready resumes in PDF or Word format.
+source_url: https://www.resume.io
+category: Partner Apps
+tags:
+  - Resume Builder
+  - Online
+  - PDF
+featured: false
+markdown: |-
+  ## Overview
+
+  Resume.io is an online resume builder for creating professional resumes.
+
+  ## Features
+
+  - Build, edit, and download resumes
+  - PDF or Word format output
+  - Recruiter-ready templates
+
+  ## Pricing
+
+  Freemium.
+
+  ## Deployment
+
+  Cloud-hosted web platform.
+brand: Resume.io
+updated_at: 2026-11-29 04:00

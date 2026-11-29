@@ -1,0 +1,26 @@
+name: TaxHeaven
+description: UK tax calculator and MTD checker app for ChatGPT. Lets users
+  calculate UK tax liability and check Making Tax Digital compliance.
+source_url: https://chatgpt.com/apps/taxheaven
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - UK Tax
+  - MTD
+  - Tax Calculator
+featured: false
+markdown: |-
+  ## Overview
+
+  TaxHeaven is a ChatGPT app for UK tax calculation and MTD checking.
+
+  ## Features
+
+  - Calculate UK tax liability
+  - Check Making Tax Digital compliance
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

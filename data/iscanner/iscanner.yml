@@ -1,0 +1,31 @@
+name: iScanner
+description: "Mobile document scanner with PDF export from ChatGPT. Use case:
+  Scanning receipts, contracts, and IDs with AI auto-cropping; OCR in 23+
+  languages; e-signature and PDF editing. Partner App for mobile document
+  scanning."
+source_url: https://iscanner.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - OCR
+  - PDF
+  - Mobile Scanning
+featured: false
+markdown: |-
+  ## Overview
+
+  iScanner is a ChatGPT app for mobile document scanning with PDF export.
+
+  ## Key Features
+
+  - Scan receipts, contracts, and IDs
+  - AI auto-cropping
+  - OCR in 23+ languages
+  - E-signature
+  - PDF editing
+
+  ## Pricing
+
+  Freemium (free tier available, paid for advanced features).
+brand: iScanner
+updated_at: 2026-11-29 04:00

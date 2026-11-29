@@ -1,0 +1,40 @@
+name: LSEG
+description: A London Stock Exchange Group data and analytics app that pulls
+  market data and financial analytics for institutional research. It is listed
+  under Analytics and Data in the community ChatGPT apps directory. Pricing is
+  determined by the service provider and is not specified in the directory
+  listing.
+source_url: https://www.lseg.com
+category: Partner Apps
+tags:
+  - market data
+  - financial analytics
+featured: false
+markdown: >-
+  ## Overview
+
+
+  LSEG is a London Stock Exchange Group data and analytics app built on OpenAI's
+  Apps SDK. It pulls market data and financial analytics for institutional
+  research.
+
+
+  ## Features
+
+
+  - Market data
+
+  - Financial analytics
+
+  - Institutional research
+
+  - Use case: market data and analytics
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: LSEG
+updated_at: 2026-11-29 04:00

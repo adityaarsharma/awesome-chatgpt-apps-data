@@ -1,0 +1,36 @@
+name: Meticulate
+description: A company research app that finds and researches companies and
+  surfaces intel from public sources. It is listed under Analytics and Data in
+  the community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://meticulate.io
+category: Partner Apps
+tags:
+  - company research
+  - intelligence
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Meticulate is a company research app built on OpenAI's Apps SDK. It finds and
+  researches companies and surfaces intel from public sources.
+
+
+  ## Features
+
+
+  - Research companies
+
+  - Surface intel from public sources
+
+  - Use case: company research
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Meticulate
+updated_at: 2026-11-29 04:00

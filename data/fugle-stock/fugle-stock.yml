@@ -1,0 +1,36 @@
+name: Fugle-Stock
+description: Manage your Fugle investing watchlist and alerts app for ChatGPT.
+  Lets users track stocks, keep investment notes, and set price alerts on the
+  Fugle platform.
+source_url: https://chatgpt.com/apps/fugle-stock/asdk_app_698627f2a4208191a693e8c5d82959dc
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Investing
+  - Watchlist
+  - Price Alerts
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Fugle-Stock is a ChatGPT app for managing Fugle investing watchlists and
+  alerts.
+
+
+  ## Features
+
+
+  - Track stocks
+
+  - Keep investment notes
+
+  - Set price alerts
+
+
+  ## Pricing
+
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

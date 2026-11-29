@@ -1,0 +1,38 @@
+name: Atlan
+description: An enterprise data catalog and metadata context app that pulls
+  governed metadata and data context from an Atlan catalog while working. It is
+  listed under Analytics and Data in the community ChatGPT apps directory.
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+source_url: https://chatgpt.com/apps/atlan/asdk_app_6a204b2923fc8191bcbd87ec6dc9d382
+category: Partner Apps
+tags:
+  - data catalog
+  - metadata
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Atlan is an enterprise data catalog and metadata context app built on OpenAI's
+  Apps SDK. It pulls governed metadata and data context from an Atlan catalog
+  while working.
+
+
+  ## Features
+
+
+  - Pull governed metadata
+
+  - Data context from Atlan catalog
+
+  - Use case: enterprise data catalog and metadata context
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Atlan
+updated_at: 2026-11-29 04:00

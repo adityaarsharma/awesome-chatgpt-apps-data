@@ -1,0 +1,33 @@
+name: Perseuss
+description: A ChatGPT app for shipping rate comparison, comparing carrier
+  shipping estimates by weight, dimensions, and route. Built on the OpenAI Apps
+  SDK. Free to use within ChatGPT; no separate pricing listed.
+source_url: https://chatgpt.com/apps/perseuss
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  Perseuss is a ChatGPT app for comparing carrier shipping estimates by weight,
+  dimensions, and route.
+
+
+  ## Features
+
+
+  - Compare carrier shipping estimates
+
+  - Compare by weight, dimensions, and route
+
+  - Shipping rate comparison within ChatGPT
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

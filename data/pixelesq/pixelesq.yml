@@ -1,0 +1,28 @@
+name: Pixelesq
+description: Website builder and manager for building, editing, and managing
+  marketing or portfolio sites.
+source_url: https://chatgpt.com/apps/pixelesq
+category: Community Apps
+tags:
+  - website-builder
+  - website-manager
+  - marketing-sites
+  - portfolio-sites
+featured: false
+markdown: |-
+  ## Overview
+
+  Pixelesq is a ChatGPT app for building and managing websites.
+
+  ## Features
+
+  - Website building
+  - Website editing
+  - Website management
+  - Marketing and portfolio sites
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

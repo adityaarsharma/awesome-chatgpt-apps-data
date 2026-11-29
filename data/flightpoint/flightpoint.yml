@@ -1,0 +1,40 @@
+name: Flightpoint
+description: Award flights app for finding award flights with points and miles.
+  Users can search for the best award-flight redemptions using frequent-flyer
+  points through ChatGPT.
+source_url: https://chatgpt.com/apps/flightpoint/asdk_app_6a15368c058c819199ba791afd7c9818
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Award Flights
+  - Points
+  - Miles
+  - Frequent Flyer
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Flightpoint is a ChatGPT app that enables users to search for award flights
+  using frequent-flyer points and miles.
+
+
+  ## Features
+
+
+  - Award flight search
+
+  - Points redemption search
+
+  - Miles flight booking
+
+  - Frequent-flyer award search
+
+
+  ## Pricing
+
+
+  Free to search within ChatGPT. Flight bookings vary by airline and award
+  chart.
+brand: Flightpoint
+updated_at: 2026-11-29 04:00

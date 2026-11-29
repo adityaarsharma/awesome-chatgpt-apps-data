@@ -1,0 +1,36 @@
+name: Trash Panda - Food Scanner
+description: Food ingredient scanner. Decode food labels and ingredients for
+  additives and allergens through ChatGPT.
+source_url: https://chatgpt.com/apps/trash-panda
+category: Community Apps
+tags:
+  - food-scanner
+  - ingredient-scanner
+  - allergen-detection
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Trash Panda - Food Scanner is a ChatGPT app for scanning food ingredients.
+  Users can decode food labels and ingredients for additives and allergens.
+
+
+  ## Key Features
+
+
+  - Food ingredient scanning
+
+  - Additive detection
+
+  - Allergen identification
+
+  - Food label decoding
+
+
+  ## Pricing
+
+
+  Free to use.
+brand: Trash Panda
+updated_at: 2026-11-29 04:00

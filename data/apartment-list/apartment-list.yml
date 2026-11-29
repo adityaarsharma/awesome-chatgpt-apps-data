@@ -1,0 +1,44 @@
+name: Apartment List
+description: Apartment List is a free apartment-search service with 6M+ rental
+  units. It provides personalized rental matching, affordability tools, and
+  rent-comparison data for renters. The platform is available at
+  apartmentlist.com.
+source_url: https://www.apartmentlist.com
+category: Partner Apps
+tags:
+  - apartment-search
+  - rental
+  - real-estate-marketplace
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Apartment List is a free apartment-search service with over 6 million rental
+  units.
+
+
+  ## Features
+
+
+  - Personalized rental matching
+
+  - Affordability tools
+
+  - Rent-comparison data for renters
+
+  - 6M+ rental units
+
+
+  ## Pricing
+
+
+  Free service.
+
+
+  ## Deployment
+
+
+  Cloud-based SaaS platform.
+brand: Apartment List
+updated_at: 2026-11-29 04:00

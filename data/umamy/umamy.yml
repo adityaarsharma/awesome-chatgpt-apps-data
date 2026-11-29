@@ -1,0 +1,40 @@
+name: Umamy
+description: Hiring pipeline tracking platform for tracking candidates and their
+  stages across recruiting pipelines from ChatGPT.
+source_url: https://chatgpt.com/apps/umamy/asdk_app_6a0211bf00a08191ad24dfa899949d4b
+category: Community Apps
+tags:
+  - Recruiting
+  - Pipeline Management
+  - Candidate Tracking
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Umamy helps users track candidates and their stages across recruiting
+  pipelines from ChatGPT.
+
+
+  ## Features
+
+
+  - Track candidates across recruiting pipeline
+
+  - Monitor candidate stages
+
+  - Manage hiring pipeline from chat
+
+
+  ## Pricing
+
+
+  Not specified.
+
+
+  ## Deployment
+
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Umamy
+updated_at: 2026-11-29 04:00

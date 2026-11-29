@@ -1,0 +1,26 @@
+name: WPVibe
+description: AI tools for WordPress for building and editing WordPress pages
+  with AI assistance.
+source_url: https://chatgpt.com/apps/wpvibe/asdk_app_6a244fb509e481918985fee76373b0f9
+category: Community Apps
+tags:
+  - wordpress
+  - ai
+  - page-builder
+featured: false
+markdown: |-
+  ## Overview
+
+  WPVibe is a ChatGPT app with AI tools for WordPress.
+
+  ## Features
+
+  - WordPress page building
+  - AI-assisted editing
+  - WordPress integration
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:01

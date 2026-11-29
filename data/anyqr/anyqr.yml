@@ -1,0 +1,33 @@
+name: AnyQR
+description: A ChatGPT app that generates QR codes for URLs, contact info, or
+  arbitrary text. Built on the OpenAI Apps SDK. Free to use within ChatGPT; no
+  separate pricing listed.
+source_url: https://chatgpt.com/apps/anyqr
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  AnyQR is a ChatGPT app for generating QR codes from URLs, contact information,
+  or arbitrary text.
+
+
+  ## Features
+
+
+  - Generate QR codes
+
+  - Encode URLs, contact info, or arbitrary text
+
+  - QR code creation within ChatGPT
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

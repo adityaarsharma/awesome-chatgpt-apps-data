@@ -1,0 +1,33 @@
+name: "Todoist: To Do List & Calendar"
+description: Todoist is a ChatGPT app for to-do list and task planning. It adds
+  tasks, sets reminders, and reviews to-do lists. Available through the ChatGPT
+  apps platform.
+source_url: https://chatgpt.com/apps/todoist-to-do-list-calendar/asdk_app_6943b73823548191a9f9216c6790c453
+category: Partner Apps
+tags:
+  - todo-list
+  - task-planner
+  - reminders
+featured: true
+markdown: |-
+  ## Overview
+
+  Todoist is a to-do list and task planner platform.
+
+  ## Features
+
+  - Add tasks
+  - Set reminders
+  - Review to-do list
+  - Task planning
+  - Integration with ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based SaaS platform.
+brand: Todoist
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,33 @@
+name: InnoSupps
+description: Personalized supplement recommendations. Get supplement suggestions
+  for your goals and shop the InnoSupps catalog through ChatGPT.
+source_url: https://chatgpt.com/apps/innosupps/asdk_app_69f4f17f56948191900667c6f298a59d
+category: Partner Apps
+tags:
+  - supplements
+  - health
+  - personalized-recommendations
+markdown: >-
+  ## Overview
+
+
+  InnoSupps is a ChatGPT app that provides personalized supplement
+  recommendations and lets users shop the InnoSupps catalog.
+
+
+  ## Features
+
+
+  - Personalized supplement suggestions
+
+  - Shop InnoSupps catalog
+
+  - Goal-based recommendations
+
+
+  ## Pricing
+
+
+  Products vary in price; free to browse, paid purchases.
+brand: InnoSupps
+updated_at: 2026-11-29 04:00

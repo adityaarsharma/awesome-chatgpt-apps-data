@@ -1,0 +1,24 @@
+name: "TaxMadeEazy: Rideshare Ded"
+description: Rideshare Tax Deduction app for ChatGPT. Lets users track tax
+  deductions for rideshare drivers.
+source_url: https://chatgpt.com/apps/taxmadeeazy-rideshare-ded
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Rideshare
+  - Tax Deduction
+featured: false
+markdown: |-
+  ## Overview
+
+  TaxMadeEazy: Rideshare Ded is a ChatGPT app for rideshare tax deduction.
+
+  ## Features
+
+  - Track tax deductions for rideshare drivers
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

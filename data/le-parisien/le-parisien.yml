@@ -1,0 +1,27 @@
+name: Le Parisien
+description: Le Parisien is a tool to access reliable news. It provides French
+  news and current events.
+source_url: https://www.leparisien.fr
+category: Partner Apps
+tags:
+  - french-news
+  - current-events
+  - news
+markdown: |-
+  ## Overview
+
+  Le Parisien is a tool for accessing reliable French news.
+
+  ## Features
+
+  - French news and current events
+  - News access
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service.
+updated_at: 2026-11-29 04:00

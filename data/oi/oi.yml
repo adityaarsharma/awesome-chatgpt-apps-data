@@ -1,0 +1,30 @@
+name: Oi
+description: Everyday assistant app for getting help with everyday tasks and
+  local needs through the app.
+source_url: https://chatgpt.com/apps/oi/asdk_app_69dd66aac05c8191889aa3a18250dee6
+category: Community Apps
+tags:
+  - Assistant
+  - Daily Tasks
+  - Local
+featured: false
+markdown: |-
+  ## Overview
+
+  Oi is an everyday assistant app for helping with tasks and local needs.
+
+  ## Features
+
+  - Get help with everyday tasks
+  - Local needs assistance
+  - Everyday support through app
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Oi
+updated_at: 2026-11-29 04:00

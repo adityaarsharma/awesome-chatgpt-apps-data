@@ -1,0 +1,26 @@
+name: Gmail Connector
+description: Email connector for finding and referencing emails from your inbox.
+source_url: https://mail.google.com
+category: Partner Apps
+tags:
+  - connector
+  - gmail
+  - email
+  - inbox
+featured: false
+markdown: |-
+  ## Overview
+
+  Gmail Connector is an OpenAI Connector for Gmail email access.
+
+  ## Features
+
+  - Email finding
+  - Inbox referencing
+  - Gmail integration
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: Google
+updated_at: 2026-11-29 04:00

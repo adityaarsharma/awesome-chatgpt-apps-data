@@ -1,0 +1,37 @@
+name: ADAC Mietwagen
+description: Car rental booking app for finding affordable rental cars
+  worldwide. Users can search ADAC car rental options across Europe through
+  ChatGPT.
+source_url: https://autovermietung.adac.de
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Car Rental
+  - Europe
+  - Travel
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ADAC Mietwagen is a ChatGPT app that enables users to find and book affordable
+  rental cars worldwide through the ADAC car rental service.
+
+
+  ## Features
+
+
+  - Rental car search worldwide
+
+  - ADAC car rental across Europe
+
+  - Vehicle booking through chat
+
+
+  ## Pricing
+
+
+  Pricing varies by vehicle type, location, and rental duration. Free to search;
+  paid rentals.
+brand: ADAC
+updated_at: 2026-11-29 04:00

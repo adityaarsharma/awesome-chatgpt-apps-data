@@ -1,0 +1,26 @@
+name: Jaz Accounting
+description: Accounting and money management app for ChatGPT. Lets users track
+  expenses, manage books, and review their business finances.
+source_url: https://chatgpt.com/apps/jaz-accounting/asdk_app_6a28b9cc16948191a008db1db0a56533
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Accounting
+  - Money Management
+featured: false
+markdown: |-
+  ## Overview
+
+  Jaz Accounting is a ChatGPT app for accounting and money management.
+
+  ## Features
+
+  - Track expenses
+  - Manage books
+  - Review business finances
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,38 @@
+name: ALL Accor
+description: Hotel booking app for searching and booking Accor hotels. Users can
+  book Accor-branded hotels and resorts worldwide and manage loyalty through
+  ChatGPT.
+source_url: https://all.accor.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Hotels
+  - Accor
+  - Loyalty
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ALL Accor is a ChatGPT app that enables users to search and book Accor hotels
+  and resorts worldwide with loyalty program integration.
+
+
+  ## Features
+
+
+  - Accor hotel search
+
+  - Hotel booking worldwide
+
+  - Resort booking
+
+  - Loyalty program management
+
+
+  ## Pricing
+
+
+  Pricing varies by property and dates. Free to search; paid hotel bookings.
+brand: Accor
+updated_at: 2026-11-29 04:00

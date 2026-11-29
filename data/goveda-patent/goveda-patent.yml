@@ -1,0 +1,30 @@
+name: GoVeda Patent
+description: Platform for searching and analyzing patents. Enables users to
+  search patents and analyze prior art for inventions or claims.
+source_url: https://chatgpt.com/apps/goveda-patent/asdk_app_69d32b5b29f88191acf54f9d48afc6e3
+category: Community Apps
+tags:
+  - Patents
+  - Legal Research
+  - Prior Art
+featured: false
+markdown: |-
+  ## Overview
+
+  GoVeda Patent is a platform for searching and analyzing patents.
+
+  ## Features
+
+  - Search patents
+  - Analyze prior art
+  - Patent research for inventions
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: GoVeda Patent
+updated_at: 2026-11-29 04:00

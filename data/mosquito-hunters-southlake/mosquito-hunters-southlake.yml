@@ -1,0 +1,30 @@
+name: Mosquito Hunters-Southlake
+description: Mosquito and pest control platform for booking mosquito and pest
+  control service in the Southlake area.
+source_url: https://chatgpt.com/apps/mosquito-hunters-southlake/asdk_app_6a1eeda2c5a08191b69bfd1749db8515
+category: Community Apps
+tags:
+  - Pest Control
+  - Mosquito Control
+  - Local Services
+featured: false
+markdown: |-
+  ## Overview
+
+  Mosquito Hunters-Southlake provides mosquito and pest control services.
+
+  ## Features
+
+  - Book mosquito and pest control service
+  - Southlake area service
+  - Pest treatment scheduling
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Mosquito Hunters
+updated_at: 2026-11-29 04:00

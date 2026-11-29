@@ -1,0 +1,28 @@
+name: Closai
+description: Closai is a ChatGPT app for personal inventory management. It
+  tracks belongings, gear, and personal items in chat.
+source_url: https://chatgpt.com/apps/closai
+category: Partner Apps
+tags:
+  - inventory-management
+  - personal-items
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Closai is a ChatGPT app for personal inventory management.
+
+  ## Features
+
+  - Belongings tracking
+  - Gear tracking
+  - Personal item management
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

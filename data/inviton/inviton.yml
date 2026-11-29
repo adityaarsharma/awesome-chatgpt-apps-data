@@ -1,0 +1,28 @@
+name: Inviton
+description: A ChatGPT app for real-world event discovery. Finding live events,
+  meetups, and gatherings nearby.
+source_url: https://chatgpt.com/apps/inviton
+category: Community Apps
+tags:
+  - event-discovery
+  - meetups
+  - local-events
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  Inviton is a ChatGPT app for real-world event discovery.
+
+  ## Features
+
+  - Find live events nearby
+  - Discover meetups and gatherings
+  - Local event discovery
+
+  ## Pricing
+
+  Free to use as a ChatGPT app.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

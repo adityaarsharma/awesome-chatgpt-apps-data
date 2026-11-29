@@ -1,0 +1,38 @@
+name: AllTrails
+description: Discover your next hike. AllTrails is a trail discovery platform
+  that helps users find hiking trails, view ratings, and plan routes for outdoor
+  adventures.
+source_url: https://www.alltrails.com
+category: Community Apps
+tags:
+  - hiking
+  - trail-discovery
+  - outdoor
+  - freemium
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AllTrails is a platform for discovering hiking trails and planning outdoor
+  routes.
+
+
+  ## Features
+
+
+  - Trail discovery and ratings
+
+  - Route planning for hiking
+
+  - Outdoor activity planning
+
+
+  ## Pricing
+
+
+  Freemium - basic features free, premium subscription available.
+brand: AllTrails
+brand_logo_url: https://www.alltrails.com/favicon.ico
+images: []
+updated_at: 2026-11-29 04:00

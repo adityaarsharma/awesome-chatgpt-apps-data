@@ -1,0 +1,39 @@
+name: Ferryhopper
+description: Ferry route search and booking app for finding and booking ferry
+  tickets across Mediterranean and European routes. Users can search and book
+  ferry tickets through ChatGPT.
+source_url: https://www.ferryhopper.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Ferry
+  - Mediterranean
+  - Europe
+  - Booking
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Ferryhopper is a ChatGPT app that enables users to find and book ferry tickets
+  across Mediterranean and European routes.
+
+
+  ## Features
+
+
+  - Ferry route search
+
+  - Ferry ticket booking
+
+  - Mediterranean ferry booking
+
+  - European ferry booking
+
+
+  ## Pricing
+
+
+  Pricing varies by route and operator. Free to search; paid ticket bookings.
+brand: Ferryhopper
+updated_at: 2026-11-29 04:00

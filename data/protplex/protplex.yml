@@ -1,0 +1,30 @@
+name: Protplex
+description: Protplex is a ChatGPT app for finding protein structures. It
+  searches for and retrieves protein structure data for research. Available
+  through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/protplex/asdk_app_6a05de7314dc819181be899b114e2a48
+category: Community Apps
+tags:
+  - protein-structures
+  - research
+  - structural-biology
+featured: false
+markdown: |-
+  ## Overview
+
+  Protplex is a ChatGPT app for finding protein structures.
+
+  ## Features
+
+  - Search for protein structures
+  - Retrieve protein structure data
+  - Protein structure research within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,29 @@
+name: PandaDoc
+description: "Document creation, e-signature, and tracking from ChatGPT. Use
+  case: Send proposals and contracts for signature and track recipient activity.
+  Partner App for document creation."
+source_url: https://www.pandadoc.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - E-Signature
+  - Contracts
+  - Document Tracking
+featured: false
+markdown: |-
+  ## Overview
+
+  PandaDoc is a ChatGPT app for document creation, e-signature, and tracking.
+
+  ## Key Features
+
+  - Document creation
+  - E-signature
+  - Send proposals and contracts for signature
+  - Track recipient activity
+
+  ## Pricing
+
+  Freemium (free tier available, paid for advanced features).
+brand: PandaDoc
+updated_at: 2026-11-29 04:00

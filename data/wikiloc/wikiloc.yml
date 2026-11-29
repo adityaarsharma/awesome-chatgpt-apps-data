@@ -1,0 +1,30 @@
+name: Wikiloc
+description: A platform for user-contributed outdoor trail discovery. Helps
+  users find trails for hiking, cycling, and other outdoor activities.
+source_url: https://www.wikiloc.com
+category: Community Apps
+tags:
+  - trail-discovery
+  - hiking
+  - outdoor
+  - user-contributed
+  - freemium
+featured: false
+markdown: |-
+  ## Overview
+
+  Wikiloc is a platform for discovering user-contributed outdoor trails.
+
+  ## Features
+
+  - User-contributed trail discovery
+  - Hiking and cycling trails
+  - Outdoor route information
+
+  ## Pricing
+
+  Freemium - basic features free, premium subscription available.
+brand: Wikiloc
+brand_logo_url: https://www.wikiloc.com/favicon.ico
+images: []
+updated_at: 2026-11-29 04:01

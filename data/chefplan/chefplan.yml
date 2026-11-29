@@ -1,0 +1,32 @@
+name: ChefPlan
+description: Plan recipes and track calories. Track calories & recipes through ChatGPT.
+source_url: https://chatgpt.com/apps/chefplan
+category: Community Apps
+tags:
+  - recipe-planning
+  - calorie-tracking
+  - meal-planning
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ChefPlan is a ChatGPT app for planning recipes and tracking calories. Users
+  can track calories and recipes.
+
+
+  ## Key Features
+
+
+  - Recipe planning
+
+  - Calorie tracking
+
+  - Meal planning
+
+
+  ## Pricing
+
+
+  Free to use.
+updated_at: 2026-11-29 04:00

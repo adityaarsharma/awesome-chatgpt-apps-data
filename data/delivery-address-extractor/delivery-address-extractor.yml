@@ -1,0 +1,33 @@
+name: Delivery Address Extractor
+description: A ChatGPT app that extracts delivery address fields, pulling
+  structured delivery address fields from text. Built on the OpenAI Apps SDK.
+  Free to use within ChatGPT; no separate pricing listed.
+source_url: https://chatgpt.com/apps/delivery-address-extractor/asdk_app_6a1696b7f8508191a02978b654017955
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  Delivery Address Extractor is a ChatGPT app for pulling structured delivery
+  address fields from text.
+
+
+  ## Features
+
+
+  - Extract delivery address fields
+
+  - Pull structured address data from text
+
+  - Address extraction within ChatGPT
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

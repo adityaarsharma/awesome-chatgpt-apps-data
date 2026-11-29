@@ -1,0 +1,28 @@
+name: Kuliko
+description: "Study with flashcards and quizzes from ChatGPT. Use case: Create
+  and review flashcards and quizzes to study a topic. Community App for
+  flashcards."
+source_url: https://chatgpt.com/apps/kuliko/asdk_app_6a2ccf5160588191b094b25f952ed9e8
+category: Community Apps
+tags:
+  - Community Apps
+  - Flashcards
+  - Quizzes
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  Kuliko is a ChatGPT app for studying with flashcards and quizzes.
+
+  ## Key Features
+
+  - Create flashcards
+  - Create quizzes
+  - Review flashcards and quizzes
+
+  ## Pricing
+
+  Free.
+brand: Kuliko
+updated_at: 2026-11-29 04:00

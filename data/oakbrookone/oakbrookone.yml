@@ -1,0 +1,25 @@
+name: OakbrookOne
+description: Debt consolidation explorer app for ChatGPT. Lets users compare
+  consolidation loan options and payoff strategies.
+source_url: https://chatgpt.com/apps/oakbrookone
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Debt Consolidation
+  - Loans
+featured: false
+markdown: |-
+  ## Overview
+
+  OakbrookOne is a ChatGPT app for debt consolidation exploration.
+
+  ## Features
+
+  - Compare consolidation loan options
+  - Payoff strategies
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

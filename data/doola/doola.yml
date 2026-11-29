@@ -1,0 +1,31 @@
+name: doola
+description: US LLC formation and compliance platform for forming a US LLC and
+  handling registration and compliance filings.
+source_url: https://chatgpt.com/apps/doola/asdk_app_6a01b63be1288191990be7ceb5e001a9
+category: Community Apps
+tags:
+  - LLC Formation
+  - Business Compliance
+  - Legal
+featured: false
+markdown: |-
+  ## Overview
+
+  doola is a US LLC formation and compliance platform.
+
+  ## Features
+
+  - Form a US LLC
+  - Handle registration filings
+  - Manage compliance filings
+  - Business formation support
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: doola
+updated_at: 2026-11-29 04:00

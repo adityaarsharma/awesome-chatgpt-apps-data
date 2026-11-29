@@ -1,0 +1,35 @@
+name: Podcast App
+description: A podcast discovery app that finds podcasts on a topic and provides
+  episode recommendations. It is listed under Audio and Music in the community
+  ChatGPT apps directory. Pricing is determined by the service provider and is
+  not specified in the directory listing.
+source_url: https://chatgpt.com/apps/podcast-app/asdk_app_69ea8fff9b048191961dc39a99d1cf06
+category: Community Apps
+tags:
+  - podcasts
+  - discovery
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Podcast App is a podcast discovery app built on OpenAI's Apps SDK. It finds
+  podcasts on a topic and provides episode recommendations.
+
+
+  ## Features
+
+
+  - Find podcasts by topic
+
+  - Episode recommendations
+
+  - Use case: podcast discovery
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,28 @@
+name: FantasyBot Sports
+description: A ChatGPT app for fantasy sports start/sit and trade advice.
+  Provides start/sit, trade, and stats advice for fantasy sports teams.
+source_url: https://chatgpt.com/apps/fantasybot-sports/asdk_app_69d319ffb64c8191a1c1abcd30fae202
+category: Community Apps
+tags:
+  - fantasy-sports
+  - sports-analysis
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  FantasyBot Sports is a ChatGPT app for fantasy sports advice and analysis.
+
+  ## Features
+
+  - Start/sit recommendations
+  - Trade advice
+  - Fantasy sports statistics
+  - Team analysis
+
+  ## Pricing
+
+  Free to use as a ChatGPT app.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

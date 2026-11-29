@@ -1,0 +1,28 @@
+name: College Vidya
+description: "Online degree comparison platform from ChatGPT. Use case: Compare
+  online universities and degree programs to choose where to enroll. Community
+  App for college comparison."
+source_url: https://chatgpt.com/apps/college-vidya/asdk_app_6a215e2f7fa481918c335bd517e4ca01
+category: Community Apps
+tags:
+  - Community Apps
+  - College
+  - Online Degrees
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  College Vidya is a ChatGPT app for online degree comparison.
+
+  ## Key Features
+
+  - Compare online universities
+  - Compare degree programs
+  - College enrollment guidance
+
+  ## Pricing
+
+  Free.
+brand: College Vidya
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,27 @@
+name: Bankrate
+description: Browse savings products app for ChatGPT. Helps compare savings, CD,
+  and lending products.
+source_url: https://www.bankrate.com
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Savings
+  - Loans
+  - CD
+featured: false
+markdown: |-
+  ## Overview
+
+  Bankrate is a ChatGPT app for browsing savings products.
+
+  ## Features
+
+  - Compare savings products
+  - Compare CD products
+  - Compare lending products
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,35 @@
+name: TRIGGERcmd
+description: Remote command execution. Enables running preconfigured commands on
+  your computers from anywhere through ChatGPT integration.
+source_url: https://chatgpt.com/apps/triggercmd
+category: Dev & Testing Tools
+tags:
+  - AI-Powered
+  - Remote Command
+  - Automation
+markdown: >
+  ## Overview
+
+
+  TRIGGERcmd enables remote command execution, allowing users to run
+  preconfigured commands on their computers from anywhere via ChatGPT.
+
+
+  ## Features
+
+
+  - Remote command execution
+
+  - Run preconfigured commands
+
+  - From anywhere
+
+  - Integrated as a ChatGPT app connector
+
+
+  ## Pricing
+
+
+  Contact the vendor for pricing details.
+brand: TRIGGERcmd
+updated_at: 2026-11-29 04:00

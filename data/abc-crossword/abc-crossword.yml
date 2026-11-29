@@ -1,0 +1,26 @@
+name: ABC Crossword
+description: "Crossword puzzles from ChatGPT. Use case: Daily crossword solving
+  inside chat. Community App for crossword games."
+source_url: https://chatgpt.com/apps/abc-crossword
+category: Community Apps
+tags:
+  - Community Apps
+  - Crossword
+  - Games
+  - Entertainment
+featured: false
+markdown: |-
+  ## Overview
+
+  ABC Crossword is a ChatGPT app for crossword puzzles.
+
+  ## Key Features
+
+  - Daily crossword solving
+  - Inside chat
+
+  ## Pricing
+
+  Free.
+brand: ABC Crossword
+updated_at: 2026-11-29 04:00

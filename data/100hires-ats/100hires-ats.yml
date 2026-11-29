@@ -1,0 +1,41 @@
+name: 100Hires ATS
+description: Applicant tracking system for managing candidates and job postings.
+  Enables users to review open job postings and move candidates through hiring
+  stages directly from ChatGPT.
+source_url: https://chatgpt.com/apps/100hires-ats/asdk_app_6a11b7030b68819195ec29decef8cf63
+category: Community Apps
+tags:
+  - AI-Powered
+  - Recruiting
+  - ATS
+featured: false
+markdown: >-
+  ## Overview
+
+
+  100Hires ATS is an applicant tracking system integrated with ChatGPT for
+  managing candidates and job postings.
+
+
+  ## Features
+
+
+  - Review open job postings
+
+  - Move candidates through hiring stages
+
+  - Applicant tracking integration
+
+
+  ## Pricing
+
+
+  Not specified.
+
+
+  ## Deployment
+
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: 100Hires
+updated_at: 2026-11-29 04:00

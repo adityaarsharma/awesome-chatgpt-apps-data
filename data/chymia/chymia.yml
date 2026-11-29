@@ -1,0 +1,28 @@
+name: Chymia
+description: "Chemistry simulation and learning from ChatGPT. Use case: Simulate
+  chemical reactions and study chemistry concepts interactively. Community App
+  for chemistry education."
+source_url: https://chatgpt.com/apps/chymia/asdk_app_69c1fea9df4c8191bac927f2c3f7d884
+category: Community Apps
+tags:
+  - Community Apps
+  - Chemistry
+  - Simulation
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  Chymia is a ChatGPT app for chemistry simulation and learning.
+
+  ## Key Features
+
+  - Simulate chemical reactions
+  - Study chemistry concepts
+  - Interactive learning
+
+  ## Pricing
+
+  Free.
+brand: Chymia
+updated_at: 2026-11-29 04:00

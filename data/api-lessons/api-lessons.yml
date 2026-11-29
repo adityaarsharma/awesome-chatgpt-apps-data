@@ -1,0 +1,28 @@
+name: API Lessons
+description: "API and MCP training from ChatGPT. Use case: Finding tutorials and
+  structured lessons for API and MCP development. Community App for developer
+  education."
+source_url: https://chatgpt.com/apps/api-lessons
+category: Community Apps
+tags:
+  - Community Apps
+  - API
+  - MCP
+  - Developer Education
+featured: false
+markdown: |-
+  ## Overview
+
+  API Lessons is a ChatGPT app for API and MCP training.
+
+  ## Key Features
+
+  - API tutorials
+  - MCP training
+  - Structured lessons for API development
+
+  ## Pricing
+
+  Free.
+brand: API Lessons
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,26 @@
+name: CarClever
+description: Used car research and comparison tool that helps users research and
+  compare used car models before buying.
+source_url: https://chatgpt.com/apps/carclever/asdk_app_698c1e794a3481918fad0affa7757784
+category: Community Apps
+tags:
+  - automotive
+  - used-cars
+  - research
+featured: false
+markdown: |-
+  ## Overview
+
+  CarClever is a ChatGPT app for researching and comparing used car models.
+
+  ## Features
+
+  - Used car research
+  - Vehicle model comparison
+  - Pre-purchase car research
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

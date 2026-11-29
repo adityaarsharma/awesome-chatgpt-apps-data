@@ -1,0 +1,30 @@
+name: AT&T
+description: AT&T internet and wireless plan lookup. Helps users find internet
+  deals and plans.
+source_url: https://www.att.com
+category: Community Apps
+tags:
+  - internet
+  - wireless
+  - telecom
+  - plans
+  - paid
+featured: false
+markdown: |-
+  ## Overview
+
+  AT&T is a telecommunications company offering internet and wireless plans.
+
+  ## Features
+
+  - Internet plan lookup
+  - Wireless plan lookup
+  - Plan comparison
+
+  ## Pricing
+
+  Paid - service plans vary by location and tier.
+brand: AT&T
+brand_logo_url: https://www.att.com/favicon.ico
+images: []
+updated_at: 2026-11-29 04:00

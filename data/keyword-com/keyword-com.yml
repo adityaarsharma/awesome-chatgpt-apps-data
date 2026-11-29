@@ -1,0 +1,28 @@
+name: Keyword.com
+description: Keyword.com is a ChatGPT app to track SEO and AEO visibility. It
+  monitors keyword rankings and search visibility over time.
+source_url: https://chatgpt.com/apps/keyword-com/asdk_app_6a0733f6c6b08191a7b2a5bf2d930999
+category: Partner Apps
+tags:
+  - SEO
+  - rank-tracking
+  - AEO
+markdown: |-
+  ## Overview
+
+  Keyword.com is a ChatGPT app for tracking SEO and AEO visibility.
+
+  ## Features
+
+  - Keyword ranking monitoring
+  - Search visibility tracking
+  - SEO performance monitoring
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

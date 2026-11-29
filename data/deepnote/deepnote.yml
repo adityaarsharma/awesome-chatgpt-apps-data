@@ -1,0 +1,36 @@
+name: Deepnote
+description: An agent-driven data workflows app that runs data analysis
+  notebooks and workflows with AI agents. It is listed under Analytics and Data
+  in the community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/deepnote/asdk_app_69fb51f9519081919c1f3e44ea9a5a05
+category: Partner Apps
+tags:
+  - data notebooks
+  - AI agents
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Deepnote is an agent-driven data workflows app built on OpenAI's Apps SDK. It
+  runs data analysis notebooks and workflows with AI agents.
+
+
+  ## Features
+
+
+  - Run data analysis notebooks
+
+  - Workflows with AI agents
+
+  - Use case: data analysis
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Deepnote
+updated_at: 2026-11-29 04:00

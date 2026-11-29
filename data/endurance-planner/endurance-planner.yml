@@ -1,0 +1,28 @@
+name: Endurance Planner
+description: A ChatGPT app for building endurance training plans. Helps users
+  prepare for endurance events with structured training programs.
+source_url: https://chatgpt.com/apps/endurance-planner/asdk_app_6a0ea9f85eb48191b42f492cedcfbb2c
+category: Community Apps
+tags:
+  - endurance-training
+  - fitness
+  - race-preparation
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  Endurance Planner is a ChatGPT app for building endurance training plans.
+
+  ## Features
+
+  - Build training plans for endurance events
+  - Structured workout programming
+  - Race preparation guidance
+
+  ## Pricing
+
+  Free to use as a ChatGPT app.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

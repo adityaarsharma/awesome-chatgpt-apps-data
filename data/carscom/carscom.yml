@@ -1,0 +1,34 @@
+name: Cars.com
+description: New and used car marketplace for searching listings by make, model,
+  and price. Users can read reviews and get dealer offers.
+source_url: https://www.cars.com
+category: Partner Apps
+tags:
+  - automotive
+  - marketplace
+  - car-listings
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Cars.com is a new and used car marketplace with listings, reviews, and dealer
+  offers.
+
+
+  ## Features
+
+
+  - New and used car marketplace
+
+  - Listings search by make/model/price
+
+  - Vehicle reviews and dealer offers
+
+
+  ## Pricing
+
+
+  Free to browse; paid listings for dealers.
+brand: Cars.com
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,26 @@
+name: Youtrust
+description: "Send and track e-signatures from ChatGPT. Use case: Send documents
+  for signature and track their status. Partner App for e-signature tracking."
+source_url: https://chatgpt.com/apps/youtrust/asdk_app_6a1d59e6cb5c8191b74e77c5de224837
+category: Partner Apps
+tags:
+  - Partner Apps
+  - E-Signature
+  - Tracking
+featured: false
+markdown: |-
+  ## Overview
+
+  Youtrust is a ChatGPT app for sending and tracking e-signatures.
+
+  ## Key Features
+
+  - Send documents for signature
+  - Track signature status
+  - E-signature management
+
+  ## Pricing
+
+  Paid.
+brand: Youtrust
+updated_at: 2026-11-29 04:01

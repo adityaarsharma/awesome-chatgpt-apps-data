@@ -1,0 +1,30 @@
+name: Amass
+description: Amass is a ChatGPT app for searching biomedical evidence. It
+  searches and synthesizes biomedical research evidence. Available through the
+  ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/amass
+category: Community Apps
+tags:
+  - biomedical
+  - research
+  - evidence-synthesis
+featured: false
+markdown: |-
+  ## Overview
+
+  Amass is a ChatGPT app for searching biomedical evidence.
+
+  ## Features
+
+  - Search biomedical evidence
+  - Synthesize biomedical research evidence
+  - Biomedical research within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

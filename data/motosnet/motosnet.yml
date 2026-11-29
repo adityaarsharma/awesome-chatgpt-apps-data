@@ -1,0 +1,26 @@
+name: motos.net
+description: Spanish motorcycle marketplace for finding new and used motorbikes for sale.
+source_url: https://www.motos.net
+category: Partner Apps
+tags:
+  - automotive
+  - motorcycles
+  - spain
+  - marketplace
+featured: false
+markdown: |-
+  ## Overview
+
+  motos.net is a Spanish motorcycle marketplace.
+
+  ## Features
+
+  - Spanish motorcycle marketplace
+  - New and used motorbike listings
+  - Vehicle browsing
+
+  ## Pricing
+
+  Free to browse; paid listings for dealers.
+brand: motos.net
+updated_at: 2026-11-29 04:00

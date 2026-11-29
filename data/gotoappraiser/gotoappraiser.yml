@@ -1,0 +1,28 @@
+name: GoToAppraiser
+description: GoToAppraiser is a ChatGPT app for real estate property valuation.
+  It generates quick property valuation estimates. Available through the ChatGPT
+  apps platform.
+source_url: https://chatgpt.com/apps/gotoappraiser
+category: Community Apps
+tags:
+  - property-valuation
+  - real-estate
+featured: false
+markdown: |-
+  ## Overview
+
+  GoToAppraiser is a ChatGPT app for real estate property valuation.
+
+  ## Features
+
+  - Generate quick property valuation estimates
+  - Property valuation within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

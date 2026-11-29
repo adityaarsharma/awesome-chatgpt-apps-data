@@ -1,0 +1,29 @@
+name: Bayut
+description: Bayut is a UAE real estate marketplace for buying and renting
+  homes. The platform is available at bayut.com.
+source_url: https://www.bayut.com
+category: Partner Apps
+tags:
+  - real-estate-marketplace
+  - uae
+  - property-search
+featured: false
+markdown: |-
+  ## Overview
+
+  Bayut is a UAE real estate marketplace.
+
+  ## Features
+
+  - Find homes in the UAE
+  - Buy and rent marketplace
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based SaaS platform.
+brand: Bayut
+updated_at: 2026-11-29 04:00

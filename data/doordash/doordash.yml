@@ -1,0 +1,34 @@
+name: DoorDash
+description: Quick delivery on groceries. Restaurant and grocery delivery
+  through the official DoorDash website.
+source_url: https://www.doordash.com
+category: Partner Apps
+tags:
+  - food-delivery
+  - groceries
+  - restaurant
+featured: false
+markdown: >-
+  ## Overview
+
+
+  DoorDash ChatGPT integration allows users to order restaurant and grocery
+  delivery for quick delivery to their door.
+
+
+  ## Key Features
+
+
+  - Restaurant delivery
+
+  - Grocery delivery
+
+  - Fast delivery service
+
+
+  ## Pricing
+
+
+  Free to use; users pay for their orders plus delivery fees.
+brand: DoorDash
+updated_at: 2026-11-29 04:00

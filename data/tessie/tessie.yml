@@ -1,0 +1,27 @@
+name: Tessie
+description: Tesla vehicle status and controls app for checking Tesla battery
+  level, location, and status through ChatGPT.
+source_url: https://chatgpt.com/apps/tessie/asdk_app_6a06af11448c819197403537fadb90c1
+category: Community Apps
+tags:
+  - automotive
+  - tesla
+  - vehicle-controls
+  - ev
+featured: false
+markdown: |-
+  ## Overview
+
+  Tessie is a ChatGPT app for Tesla vehicle monitoring and controls.
+
+  ## Features
+
+  - Tesla battery level check
+  - Vehicle location tracking
+  - Status monitoring
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: Tessie
+updated_at: 2026-11-29 04:00

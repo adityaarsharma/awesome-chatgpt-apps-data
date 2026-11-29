@@ -1,0 +1,30 @@
+name: Wrike
+description: Wrike is a platform for managing and moving work forward, focused
+  on enterprise project management. It is available as a ChatGPT app and at
+  wrike.com.
+source_url: https://www.wrike.com
+category: Partner Apps
+tags:
+  - enterprise-project-management
+  - work-management
+featured: false
+markdown: |-
+  ## Overview
+
+  Wrike is an enterprise project management platform.
+
+  ## Features
+
+  - Manage and move work forward
+  - Enterprise project management
+  - Integration with ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based SaaS platform.
+brand: Wrike
+updated_at: 2026-11-29 04:01

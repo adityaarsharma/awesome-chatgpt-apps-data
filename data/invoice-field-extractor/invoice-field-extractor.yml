@@ -1,0 +1,34 @@
+name: Invoice Field Extractor
+description: A ChatGPT app that extracts structured fields from invoices,
+  pulling line items, totals, and dates out of an invoice into structured
+  fields. Built on the OpenAI Apps SDK. Free to use within ChatGPT; no separate
+  pricing listed.
+source_url: https://chatgpt.com/apps/invoice-field-extractor/asdk_app_6a1d0567a9cc8191b023eb9a9ff1a81a
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  Invoice Field Extractor is a ChatGPT app for pulling structured fields such as
+  line items, totals, and dates from invoices.
+
+
+  ## Features
+
+
+  - Extract invoice fields
+
+  - Pull line items, totals, and dates
+
+  - Convert invoices to structured fields
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

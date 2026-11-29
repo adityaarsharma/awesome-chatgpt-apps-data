@@ -1,0 +1,28 @@
+name: Zentix
+description: A ChatGPT app for finding event tickets. Search and find tickets
+  for events near you.
+source_url: https://chatgpt.com/apps/zentix/asdk_app_69dede8cae2c81919850295c17920eb0
+category: Community Apps
+tags:
+  - event-tickets
+  - ticket-discovery
+  - local-events
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  Zentix is a ChatGPT app for finding event tickets.
+
+  ## Features
+
+  - Search for event tickets
+  - Find tickets for events near you
+  - Ticket discovery
+
+  ## Pricing
+
+  Free to use as a ChatGPT app; ticket prices vary by event.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:01

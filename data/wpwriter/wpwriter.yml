@@ -1,0 +1,27 @@
+name: WPWriter
+description: WordPress management tool for managing WordPress posts and pages
+  from chat through ChatGPT.
+source_url: https://chatgpt.com/apps/wpwriter
+category: Community Apps
+tags:
+  - wordpress
+  - post-management
+  - page-management
+  - chat-based
+featured: false
+markdown: |-
+  ## Overview
+
+  WPWriter is a ChatGPT app for managing WordPress posts and pages.
+
+  ## Features
+
+  - Post management
+  - Page management
+  - Chat-based WordPress management
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:01

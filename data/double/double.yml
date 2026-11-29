@@ -1,0 +1,26 @@
+name: Double
+description: Automate the month-end accounting close app for ChatGPT. Automates
+  reconciliations and journal entries for the month-end close.
+source_url: https://chatgpt.com/apps/double/asdk_app_69d5272920808191b932805b78a68f3e
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Accounting
+  - Month-end Close
+featured: false
+markdown: |-
+  ## Overview
+
+  Double is a ChatGPT app for automating the month-end accounting close.
+
+  ## Features
+
+  - Automate reconciliations
+  - Journal entries
+  - Month-end close automation
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

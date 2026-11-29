@@ -1,0 +1,30 @@
+name: Emlakjet
+description: Emlakjet is a ChatGPT app for Turkish real estate search. It
+  searches and filters Turkish properties for sale and rent. Available through
+  the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/emlakjet
+category: Community Apps
+tags:
+  - real-estate
+  - turkey
+  - property-search
+featured: false
+markdown: |-
+  ## Overview
+
+  Emlakjet is a ChatGPT app for Turkish real estate search.
+
+  ## Features
+
+  - Search Turkish properties for sale and rent
+  - Filter Turkish properties
+  - Real estate search within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

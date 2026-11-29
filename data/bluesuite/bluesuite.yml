@@ -1,0 +1,30 @@
+name: BlueSuite
+description: Home service business management platform for managing jobs,
+  scheduling, and operations for home service companies.
+source_url: https://chatgpt.com/apps/bluesuite/asdk_app_69bc6ec1082881919e4ecd80a79de3bd
+category: Community Apps
+tags:
+  - Home Services
+  - Business Management
+  - Scheduling
+featured: false
+markdown: |-
+  ## Overview
+
+  BlueSuite is a home service business management platform.
+
+  ## Features
+
+  - Manage jobs and scheduling
+  - Home service operations
+  - Business management for service companies
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: BlueSuite
+updated_at: 2026-11-29 04:00

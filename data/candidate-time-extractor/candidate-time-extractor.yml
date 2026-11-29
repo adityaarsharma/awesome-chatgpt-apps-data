@@ -1,0 +1,40 @@
+name: Candidate Time Extractor
+description: Tool for extracting candidate interview times from emails. Pulls
+  proposed interview times from candidate emails into a schedule.
+source_url: https://chatgpt.com/apps/candidate-time-extractor/asdk_app_6a1e83d5e44481919b58672417355d95
+category: Community Apps
+tags:
+  - Recruiting
+  - Interview Scheduling
+  - AI-Powered
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Candidate Time Extractor helps recruiters extract interview times from
+  candidate emails.
+
+
+  ## Features
+
+
+  - Pull proposed interview times from candidate emails
+
+  - Organize interview times into a schedule
+
+  - Streamline interview scheduling workflow
+
+
+  ## Pricing
+
+
+  Not specified.
+
+
+  ## Deployment
+
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Candidate Time Extractor
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,33 @@
+name: Crbonfree
+description: A ChatGPT app to estimate and offset CO2 emissions, calculating
+  personal carbon footprint and purchasing offsets. Built on the OpenAI Apps
+  SDK. Free to use within ChatGPT; no separate pricing listed.
+source_url: https://chatgpt.com/apps/crbonfree
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  Crbonfree is a ChatGPT app for estimating and offsetting CO2 emissions and
+  calculating personal carbon footprints.
+
+
+  ## Features
+
+
+  - Estimate CO2 emissions
+
+  - Calculate personal carbon footprint
+
+  - Purchase carbon offsets
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

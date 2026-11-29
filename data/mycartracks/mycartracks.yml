@@ -1,0 +1,27 @@
+name: MyCarTracks
+description: Vehicle and mileage tracking platform for logging business miles
+  and monitoring fleet vehicles for compliance.
+source_url: https://www.mycartracks.com
+category: Partner Apps
+tags:
+  - automotive
+  - fleet-tracking
+  - mileage
+  - compliance
+featured: false
+markdown: |-
+  ## Overview
+
+  MyCarTracks is a vehicle and mileage tracking platform.
+
+  ## Features
+
+  - Business mileage logging
+  - Fleet vehicle monitoring
+  - Compliance tracking
+
+  ## Pricing
+
+  Paid service.
+brand: MyCarTracks
+updated_at: 2026-11-29 04:00

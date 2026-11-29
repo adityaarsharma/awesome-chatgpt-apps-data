@@ -1,0 +1,25 @@
+name: "YNAB: Get Good At Money"
+description: Budgeting and money guidance app for ChatGPT. Lets users get
+  answers about their budget and personal finances.
+source_url: https://chatgpt.com/apps/ynab-get-good-at-money/asdk_app_69ea7a42a898819188d2e85a83afa7da
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Budgeting
+  - Personal Finance
+featured: false
+markdown: |-
+  ## Overview
+
+  YNAB: Get Good At Money is a ChatGPT app for budgeting and money guidance.
+
+  ## Features
+
+  - Get answers about budget
+  - Personal finances
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:01

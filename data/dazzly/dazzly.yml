@@ -1,0 +1,27 @@
+name: Dazzly
+description: Conversational website builder for creating and iterating on
+  websites without manual coding through ChatGPT.
+source_url: https://chatgpt.com/apps/dazzly
+category: Community Apps
+tags:
+  - website-builder
+  - conversational
+  - no-code
+  - ai
+featured: false
+markdown: |-
+  ## Overview
+
+  Dazzly is a ChatGPT app for building websites by chatting.
+
+  ## Features
+
+  - Conversational website creation
+  - Website iteration
+  - No-code building
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

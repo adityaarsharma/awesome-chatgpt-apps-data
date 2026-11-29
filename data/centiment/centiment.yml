@@ -1,0 +1,33 @@
+name: Centiment
+description: Survey response analysis. Analyze open-ended survey responses for
+  themes and sentiment through ChatGPT.
+source_url: https://chatgpt.com/apps/centiment/asdk_app_6a2792c624bc81919203ca37f2002068
+category: Community Apps
+tags:
+  - survey-analysis
+  - sentiment-analysis
+  - open-ended-responses
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Centiment is a ChatGPT app for survey response analysis. Users can analyze
+  open-ended survey responses for themes and sentiment.
+
+
+  ## Key Features
+
+
+  - Open-ended survey response analysis
+
+  - Theme extraction
+
+  - Sentiment analysis
+
+
+  ## Pricing
+
+
+  Pricing varies by plan.
+updated_at: 2026-11-29 04:00

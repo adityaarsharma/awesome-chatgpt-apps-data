@@ -1,0 +1,28 @@
+name: Carryo
+description: AI-created HTML publisher for sharing ChatGPT-built presentations,
+  reports, and pages as password-protected, editable websites.
+source_url: https://carryo.io
+category: Partner Apps
+tags:
+  - html-publishing
+  - ai-generated
+  - shareable-links
+  - password-protected
+featured: false
+markdown: |-
+  ## Overview
+
+  Carryo is a platform for publishing AI-created HTML as live shareable links.
+
+  ## Features
+
+  - AI-created HTML publishing
+  - Shareable links
+  - Password-protected websites
+  - Editable pages
+
+  ## Pricing
+
+  Paid service.
+brand: Carryo
+updated_at: 2026-11-29 04:00

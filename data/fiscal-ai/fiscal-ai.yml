@@ -1,0 +1,25 @@
+name: Fiscal.ai
+description: Clean public company fundamental data app for ChatGPT. Lets users
+  pull clean fundamental data on public companies.
+source_url: https://chatgpt.com/apps/fiscal-ai/asdk_app_69bd60b8ee4c81919b3167218ca26225
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Public Company Data
+  - Fundamental Data
+featured: false
+markdown: |-
+  ## Overview
+
+  Fiscal.ai is a ChatGPT app for clean public company fundamental data.
+
+  ## Features
+
+  - Pull clean fundamental data
+  - Public company data
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

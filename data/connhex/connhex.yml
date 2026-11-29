@@ -1,0 +1,33 @@
+name: Connhex
+description: An IoT platform data monitoring app that monitors device and sensor
+  data from a Connhex IoT deployment. It is listed under Analytics and Data in
+  the community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/connhex/asdk_app_6a215c73b5e881918cc8b3df6920ca1c
+category: Community Apps
+tags:
+  - IoT
+  - data monitoring
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Connhex is an IoT platform data monitoring app built on OpenAI's Apps SDK. It
+  monitors device and sensor data from a Connhex IoT deployment.
+
+
+  ## Features
+
+
+  - Monitor device and sensor data
+
+  - Use case: IoT platform data monitoring
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

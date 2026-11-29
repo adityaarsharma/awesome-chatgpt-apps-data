@@ -1,0 +1,27 @@
+name: Glossarize
+description: "Word definitions and meanings from ChatGPT. Use case: Looking up
+  vocabulary and term definitions inside chat. Community App for vocabulary."
+source_url: https://chatgpt.com/apps/glossarize
+category: Community Apps
+tags:
+  - Community Apps
+  - Vocabulary
+  - Dictionary
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  Glossarize is a ChatGPT app for word definitions and meanings.
+
+  ## Key Features
+
+  - Look up vocabulary
+  - Term definitions
+  - Inside chat lookup
+
+  ## Pricing
+
+  Free.
+brand: Glossarize
+updated_at: 2026-11-29 04:00

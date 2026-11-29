@@ -1,0 +1,28 @@
+name: Flixor
+description: "Movie and TV show recommendations from ChatGPT. Use case: Get
+  personalized movie and show suggestions based on your tastes. Community App
+  for movie recommendations."
+source_url: https://chatgpt.com/apps/flixor/asdk_app_694515af58088191a8b0a0f5f0b6d767
+category: Community Apps
+tags:
+  - Community Apps
+  - Movies
+  - TV Shows
+  - Recommendations
+featured: false
+markdown: |-
+  ## Overview
+
+  Flixor is a ChatGPT app for movie and TV show recommendations.
+
+  ## Key Features
+
+  - Personalized movie suggestions
+  - Personalized show suggestions
+  - Based on tastes
+
+  ## Pricing
+
+  Free.
+brand: Flixor
+updated_at: 2026-11-29 04:00

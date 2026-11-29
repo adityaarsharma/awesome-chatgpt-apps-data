@@ -1,0 +1,30 @@
+name: NYCU Library
+description: NYCU Library is a ChatGPT app for university library research
+  assistance. It searches the NYCU library catalog and helps find research
+  materials. Available through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/nycu-library/asdk_app_69659a1d99048191ac706d1ee132c3cd
+category: Community Apps
+tags:
+  - university-library
+  - research-assistant
+  - catalog-search
+featured: false
+markdown: |-
+  ## Overview
+
+  NYCU Library is a ChatGPT app for university library research assistance.
+
+  ## Features
+
+  - Search NYCU library catalog
+  - Help finding research materials
+  - Library research assistance within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

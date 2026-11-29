@@ -1,0 +1,25 @@
+name: Fintoc
+description: Open-banking payment operations app for ChatGPT. Lets users manage
+  open-banking payments and account operations.
+source_url: https://chatgpt.com/apps/fintoc/asdk_app_6a188ecb09708191a9f2222212ba715b
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Open Banking
+  - Payments
+featured: false
+markdown: |-
+  ## Overview
+
+  Fintoc is a ChatGPT app for open-banking payment operations.
+
+  ## Features
+
+  - Manage open-banking payments
+  - Account operations
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,34 @@
+name: MangaBoom
+description: An app that turns text and chat into comics by generating
+  manga-style comic panels from a prompt or transcript. It is listed under AI
+  and ML in the community ChatGPT apps directory. Pricing is determined by the
+  service provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/mangaboom
+category: Community Apps
+tags:
+  - AI-Powered
+  - comics
+featured: false
+markdown: >-
+  ## Overview
+
+
+  MangaBoom is a ChatGPT app built on OpenAI's Apps SDK that turns text and chat
+  into comics by generating manga-style comic panels from a prompt or
+  transcript.
+
+
+  ## Features
+
+
+  - Generate manga-style comic panels from a prompt or transcript
+
+  - Use case: turning text into comics
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,27 @@
+name: DataCamp
+description: "Learn AI and coding skills from ChatGPT. Use case: Data and ML
+  skills training with hands-on exercises. Partner App for data education."
+source_url: https://www.datacamp.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Data
+  - Coding
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  DataCamp is a ChatGPT app for learning AI and coding skills.
+
+  ## Key Features
+
+  - Data skills training
+  - ML skills training
+  - Hands-on exercises
+
+  ## Pricing
+
+  Freemium (free tier available, paid for advanced features).
+brand: DataCamp
+updated_at: 2026-11-29 04:00

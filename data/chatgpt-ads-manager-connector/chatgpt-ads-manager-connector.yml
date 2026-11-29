@@ -1,0 +1,36 @@
+name: ChatGPT Ads Manager Connector
+description: OpenAI Connector for managing ad campaigns and viewing performance.
+  Lets users create and adjust ad campaigns and check conversion metrics without
+  leaving ChatGPT.
+source_url: https://chatgpt.com/apps/chatgpt-ads-manager/connector_openai_ads_manager
+category: Partner Apps
+tags:
+  - connector
+  - advertising
+  - ad-campaigns
+  - marketing
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ChatGPT Ads Manager Connector is a first-party OpenAI Connector for ad
+  campaign management.
+
+
+  ## Features
+
+
+  - Ad campaign creation and adjustment
+
+  - Conversion metrics viewing
+
+  - Ad performance management
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT.
+brand: OpenAI
+updated_at: 2026-11-29 04:00

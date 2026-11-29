@@ -1,0 +1,29 @@
+name: Convex
+description: Reactive backend-as-a-service with database, functions, and
+  real-time sync for building and scaling apps.
+source_url: https://convex.dev
+category: Partner Apps
+tags:
+  - backend-as-a-service
+  - database
+  - real-time
+  - app-development
+featured: false
+markdown: |-
+  ## Overview
+
+  Convex is a reactive backend-as-a-service platform.
+
+  ## Features
+
+  - Reactive backend
+  - Database
+  - Functions
+  - Real-time sync
+  - App building and scaling
+
+  ## Pricing
+
+  Free tier available; paid plans for production use.
+brand: Convex
+updated_at: 2026-11-29 04:00

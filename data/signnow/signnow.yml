@@ -1,0 +1,29 @@
+name: SignNow
+description: "eSignature workflow automation from ChatGPT. Use case: Send, sign,
+  and track documents with templates and integrations. Partner App for
+  e-signature workflows."
+source_url: https://www.signnow.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - E-Signature
+  - Workflow Automation
+featured: false
+markdown: |-
+  ## Overview
+
+  SignNow is a ChatGPT app for eSignature workflow automation.
+
+  ## Key Features
+
+  - Send documents for signature
+  - Sign documents
+  - Track document status
+  - Template support
+  - Integrations
+
+  ## Pricing
+
+  Paid.
+brand: SignNow
+updated_at: 2026-11-29 04:00

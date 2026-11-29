@@ -1,0 +1,28 @@
+name: The Princeton Review
+description: "SAT prep from the experts from ChatGPT. Use case: Test prep and
+  college admissions guidance from The Princeton Review. Partner App for test
+  prep."
+source_url: https://www.princetonreview.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - SAT
+  - Test Prep
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  The Princeton Review is a ChatGPT app for SAT prep.
+
+  ## Key Features
+
+  - Test prep
+  - College admissions guidance
+  - SAT preparation
+
+  ## Pricing
+
+  Paid.
+brand: The Princeton Review
+updated_at: 2026-11-29 04:00

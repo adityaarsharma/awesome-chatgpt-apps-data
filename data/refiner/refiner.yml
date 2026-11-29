@@ -1,0 +1,35 @@
+name: Refiner
+description: Survey response analysis. Surface themes and quotes from open-ended
+  survey answers through ChatGPT.
+source_url: https://chatgpt.com/apps/refiner
+category: Community Apps
+tags:
+  - survey-analysis
+  - theme-extraction
+  - open-ended-answers
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Refiner is a ChatGPT app for survey response analysis. Users can surface
+  themes and quotes from open-ended survey answers.
+
+
+  ## Key Features
+
+
+  - Survey response analysis
+
+  - Theme extraction
+
+  - Quote surfacing
+
+  - Open-ended answer analysis
+
+
+  ## Pricing
+
+
+  Free to use.
+updated_at: 2026-11-29 04:00

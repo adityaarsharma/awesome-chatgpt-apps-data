@@ -1,0 +1,33 @@
+name: Dakota Platform
+description: Query customers and accounts. Enables looking up customer and
+  account records in the Dakota platform through ChatGPT integration.
+source_url: https://chatgpt.com/apps/dakota-platform/asdk_app_69499c05441c8191bb997b5e9999e1bf
+category: Partner Apps
+tags:
+  - CRM
+  - API
+  - Sales
+markdown: >
+  ## Overview
+
+
+  Dakota Platform enables querying customers and accounts, allowing users to
+  look up customer and account records through ChatGPT.
+
+
+  ## Features
+
+
+  - Query customers and accounts
+
+  - Look up customer and account records
+
+  - Integrated as a ChatGPT app connector
+
+
+  ## Pricing
+
+
+  Contact the vendor for pricing details.
+brand: Dakota Platform
+updated_at: 2026-11-29 04:00

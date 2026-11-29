@@ -1,0 +1,27 @@
+name: GameFinder
+description: "Video game recommendations from ChatGPT. Use case: Get suggestions
+  for your next game based on what you like to play. Community App for game
+  recommendations."
+source_url: https://chatgpt.com/apps/gamefinder/asdk_app_69d798e1bfe88191bae09d1e8f2a4b2b
+category: Community Apps
+tags:
+  - Community Apps
+  - Video Games
+  - Recommendations
+  - Entertainment
+featured: false
+markdown: |-
+  ## Overview
+
+  GameFinder is a ChatGPT app for video game recommendations.
+
+  ## Key Features
+
+  - Get game suggestions
+  - Based on what you like to play
+
+  ## Pricing
+
+  Free.
+brand: GameFinder
+updated_at: 2026-11-29 04:00

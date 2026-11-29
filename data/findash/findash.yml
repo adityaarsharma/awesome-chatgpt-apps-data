@@ -1,0 +1,25 @@
+name: Findash
+description: Financial advisor workspace app for ChatGPT. Lets users manage
+  client portfolios and advisory tasks in one workspace.
+source_url: https://chatgpt.com/apps/findash/asdk_app_69a0be31dd408191ab78c4e80d802791
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Financial Advisor
+  - Portfolio Management
+featured: false
+markdown: |-
+  ## Overview
+
+  Findash is a ChatGPT app for financial advisor workspaces.
+
+  ## Features
+
+  - Manage client portfolios
+  - Advisory tasks in one workspace
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

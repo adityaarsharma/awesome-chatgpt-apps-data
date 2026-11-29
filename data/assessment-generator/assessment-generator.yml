@@ -1,0 +1,28 @@
+name: Assessment Generator
+description: "Create quizzes and assessments from ChatGPT. Use case: Building
+  educational assessments from a topic or upload. Partner App for assessment
+  creation."
+source_url: https://www.kira-learning.com/tools/assessment-generator
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Assessment
+  - Quiz
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  Assessment Generator is a ChatGPT app for creating quizzes and assessments.
+
+  ## Key Features
+
+  - Create quizzes
+  - Build educational assessments
+  - From topic or upload
+
+  ## Pricing
+
+  Free.
+brand: Kira Learning
+updated_at: 2026-11-29 04:00

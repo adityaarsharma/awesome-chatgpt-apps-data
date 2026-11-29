@@ -1,0 +1,27 @@
+name: Stripe
+description: Payments and business tools app for ChatGPT. Supports payment
+  processing, billing, and business APIs.
+source_url: https://stripe.com
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Payments
+  - Billing
+  - Business APIs
+featured: false
+markdown: |-
+  ## Overview
+
+  Stripe is a ChatGPT app for payments and business tools.
+
+  ## Features
+
+  - Payment processing
+  - Billing
+  - Business APIs
+
+  ## Pricing
+
+  Pricing details are available on the website.
+updated_at: 2026-11-29 04:00

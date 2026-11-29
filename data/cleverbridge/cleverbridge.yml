@@ -1,0 +1,34 @@
+name: Cleverbridge
+description: A business data query app that enables asking natural-language
+  questions about subscription and revenue data. It is listed under Analytics
+  and Data in the community ChatGPT apps directory. Pricing is determined by the
+  service provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/cleverbridge/asdk_app_69fda7a8de4481919242c9850834f262
+category: Partner Apps
+tags:
+  - subscription data
+  - revenue
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Cleverbridge is a business data query app built on OpenAI's Apps SDK. It
+  enables asking natural-language questions about subscription and revenue data.
+
+
+  ## Features
+
+
+  - Natural-language questions about subscription and revenue data
+
+  - Use case: business data queries
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Cleverbridge
+updated_at: 2026-11-29 04:00

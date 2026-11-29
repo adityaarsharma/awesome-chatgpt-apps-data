@@ -1,0 +1,26 @@
+name: PicPay
+description: Brazilian digital wallet and payments app for ChatGPT. Lets users
+  check their PicPay balance and send a payment to a contact.
+source_url: https://chatgpt.com/apps/picpay/asdk_app_69fe28c7b668819198e19fbac2783d2f
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Digital Wallet
+  - Payments
+  - Brazil
+featured: false
+markdown: |-
+  ## Overview
+
+  PicPay is a ChatGPT app for Brazilian digital wallet and payments.
+
+  ## Features
+
+  - Check PicPay balance
+  - Send payment to contact
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

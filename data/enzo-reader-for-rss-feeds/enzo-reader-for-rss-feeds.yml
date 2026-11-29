@@ -1,0 +1,29 @@
+name: Enzo Reader for RSS Feeds
+description: Enzo Reader for RSS Feeds is a ChatGPT app that serves as an RSS
+  feed and news reader. It reads and summarizes the latest articles from your
+  RSS feeds.
+source_url: https://chatgpt.com/apps/enzo-reader-for-rss-feeds/asdk_app_69c96719bdf08191a76ac24cd5048afc
+category: Partner Apps
+tags:
+  - rss-reader
+  - news-reader
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Enzo Reader for RSS Feeds is a ChatGPT app for RSS feed and news reading.
+
+  ## Features
+
+  - RSS feed reading
+  - Article summarization
+  - News aggregation
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

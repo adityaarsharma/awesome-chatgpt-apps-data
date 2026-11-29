@@ -1,0 +1,28 @@
+name: ProSchool360
+description: "Manage school data and stats from ChatGPT. Use case: Track student
+  records and school statistics from chat. Community App for school
+  administration."
+source_url: https://chatgpt.com/apps/proschool360/asdk_app_69ab1813f594819181800eb3affb7b79
+category: Community Apps
+tags:
+  - Community Apps
+  - School Data
+  - Student Records
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  ProSchool360 is a ChatGPT app for managing school data and stats.
+
+  ## Key Features
+
+  - Track student records
+  - School statistics
+  - School data management
+
+  ## Pricing
+
+  Free.
+brand: ProSchool360
+updated_at: 2026-11-29 04:00

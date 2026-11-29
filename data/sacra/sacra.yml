@@ -1,0 +1,29 @@
+name: Sacra
+description: Private company research and data app for ChatGPT. Lets users pull
+  revenue, valuation, and funding data on private companies for diligence and
+  memos.
+source_url: https://chatgpt.com/apps/sacra
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Private Company Research
+  - Valuation
+  - Funding Data
+featured: false
+markdown: |-
+  ## Overview
+
+  Sacra is a ChatGPT app for private company research and data.
+
+  ## Features
+
+  - Pull revenue data
+  - Pull valuation data
+  - Pull funding data
+  - Diligence and memos
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

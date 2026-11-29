@@ -1,0 +1,32 @@
+name: Milanuncios
+description: Search second-hand items. Spanish second-hand classifieds through ChatGPT.
+source_url: https://www.milanuncios.com
+category: Partner Apps
+tags:
+  - classifieds
+  - second-hand
+  - spanish-marketplace
+markdown: >-
+  ## Overview
+
+
+  Milanuncios is a Spanish second-hand classifieds marketplace integrated with
+  ChatGPT. Users can search second-hand items.
+
+
+  ## Features
+
+
+  - Search second-hand items
+
+  - Browse classifieds
+
+  - Spanish marketplace
+
+
+  ## Pricing
+
+
+  Free to browse; prices vary for purchases.
+brand: Milanuncios
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,29 @@
+name: Rhythms
+description: Rhythms is a ChatGPT app for AI strategy and operations cadence. It
+  runs weekly business reviews and operating cadences with AI prompts. Available
+  through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/rhythms
+category: Community Apps
+tags:
+  - strategy-operations
+  - business-reviews
+featured: false
+markdown: |-
+  ## Overview
+
+  Rhythms is a ChatGPT app for AI strategy and operations cadence.
+
+  ## Features
+
+  - Run weekly business reviews
+  - Operating cadences with AI prompts
+  - Strategy and operations within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

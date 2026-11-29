@@ -1,0 +1,26 @@
+name: 789 Sudoku
+description: "Play Sudoku in chat from ChatGPT. Use case: Solve Sudoku puzzles
+  inside ChatGPT. Community App for games."
+source_url: https://chatgpt.com/apps/789-sudoku
+category: Community Apps
+tags:
+  - Community Apps
+  - Sudoku
+  - Games
+  - Entertainment
+featured: false
+markdown: |-
+  ## Overview
+
+  789 Sudoku is a ChatGPT app for playing Sudoku in chat.
+
+  ## Key Features
+
+  - Solve Sudoku puzzles
+  - Inside ChatGPT
+
+  ## Pricing
+
+  Free.
+brand: 789 Sudoku
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,28 @@
+name: Freediver
+description: A ChatGPT app for freediving training planning. Builds and tracks
+  freediving training programs.
+source_url: https://chatgpt.com/apps/freediver
+category: Community Apps
+tags:
+  - freediving
+  - training-planner
+  - water-sports
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  Freediver is a ChatGPT app for freediving training planning.
+
+  ## Features
+
+  - Build freediving training programs
+  - Track freediving training progress
+  - Accessible via ChatGPT interface
+
+  ## Pricing
+
+  Free to use as a ChatGPT app.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

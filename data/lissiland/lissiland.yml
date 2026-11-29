@@ -1,0 +1,26 @@
+name: Lissiland
+description: "State lottery games and info from ChatGPT. Use case: Explore state
+  lottery games, numbers, and related information. Community App for lottery."
+source_url: https://chatgpt.com/apps/lissiland/asdk_app_6a1b7e5bd59481919afa59b749bb6bcc
+category: Community Apps
+tags:
+  - Community Apps
+  - Lottery
+  - Entertainment
+featured: false
+markdown: |-
+  ## Overview
+
+  Lissiland is a ChatGPT app for state lottery games and info.
+
+  ## Key Features
+
+  - Explore state lottery games
+  - Lottery numbers
+  - Related information
+
+  ## Pricing
+
+  Free.
+brand: Lissiland
+updated_at: 2026-11-29 04:00

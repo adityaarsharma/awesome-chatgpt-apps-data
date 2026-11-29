@@ -1,0 +1,34 @@
+name: Peloton
+description: Discover Peloton workouts. Find Peloton classes and workouts that
+  match your goals.
+source_url: https://chatgpt.com/apps/peloton/connector_68f1abff1b688191b9309a31c9b4a713
+category: Partner Apps
+tags:
+  - workout-classes
+  - fitness-classes
+  - peloton
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Peloton ChatGPT connector allows users to discover Peloton workouts. Users can
+  find Peloton classes and workouts that match their goals.
+
+
+  ## Key Features
+
+
+  - Peloton class discovery
+
+  - Workout matching
+
+  - Fitness class search
+
+
+  ## Pricing
+
+
+  Subscription required; users pay for Peloton membership.
+brand: Peloton
+updated_at: 2026-11-29 04:00

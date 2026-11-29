@@ -1,0 +1,33 @@
+name: Gumtree
+description: Search classified marketplace listings through ChatGPT. Browse
+  Gumtree classifieds for items, cars, and local deals.
+source_url: https://chatgpt.com/apps/gumtree/asdk_app_6a228e2eb94881918fc00539402e0758
+category: Partner Apps
+tags:
+  - classifieds
+  - marketplace
+  - second-hand
+markdown: >-
+  ## Overview
+
+
+  Gumtree is a classified marketplace app integrated with ChatGPT. Users can
+  browse Gumtree classifieds for items, cars, and local deals.
+
+
+  ## Features
+
+
+  - Browse classified listings
+
+  - Search for items and cars
+
+  - Local deals discovery
+
+
+  ## Pricing
+
+
+  Free to browse; prices vary for purchases.
+brand: Gumtree
+updated_at: 2026-11-29 04:00

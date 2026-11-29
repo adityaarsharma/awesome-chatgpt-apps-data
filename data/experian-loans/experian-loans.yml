@@ -1,0 +1,24 @@
+name: Experian Loans
+description: Quick personal loan estimates from Experian app for ChatGPT.
+  Provides quick personal loans estimates.
+source_url: https://www.experian.com/personal-loans/
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Personal Loans
+  - Credit
+featured: false
+markdown: |-
+  ## Overview
+
+  Experian Loans is a ChatGPT app for quick personal loan estimates.
+
+  ## Features
+
+  - Quick personal loan estimates
+
+  ## Pricing
+
+  Pricing details are available on the website.
+updated_at: 2026-11-29 04:00

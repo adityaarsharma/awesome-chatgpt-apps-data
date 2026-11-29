@@ -1,0 +1,34 @@
+name: Autotrader US
+description: US car marketplace for buying and selling new and used cars. Users
+  can search listings and create vehicle advertisements.
+source_url: https://www.autotrader.com
+category: Partner Apps
+tags:
+  - automotive
+  - marketplace
+  - usa
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Autotrader.com is a US car marketplace for buying and selling new and used
+  vehicles.
+
+
+  ## Features
+
+
+  - US car marketplace search and listing
+
+  - New and used vehicle listings
+
+  - Dealer and private seller listings
+
+
+  ## Pricing
+
+
+  Free to browse; paid listings for dealers.
+brand: Autotrader
+updated_at: 2026-11-29 04:00

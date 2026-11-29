@@ -1,0 +1,33 @@
+name: ToolCheck by M8ven
+description: MCP server safety checker. Check whether an MCP server is safe
+  before connecting it through ChatGPT.
+source_url: https://chatgpt.com/apps/toolcheck-by-m8ven/asdk_app_6a14919550ec819187b03a34c1e2c8f3
+category: Partner Apps
+tags:
+  - mcp-server
+  - safety-checker
+  - server-security
+markdown: >-
+  ## Overview
+
+
+  ToolCheck by M8ven is an MCP server safety checker app integrated with
+  ChatGPT. Users can check whether an MCP server is safe before connecting it.
+
+
+  ## Features
+
+
+  - MCP server safety checking
+
+  - Server security verification
+
+  - Safe connection validation
+
+
+  ## Pricing
+
+
+  Free to use.
+brand: M8ven
+updated_at: 2026-11-29 04:00

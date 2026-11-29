@@ -1,0 +1,34 @@
+name: Neurnav
+description: A document writer with source provenance that drafts documents
+  while keeping a traceable trail of sources for each claim. It is listed under
+  AI and ML in the community ChatGPT apps directory. Pricing is determined by
+  the service provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/neurnav
+category: Community Apps
+tags:
+  - AI-Powered
+  - document writing
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Neurnav is a document writer with source provenance built on OpenAI's Apps
+  SDK. It drafts documents while keeping a traceable trail of sources for each
+  claim.
+
+
+  ## Features
+
+
+  - Draft documents with traceable source trails
+
+  - Use case: document writing with source provenance
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

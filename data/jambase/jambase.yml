@@ -1,0 +1,28 @@
+name: JamBase
+description: A ChatGPT app for discovering live music concerts. Find upcoming
+  concerts and live shows by artist or city.
+source_url: https://chatgpt.com/apps/jambase/asdk_app_69a796ba76c88191a29721828b392ae0
+category: Community Apps
+tags:
+  - live-music
+  - concert-discovery
+  - music-events
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  JamBase is a ChatGPT app for discovering live music concerts.
+
+  ## Features
+
+  - Find upcoming concerts
+  - Discover live shows by artist or city
+  - Live music event discovery
+
+  ## Pricing
+
+  Free to use as a ChatGPT app.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

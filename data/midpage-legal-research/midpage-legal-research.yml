@@ -1,0 +1,31 @@
+name: Midpage Legal Research
+description: AI legal research and drafting platform for searching US case law,
+  drafting briefs, and running cite checks linked to real opinions.
+source_url: https://www.midpage.ai
+category: Partner Apps
+tags:
+  - Legal Research
+  - AI-Powered
+  - Case Law
+featured: false
+markdown: |-
+  ## Overview
+
+  Midpage Legal Research is an AI legal research and drafting platform.
+
+  ## Features
+
+  - Search US case law
+  - Draft briefs
+  - Run cite checks linked to real opinions
+  - AI legal drafting
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted web platform.
+brand: Midpage
+updated_at: 2026-11-29 04:00

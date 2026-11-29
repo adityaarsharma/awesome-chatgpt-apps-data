@@ -1,0 +1,30 @@
+name: ROCKEYE TMS
+description: ROCKEYE TMS is a ChatGPT app for managing transportation
+  operations. It tracks shipments and manages transportation logistics
+  operations. Available through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/rockeye-tms/asdk_app_6a01cc0774a88191998ff6e79daaa47b
+category: Community Apps
+tags:
+  - transportation
+  - logistics
+  - shipment-tracking
+featured: false
+markdown: |-
+  ## Overview
+
+  ROCKEYE TMS is a ChatGPT app for managing transportation operations.
+
+  ## Features
+
+  - Track shipments
+  - Manage transportation logistics operations
+  - Transportation management within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,28 @@
+name: Linko
+description: Linko is a ChatGPT app to query your Linko knowledge base. It
+  searches and uses your saved Linko notes and knowledge.
+source_url: https://chatgpt.com/apps/linko/asdk_app_6a01a9838c108191bab2425df5c3c7fc
+category: Partner Apps
+tags:
+  - knowledge-base-query
+  - saved-notes
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Linko is a ChatGPT app for querying your Linko knowledge base.
+
+  ## Features
+
+  - Linko knowledge base search
+  - Saved notes retrieval
+  - Knowledge querying
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

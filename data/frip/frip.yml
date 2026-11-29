@@ -1,0 +1,31 @@
+name: Frip
+description: Platform for discovering hobbies and leisure activities. Helps
+  users find local classes and social activities to try a new hobby.
+source_url: https://chatgpt.com/apps/frip/asdk_app_69fc404b8f3c819193731d9ef5b48e82
+category: Community Apps
+tags:
+  - Hobbies
+  - Leisure
+  - Activities
+featured: false
+markdown: |-
+  ## Overview
+
+  Frip is a platform for discovering hobbies and leisure activities.
+
+  ## Features
+
+  - Find local classes
+  - Discover social activities
+  - Try new hobbies
+  - Leisure activity discovery
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Frip
+updated_at: 2026-11-29 04:00

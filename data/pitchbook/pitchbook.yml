@@ -1,0 +1,26 @@
+name: PitchBook
+description: Private capital market data app for ChatGPT. Lets users look up
+  funding rounds and valuations for a private company.
+source_url: https://chatgpt.com/apps/pitchbook/asdk_app_693850f6312c8191be5a026bf3538e80
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Private Capital
+  - Valuations
+  - Funding Rounds
+featured: false
+markdown: |-
+  ## Overview
+
+  PitchBook is a ChatGPT app for private capital market data.
+
+  ## Features
+
+  - Look up funding rounds
+  - Valuations for private companies
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,25 @@
+name: Capycash
+description: Spending and savings tracker app for ChatGPT. Lets users log
+  expenses and track progress toward savings goals.
+source_url: https://chatgpt.com/apps/capycash/asdk_app_69c42aca94508191acc614edf2e0efe8
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Spending Tracker
+  - Savings
+featured: false
+markdown: |-
+  ## Overview
+
+  Capycash is a ChatGPT app for spending and savings tracking.
+
+  ## Features
+
+  - Log expenses
+  - Track savings goals
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

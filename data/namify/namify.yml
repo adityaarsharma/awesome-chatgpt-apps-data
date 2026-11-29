@@ -1,0 +1,27 @@
+name: Namify
+description: Business name and domain generator for turning a business idea into
+  available brand names and matching domains through ChatGPT.
+source_url: https://chatgpt.com/apps/namify/asdk_app_6a0346f97e5881919b8b5f87513cf533
+category: Community Apps
+tags:
+  - business-naming
+  - domain-generator
+  - branding
+featured: false
+markdown: |-
+  ## Overview
+
+  Namify is a ChatGPT app for generating business names and domains.
+
+  ## Features
+
+  - Business name generation
+  - Domain name generation
+  - Brand name creation
+  - Matching domains
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: Namify
+updated_at: 2026-11-29 04:00

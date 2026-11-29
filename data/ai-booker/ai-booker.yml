@@ -1,0 +1,34 @@
+name: AI Booker
+description: Restaurant table reservations through ChatGPT. Book a table at a
+  restaurant for a chosen date and party size.
+source_url: https://chatgpt.com/apps/ai-booker/asdk_app_6a29f89d37548191a00243a691bb3f8a
+category: Partner Apps
+tags:
+  - restaurant
+  - reservations
+  - booking
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AI Booker is a ChatGPT app for making restaurant table reservations. Users can
+  book a table for a chosen date and party size directly through the chat
+  interface.
+
+
+  ## Key Features
+
+
+  - Restaurant table booking
+
+  - Date and party size selection
+
+  - Chat-based reservation workflow
+
+
+  ## Pricing
+
+
+  Free to use; users pay for their meals at the restaurant.
+updated_at: 2026-11-29 04:00

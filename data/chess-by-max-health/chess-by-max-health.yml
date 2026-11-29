@@ -1,0 +1,27 @@
+name: Chess by Max Health
+description: "Single and multiplayer chess from ChatGPT. Use case: Play a game
+  of chess solo or against another player. Community App for chess."
+source_url: https://chatgpt.com/apps/chess-by-max-health/asdk_app_69ffb5641b108191867408bc05ee0646
+category: Community Apps
+tags:
+  - Community Apps
+  - Chess
+  - Games
+  - Multiplayer
+featured: false
+markdown: |-
+  ## Overview
+
+  Chess by Max Health is a ChatGPT app for single and multiplayer chess.
+
+  ## Key Features
+
+  - Single player chess
+  - Multiplayer chess
+  - Play solo or against another player
+
+  ## Pricing
+
+  Free.
+brand: Chess by Max Health
+updated_at: 2026-11-29 04:00

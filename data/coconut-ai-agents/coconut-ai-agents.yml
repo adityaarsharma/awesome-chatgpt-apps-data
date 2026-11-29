@@ -1,0 +1,33 @@
+name: Coconut
+description: An app to create, monitor, and manage Coconut AI agents. It is
+  listed under AI and ML in the community ChatGPT apps directory. Pricing is
+  determined by the service provider and is not specified in the directory
+  listing.
+source_url: https://chatgpt.com/apps/coconut/asdk_app_6a073d3730e08191b398175c801bc714
+category: Community Apps
+tags:
+  - AI-Powered
+  - agent management
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Coconut is a ChatGPT app built on OpenAI's Apps SDK that lets users create,
+  monitor, and manage Coconut AI agents.
+
+
+  ## Features
+
+
+  - Create, monitor, and manage Coconut AI agents
+
+  - Use case: AI agent management
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

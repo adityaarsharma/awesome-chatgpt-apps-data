@@ -1,0 +1,29 @@
+name: Tredict
+description: A ChatGPT app for workout analysis and training plans. Analyzes
+  running and cycling workouts and builds training plans.
+source_url: https://chatgpt.com/apps/tretict
+category: Community Apps
+tags:
+  - workout-analysis
+  - running
+  - cycling
+  - training-plans
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  Tredict is a ChatGPT app for workout analysis and training plans.
+
+  ## Features
+
+  - Analyze running workouts
+  - Analyze cycling workouts
+  - Build training plans
+
+  ## Pricing
+
+  Free to use as a ChatGPT app.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

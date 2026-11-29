@@ -1,0 +1,26 @@
+name: Dropbox
+description: "Access, save, and share files from ChatGPT. Use case: Cloud file
+  storage and sharing. Partner App for cloud file storage."
+source_url: https://www.dropbox.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - File Storage
+  - Cloud
+featured: false
+markdown: |-
+  ## Overview
+
+  Dropbox is a ChatGPT app for accessing, saving, and sharing files.
+
+  ## Key Features
+
+  - Cloud file storage
+  - File sharing
+  - Access files from ChatGPT
+
+  ## Pricing
+
+  Freemium (free tier available, paid for advanced features).
+brand: Dropbox
+updated_at: 2026-11-29 04:00

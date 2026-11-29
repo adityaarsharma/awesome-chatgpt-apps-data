@@ -1,0 +1,29 @@
+name: Newsify
+description: Newsify is a tool for RSS-style news reading and feed aggregation.
+  It follows trending news from any country in a customizable reader layout.
+source_url: https://newsify.co
+category: Partner Apps
+tags:
+  - news-reader
+  - rss
+  - news-aggregation
+markdown: |-
+  ## Overview
+
+  Newsify is a tool for RSS-style news reading and feed aggregation.
+
+  ## Features
+
+  - RSS-style news reading
+  - Feed aggregation
+  - Trending news from any country
+  - Customizable reader layout
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service.
+updated_at: 2026-11-29 04:00

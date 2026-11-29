@@ -1,0 +1,28 @@
+name: Quoted
+description: Quoted is a ChatGPT app for quotation lookup and search. It finds
+  verified quotes from any author or source.
+source_url: https://chatgpt.com/apps/quoted
+category: Partner Apps
+tags:
+  - quotation-lookup
+  - quote-search
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Quoted is a ChatGPT app for quotation lookup and search.
+
+  ## Features
+
+  - Verified quote search
+  - Author quote lookup
+  - Source-based quote finding
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

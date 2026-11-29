@@ -1,0 +1,28 @@
+name: Emona
+description: "Create social stories for children from ChatGPT. Use case:
+  Generate an illustrated social story to help a child navigate a situation.
+  Community App for children's education."
+source_url: https://chatgpt.com/apps/emona/asdk_app_69e15c91dd4c8191bfd99becfa4ddf5e
+category: Community Apps
+tags:
+  - Community Apps
+  - Children
+  - Social Stories
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  Emona is a ChatGPT app for creating social stories for children.
+
+  ## Key Features
+
+  - Generate illustrated social stories
+  - Help children navigate situations
+  - Children's education
+
+  ## Pricing
+
+  Free.
+brand: Emona
+updated_at: 2026-11-29 04:00

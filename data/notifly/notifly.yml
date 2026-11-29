@@ -1,0 +1,28 @@
+name: Notifly
+description: Notifly is a ChatGPT app to automate customer messaging. It sets up
+  automated customer notifications and engagement messages.
+source_url: https://chatgpt.com/apps/notifly/asdk_app_6a152f6c51c081919f83f5c17ebd6e72
+category: Partner Apps
+tags:
+  - customer-messaging
+  - automation
+  - notifications
+markdown: |-
+  ## Overview
+
+  Notifly is a ChatGPT app for automating customer messaging.
+
+  ## Features
+
+  - Automated customer notifications
+  - Engagement messages
+  - Customer messaging automation
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

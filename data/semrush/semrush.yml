@@ -1,0 +1,28 @@
+name: Semrush
+description: Semrush is a tool to research keywords and traffic. It provides
+  keyword research, competitor traffic analysis, and SEO capabilities.
+source_url: https://www.semrush.com
+category: Partner Apps
+tags:
+  - SEO
+  - keyword-research
+  - competitor-analysis
+markdown: |-
+  ## Overview
+
+  Semrush is a tool for keyword research and traffic analysis.
+
+  ## Features
+
+  - Keyword research
+  - Competitor traffic analysis
+  - SEO capabilities
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service.
+updated_at: 2026-11-29 04:00

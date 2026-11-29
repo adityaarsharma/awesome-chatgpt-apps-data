@@ -1,0 +1,33 @@
+name: Burger King
+description: Find BK locations and offers. Store locator and menu deals through ChatGPT.
+source_url: https://www.bk.com
+category: Partner Apps
+tags:
+  - restaurant
+  - fast-food
+  - coupons
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Burger King ChatGPT integration enables users to find BK locations and access
+  menu offers.
+
+
+  ## Key Features
+
+
+  - Restaurant store locator
+
+  - Menu deals and offers
+
+  - Location-based search
+
+
+  ## Pricing
+
+
+  Free to use; users pay for their food orders.
+brand: Burger King
+updated_at: 2026-11-29 04:00

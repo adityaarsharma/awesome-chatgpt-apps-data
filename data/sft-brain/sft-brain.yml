@@ -1,0 +1,28 @@
+name: SFT Brain
+description: "Create and review flashcards from ChatGPT. Use case: Generate
+  flashcards from study material and review them to memorize key facts.
+  Community App for flashcards."
+source_url: https://chatgpt.com/apps/sft-brain/asdk_app_6950fd31603881918fcfba3464b1ebf0
+category: Community Apps
+tags:
+  - Community Apps
+  - Flashcards
+  - Study
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  SFT Brain is a ChatGPT app for creating and reviewing flashcards.
+
+  ## Key Features
+
+  - Generate flashcards from study material
+  - Review flashcards
+  - Memorize key facts
+
+  ## Pricing
+
+  Free.
+brand: SFT Brain
+updated_at: 2026-11-29 04:00

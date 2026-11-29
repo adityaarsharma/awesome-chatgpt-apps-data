@@ -1,0 +1,33 @@
+name: Vivin
+description: A visible chat avatar layer app that adds a visible, animated
+  avatar layer over ChatGPT conversations. It is listed under AI and ML in the
+  community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/vivin
+category: Community Apps
+tags:
+  - AI-Powered
+  - avatar
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Vivin is a visible chat avatar layer app built on OpenAI's Apps SDK. It adds a
+  visible, animated avatar layer over ChatGPT conversations.
+
+
+  ## Features
+
+
+  - Add a visible, animated avatar layer over ChatGPT conversations
+
+  - Use case: chat avatar layer
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

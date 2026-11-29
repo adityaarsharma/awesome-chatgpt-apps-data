@@ -1,0 +1,29 @@
+name: Binance
+description: Cryptocurrency exchange market data and trading app for ChatGPT.
+  Supports querying crypto prices, order books, candlestick data, and market
+  analytics from Binance.
+source_url: https://www.binance.com
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Crypto
+  - Trading
+  - Market Data
+featured: false
+markdown: |-
+  ## Overview
+
+  Binance is a ChatGPT app for cryptocurrency exchange market data and trading.
+
+  ## Features
+
+  - Query crypto prices
+  - Access order book data
+  - View candlestick data
+  - Market analytics
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

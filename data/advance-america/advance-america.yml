@@ -1,0 +1,24 @@
+name: Advance America
+description: Cash advance locations and services app for ChatGPT. Helps users
+  find nearby Advance America branches and learn about their loan services.
+source_url: https://chatgpt.com/apps/advance-america/asdk_app_69fb9aa3609c8191a7c10dfbb326119c
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Loans
+featured: false
+markdown: |-
+  ## Overview
+
+  Advance America is a ChatGPT app for cash advance locations and services.
+
+  ## Features
+
+  - Find nearby Advance America branches
+  - Learn about loan services
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

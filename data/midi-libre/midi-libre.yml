@@ -1,0 +1,28 @@
+name: Midi Libre
+description: Midi Libre is a ChatGPT app for local French news, continuously
+  updated. It reads the latest local news from southern France.
+source_url: https://chatgpt.com/apps/midi-libre/asdk_app_6a2fc620f4088191a8710012b5fef22a
+category: Partner Apps
+tags:
+  - french-news
+  - local-news
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Midi Libre is a ChatGPT app for local French news.
+
+  ## Features
+
+  - Local French news from southern France
+  - Continuous news updates
+  - Regional news coverage
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

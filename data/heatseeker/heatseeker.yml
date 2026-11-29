@@ -1,0 +1,28 @@
+name: Heatseeker
+description: Heatseeker is a ChatGPT app for ad and customer persona analysis.
+  It analyzes ad creative and audience personas to improve campaigns.
+source_url: https://chatgpt.com/apps/heatseeker/asdk_app_6a02a878ee9c81919b4f72eb498c3b94
+category: Partner Apps
+tags:
+  - advertising
+  - customer-persona
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Heatseeker is a ChatGPT app for ad and customer persona analysis.
+
+  ## Features
+
+  - Ad creative analysis
+  - Customer persona analysis
+  - Campaign improvement recommendations
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

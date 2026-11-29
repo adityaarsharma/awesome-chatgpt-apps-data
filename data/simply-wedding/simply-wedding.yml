@@ -1,0 +1,30 @@
+name: Simply-Wedding
+description: Wedding planning platform for planning wedding details and
+  coordinating tasks for upcoming ceremonies.
+source_url: https://chatgpt.com/apps/simply-wedding/asdk_app_69e3524ce59081918fa3a92641e453ca
+category: Community Apps
+tags:
+  - Wedding
+  - Planning
+  - Events
+featured: false
+markdown: |-
+  ## Overview
+
+  Simply-Wedding is a wedding planning platform.
+
+  ## Features
+
+  - Plan wedding details
+  - Coordinate tasks for ceremonies
+  - Wedding planning tools
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Simply-Wedding
+updated_at: 2026-11-29 04:00

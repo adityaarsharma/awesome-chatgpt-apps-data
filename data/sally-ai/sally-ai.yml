@@ -1,0 +1,29 @@
+name: Sally AI
+description: Sally AI is a ChatGPT app to search across your meetings. It asks
+  what was decided in past meetings and gets answers pulled from your
+  transcripts.
+source_url: https://chatgpt.com/apps/sally-ai/asdk_app_6a204bc10d2c8191bb73a11cf94b65b7
+category: Partner Apps
+tags:
+  - meeting-search
+  - transcript-search
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Sally AI is a ChatGPT app for searching across your meetings.
+
+  ## Features
+
+  - Meeting transcript search
+  - Meeting decision retrieval
+  - Transcript-based answers
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

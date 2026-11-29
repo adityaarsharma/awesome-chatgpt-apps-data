@@ -1,0 +1,35 @@
+name: AutoIQ
+description: Auto loan and lease calculator that estimates monthly payments for
+  vehicle loans and leases directly inside ChatGPT. It helps users calculate
+  financing costs for car purchases.
+source_url: https://chatgpt.com/apps/autoiq
+category: Community Apps
+tags:
+  - calculator
+  - automotive
+  - finance
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AutoIQ is a ChatGPT app that provides auto loan and lease payment
+  calculations.
+
+
+  ## Features
+
+
+  - Auto loan monthly payment estimation
+
+  - Auto lease monthly payment estimation
+
+  - Vehicle financing cost calculation
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

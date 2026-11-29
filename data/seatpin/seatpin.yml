@@ -1,0 +1,30 @@
+name: Seatpin
+description: A ChatGPT app for ticket marketplace. Buy and sell event tickets
+  across sports, music, and theater.
+source_url: https://chatgpt.com/apps/seatpin
+category: Community Apps
+tags:
+  - ticket-marketplace
+  - buy-sell-tickets
+  - sports
+  - music
+  - theater
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  Seatpin is a ChatGPT app for ticket marketplace.
+
+  ## Features
+
+  - Buy event tickets
+  - Sell event tickets
+  - Sports, music, and theater tickets
+
+  ## Pricing
+
+  Free to use as a ChatGPT app; ticket prices vary by event.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

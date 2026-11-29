@@ -1,0 +1,40 @@
+name: Enterpret
+description: A customer feedback intelligence and analytics app that analyzes
+  customer feedback to surface themes and product insights. It is listed under
+  Analytics and Data in the community ChatGPT apps directory. Pricing is
+  determined by the service provider and is not specified in the directory
+  listing.
+source_url: https://chatgpt.com/apps/enterpret/asdk_app_6a0b6f15203881919f5b90e74321fb24
+category: Partner Apps
+tags:
+  - customer feedback
+  - analytics
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Enterpret is a customer feedback intelligence and analytics app built on
+  OpenAI's Apps SDK. It analyzes customer feedback to surface themes and product
+  insights.
+
+
+  ## Features
+
+
+  - Analyze customer feedback
+
+  - Surface themes
+
+  - Product insights
+
+  - Use case: customer feedback intelligence
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Enterpret
+updated_at: 2026-11-29 04:00

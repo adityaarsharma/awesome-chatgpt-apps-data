@@ -1,0 +1,27 @@
+name: MeetGeek
+description: MeetGeek is a tool to search and summarize meeting transcripts. It
+  searches meeting transcripts.
+source_url: https://meetgeek.ai
+category: Partner Apps
+tags:
+  - meeting-transcripts
+  - transcript-search
+  - summarization
+markdown: |-
+  ## Overview
+
+  MeetGeek is a tool for searching and summarizing meeting transcripts.
+
+  ## Features
+
+  - Meeting transcript search
+  - Transcript summarization
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service.
+updated_at: 2026-11-29 04:00

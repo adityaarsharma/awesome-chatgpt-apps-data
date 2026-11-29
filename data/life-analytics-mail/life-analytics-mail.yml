@@ -1,0 +1,27 @@
+name: Life Analytics Mail
+description: Email drafting and sending tool for composing and sending emails
+  directly from your chat through ChatGPT.
+source_url: https://chatgpt.com/apps/life-analytics-mail/asdk_app_6a308dad2ce0819183ce91535aa20884
+category: Community Apps
+tags:
+  - email
+  - drafting
+  - sending
+  - chat-based
+featured: false
+markdown: |-
+  ## Overview
+
+  Life Analytics Mail is a ChatGPT app for drafting and sending email.
+
+  ## Features
+
+  - Email composition
+  - Email sending
+  - Chat-based email
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

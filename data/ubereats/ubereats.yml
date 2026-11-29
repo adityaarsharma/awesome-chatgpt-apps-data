@@ -1,0 +1,34 @@
+name: Uber Eats
+description: Browse restaurants and order delivery via Uber Eats. Browse menus,
+  pick a restaurant, and place a delivery order from chat.
+source_url: https://www.ubereats.com
+category: Partner Apps
+tags:
+  - food-delivery
+  - restaurant-delivery
+  - uber-ecosystem
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Uber Eats ChatGPT integration allows users to browse restaurants and order
+  delivery.
+
+
+  ## Key Features
+
+
+  - Restaurant browsing
+
+  - Menu browsing
+
+  - Delivery ordering
+
+
+  ## Pricing
+
+
+  Free to use; users pay for their orders plus delivery fees.
+brand: Uber
+updated_at: 2026-11-29 04:00

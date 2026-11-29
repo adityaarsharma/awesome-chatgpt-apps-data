@@ -1,0 +1,34 @@
+name: Refund Request Extractor
+description: A ChatGPT app for structured field extraction from refund requests,
+  pulling structured fields out of customer refund requests for processing.
+  Built on the OpenAI Apps SDK. Free to use within ChatGPT; no separate pricing
+  listed.
+source_url: https://chatgpt.com/apps/refund-request-extractor
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  Refund Request Extractor is a ChatGPT app for extracting structured fields
+  from customer refund requests for processing.
+
+
+  ## Features
+
+
+  - Extract refund request fields
+
+  - Pull structured fields from refund requests
+
+  - Customer refund processing support
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

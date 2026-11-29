@@ -1,0 +1,28 @@
+name: Champfy
+description: A ChatGPT app for finding tennis and pickleball partners. Matches
+  users with nearby players for tennis or pickleball games.
+source_url: https://chatgpt.com/apps/champfy/asdk_app_6a1e0e4ef1dc8191acba31bd07b2a73e
+category: Community Apps
+tags:
+  - tennis
+  - pickleball
+  - partner-matching
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  Champfy is a ChatGPT app for finding tennis and pickleball partners.
+
+  ## Features
+
+  - Match with nearby tennis and pickleball players
+  - Find game partners in your area
+  - Accessible via ChatGPT interface
+
+  ## Pricing
+
+  Free to use as a ChatGPT app.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,40 @@
+name: BrightHire
+description: Interview analysis platform for recruiting. Enables users to review
+  and analyze recorded job interviews to improve hiring decisions.
+source_url: https://chatgpt.com/apps/brighthire/asdk_app_6a0b4c582dd881919fd81aeec8796674
+category: Community Apps
+tags:
+  - Interview Analysis
+  - Recruiting
+  - AI-Powered
+featured: false
+markdown: >-
+  ## Overview
+
+
+  BrightHire is an interview analysis platform that helps recruiting teams
+  analyze job interviews.
+
+
+  ## Features
+
+
+  - Review recorded job interviews
+
+  - Analyze interview content
+
+  - Improve hiring decisions through analysis
+
+
+  ## Pricing
+
+
+  Not specified.
+
+
+  ## Deployment
+
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: BrightHire
+updated_at: 2026-11-29 04:00

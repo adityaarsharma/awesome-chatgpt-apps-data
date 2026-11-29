@@ -1,0 +1,31 @@
+name: Fryd
+description: Gardening companion and planner for planning garden beds and
+  getting planting and plant-care guidance.
+source_url: https://chatgpt.com/apps/fryd/asdk_app_6a01dc64b8148191b322e0f5dc9d4641
+category: Community Apps
+tags:
+  - Gardening
+  - Plant Care
+  - Planner
+featured: false
+markdown: |-
+  ## Overview
+
+  Fryd is a gardening companion and planner.
+
+  ## Features
+
+  - Plan garden beds
+  - Get planting guidance
+  - Plant-care advice
+  - Gardening planner
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Fryd
+updated_at: 2026-11-29 04:00

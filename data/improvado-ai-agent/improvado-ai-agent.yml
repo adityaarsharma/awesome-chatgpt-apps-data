@@ -1,0 +1,40 @@
+name: Improvado AI Agent
+description: A marketing data query and analysis app that enables asking
+  questions about marketing performance and pulling cross-channel insights. It
+  is listed under Analytics and Data in the community ChatGPT apps directory.
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+source_url: https://chatgpt.com/apps/improvado-ai-agent/asdk_app_6a03a83c004c81919cfb2ddb5dc605f3
+category: Partner Apps
+tags:
+  - marketing data
+  - analytics
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Improvado AI Agent is a marketing data query and analysis app built on
+  OpenAI's Apps SDK. It enables asking questions about marketing performance and
+  pulling cross-channel insights.
+
+
+  ## Features
+
+
+  - Query marketing data
+
+  - Analyze marketing performance
+
+  - Cross-channel insights
+
+  - Use case: marketing data analysis
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Improvado
+updated_at: 2026-11-29 04:00

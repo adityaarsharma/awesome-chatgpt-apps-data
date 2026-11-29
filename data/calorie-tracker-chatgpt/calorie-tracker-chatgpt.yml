@@ -1,0 +1,33 @@
+name: Calorie Tracker
+description: Track food and calories in chat. Logging meals and monitoring daily
+  calorie intake through ChatGPT.
+source_url: https://chatgpt.com/apps/calorie-tracker
+category: Community Apps
+tags:
+  - calorie-tracking
+  - meal-logging
+  - nutrition
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Calorie Tracker is a ChatGPT app for tracking food and calories in chat. Users
+  can log meals and monitor their daily calorie intake.
+
+
+  ## Key Features
+
+
+  - Food logging
+
+  - Calorie tracking
+
+  - Daily intake monitoring
+
+
+  ## Pricing
+
+
+  Free to use.
+updated_at: 2026-11-29 04:00

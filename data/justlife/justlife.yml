@@ -1,0 +1,30 @@
+name: Justlife
+description: Platform for finding and booking home services. Enables users to
+  book home cleaning and maintenance services in their area.
+source_url: https://chatgpt.com/apps/justlife/asdk_app_69940f7bc6548191bd21b75a722df9dd
+category: Community Apps
+tags:
+  - Home Services
+  - Cleaning
+  - Booking
+featured: false
+markdown: |-
+  ## Overview
+
+  Justlife is a platform for finding and booking home services.
+
+  ## Features
+
+  - Book home cleaning services
+  - Book maintenance services
+  - Local home service booking
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Justlife
+updated_at: 2026-11-29 04:00

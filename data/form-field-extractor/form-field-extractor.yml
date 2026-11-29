@@ -1,0 +1,33 @@
+name: Form Field Extractor
+description: Extract fields from forms. Pull structured field data out of a PDF
+  or document form through ChatGPT.
+source_url: https://chatgpt.com/apps/form-field-extractor/asdk_app_6a2f8d084db08191aec15ef7735968f1
+category: Community Apps
+tags:
+  - form-extraction
+  - pdf-forms
+  - data-extraction
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Form Field Extractor is a ChatGPT app for extracting fields from forms. Users
+  can pull structured field data out of a PDF or document form.
+
+
+  ## Key Features
+
+
+  - Form field extraction
+
+  - PDF form processing
+
+  - Structured data extraction
+
+
+  ## Pricing
+
+
+  Free to use.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,28 @@
+name: BNESIM
+description: A ChatGPT app for travel eSIM purchase and management. Find, buy,
+  and manage a data eSIM for an upcoming trip.
+source_url: https://chatgpt.com/apps/bnesim/asdk_app_695b59003a348191a3a0082cca1d88e6
+category: Community Apps
+tags:
+  - esim
+  - travel
+  - data-plans
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  BNESIM is a ChatGPT app for travel eSIM purchase and management.
+
+  ## Features
+
+  - Find travel eSIM data plans
+  - Buy eSIMs for trips
+  - Manage eSIM data plans
+
+  ## Pricing
+
+  Free to use as a ChatGPT app; eSIM data plans are paid.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

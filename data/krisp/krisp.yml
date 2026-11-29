@@ -1,0 +1,26 @@
+name: Krisp
+description: Noise-cancelled meeting recording and context retrieval platform
+  for adding meeting context to chats.
+source_url: https://krisp.ai
+category: Partner Apps
+tags:
+  - noise-cancellation
+  - meeting-recording
+  - context-retrieval
+featured: false
+markdown: |-
+  ## Overview
+
+  Krisp is a noise-cancellation and meeting context platform.
+
+  ## Features
+
+  - Noise-cancelled meeting recording
+  - Context retrieval
+  - Meeting context in chat
+
+  ## Pricing
+
+  Free plan available; paid plans for advanced features.
+brand: Krisp
+updated_at: 2026-11-29 04:00

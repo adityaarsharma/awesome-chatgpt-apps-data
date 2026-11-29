@@ -1,0 +1,33 @@
+name: QuoteCraft AI
+description: Sales quote and estimate generator. Enables generating customer
+  quotes and project estimates with line items through ChatGPT integration.
+source_url: https://chatgpt.com/apps/quotecraft-ai
+category: Partner Apps
+tags:
+  - AI-Powered
+  - Sales
+  - Quoting
+markdown: >
+  ## Overview
+
+
+  QuoteCraft AI is a sales quote and estimate generator that enables generating
+  customer quotes and project estimates with line items via ChatGPT.
+
+
+  ## Features
+
+
+  - Generate customer quotes
+
+  - Project estimates with line items
+
+  - Integrated as a ChatGPT app connector
+
+
+  ## Pricing
+
+
+  Contact the vendor for pricing details.
+brand: QuoteCraft AI
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,26 @@
+name: Google Calendar Connector
+description: Calendar connector for looking up events and availability.
+source_url: https://calendar.google.com
+category: Partner Apps
+tags:
+  - connector
+  - google-calendar
+  - calendar
+  - scheduling
+featured: false
+markdown: |-
+  ## Overview
+
+  Google Calendar Connector is an OpenAI Connector for calendar access.
+
+  ## Features
+
+  - Event lookup
+  - Availability checking
+  - Calendar integration
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: Google
+updated_at: 2026-11-29 04:00

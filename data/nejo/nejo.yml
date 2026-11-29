@@ -1,0 +1,40 @@
+name: Nejo
+description: German job search assistant for searching Stellenangebote and
+  tailoring applications for the German market.
+source_url: https://chatgpt.com/apps/nejo
+category: Community Apps
+tags:
+  - Job Search
+  - Germany
+  - Careers
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Nejo is a German job search assistant for searching job postings and tailoring
+  applications.
+
+
+  ## Features
+
+
+  - Search Stellenangebote (job postings)
+
+  - Tailor applications for the German market
+
+  - German job market focus
+
+
+  ## Pricing
+
+
+  Not specified.
+
+
+  ## Deployment
+
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Nejo
+updated_at: 2026-11-29 04:00

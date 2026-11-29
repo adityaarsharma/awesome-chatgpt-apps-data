@@ -1,0 +1,30 @@
+name: Meetup
+description: A platform for local social and interest event discovery. Find
+  groups and events by topic and location in your city.
+source_url: https://www.meetup.com
+category: Community Apps
+tags:
+  - meetups
+  - social-events
+  - interest-groups
+  - local-events
+  - freemium
+featured: false
+markdown: |-
+  ## Overview
+
+  Meetup is a platform for local social and interest event discovery.
+
+  ## Features
+
+  - Find groups by topic and location
+  - Discover local events
+  - Social event discovery
+
+  ## Pricing
+
+  Freemium - basic features free, premium features available.
+brand: Meetup
+brand_logo_url: https://www.meetup.com/favicon.ico
+images: []
+updated_at: 2026-11-29 04:00

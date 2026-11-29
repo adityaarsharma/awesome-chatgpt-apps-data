@@ -1,0 +1,29 @@
+name: Tubi
+description: "Free streaming movies and TV from ChatGPT. Use case: Watch
+  ad-supported movies, shows, and trivia for free. Partner App for streaming."
+source_url: https://www.tubi.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Streaming
+  - Movies
+  - TV
+  - Entertainment
+featured: false
+markdown: |-
+  ## Overview
+
+  Tubi is a ChatGPT app for free streaming movies and TV.
+
+  ## Key Features
+
+  - Watch ad-supported movies
+  - Watch shows
+  - Watch trivia
+  - Free streaming
+
+  ## Pricing
+
+  Free (ad-supported).
+brand: Tubi
+updated_at: 2026-11-29 04:00

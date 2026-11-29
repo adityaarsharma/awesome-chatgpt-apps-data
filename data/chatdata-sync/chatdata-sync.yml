@@ -1,0 +1,33 @@
+name: ChatData Sync
+description: A ChatGPT app to track anything you describe, logging and tracking
+  any custom metric or data described in chat. Built on the OpenAI Apps SDK.
+  Free to use within ChatGPT; no separate pricing listed.
+source_url: https://chatgpt.com/apps/chatdata-sync/asdk_app_6a260ccbce68819189d814e03106a38a
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  ChatData Sync is a ChatGPT app for logging and tracking custom metrics or data
+  described in conversation.
+
+
+  ## Features
+
+
+  - Track anything described in chat
+
+  - Log custom metrics
+
+  - Track data over time within ChatGPT
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

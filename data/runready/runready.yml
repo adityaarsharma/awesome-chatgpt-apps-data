@@ -1,0 +1,29 @@
+name: RunReady
+description: A ChatGPT app for race pacing and strategy planning. Builds pacing
+  plans for marathons and other races based on goals and conditions.
+source_url: https://chatgpt.com/apps/runready
+category: Community Apps
+tags:
+  - running
+  - race-pacing
+  - marathon
+  - strategy-planning
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  RunReady is a ChatGPT app for race pacing and strategy planning.
+
+  ## Features
+
+  - Build pacing plans for marathons
+  - Race strategy planning
+  - Goal-based pacing recommendations
+
+  ## Pricing
+
+  Free to use as a ChatGPT app.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

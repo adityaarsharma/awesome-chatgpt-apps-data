@@ -1,0 +1,28 @@
+name: FlagStat
+description: A ChatGPT app for scorekeeping and stat tracking in flag football.
+  Keeps score and tracks statistics for flag football games.
+source_url: https://chatgpt.com/apps/flagstat/asdk_app_6a3440a72ea08191bc090c418efefe76
+category: Community Apps
+tags:
+  - flag-football
+  - scorekeeping
+  - sports-stats
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  FlagStat is a ChatGPT app for flag football scorekeeping and stat tracking.
+
+  ## Features
+
+  - Keep score for flag football games
+  - Track game statistics
+  - Accessible via ChatGPT interface
+
+  ## Pricing
+
+  Free to use as a ChatGPT app.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

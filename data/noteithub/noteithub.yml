@@ -1,0 +1,28 @@
+name: NoteItHub
+description: NoteItHub is a ChatGPT app for chat-to-notes and task extraction.
+  It turns long conversations into structured notes and action items.
+source_url: https://chatgpt.com/apps/noteithub
+category: Partner Apps
+tags:
+  - chat-to-notes
+  - task-extraction
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  NoteItHub is a ChatGPT app for chat-to-notes and task extraction.
+
+  ## Features
+
+  - Conversation to notes conversion
+  - Action item extraction
+  - Structured note creation
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

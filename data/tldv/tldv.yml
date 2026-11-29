@@ -1,0 +1,27 @@
+name: tl;dv
+description: Meeting recording and transcript access platform for pulling notes,
+  transcripts, and highlights from recorded meetings through ChatGPT.
+source_url: https://chatgpt.com/apps/tldv/asdk_app_69bca4c1b4f48191b616c7ab063eb17a
+category: Community Apps
+tags:
+  - meeting-recording
+  - transcripts
+  - highlights
+  - notes
+featured: false
+markdown: |-
+  ## Overview
+
+  tl;dv is a ChatGPT app for meeting recording and transcript access.
+
+  ## Features
+
+  - Meeting recording access
+  - Transcript retrieval
+  - Highlights and notes
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: tl;dv
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,29 @@
+name: Hostinger
+description: AI-powered website builder and hosting platform for building sites
+  via natural-language prompts, hosting with included domain, AI writing and SEO
+  tools.
+source_url: https://www.hostinger.com
+category: Partner Apps
+tags:
+  - website-builder
+  - hosting
+  - ai
+  - domain
+featured: false
+markdown: |-
+  ## Overview
+
+  Hostinger is an AI-powered website builder and hosting provider.
+
+  ## Features
+
+  - AI-powered website building
+  - Natural-language prompts
+  - Hosting with included domain
+  - AI writing and SEO tools
+
+  ## Pricing
+
+  Paid hosting and website builder plans.
+brand: Hostinger
+updated_at: 2026-11-29 04:00

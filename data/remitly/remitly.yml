@@ -1,0 +1,24 @@
+name: Remitly
+description: Plan remittances app for ChatGPT. Supports cross-border money
+  transfer planning.
+source_url: https://www.remitly.com
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Remittance
+  - Money Transfer
+featured: false
+markdown: |-
+  ## Overview
+
+  Remitly is a ChatGPT app for planning remittances.
+
+  ## Features
+
+  - Cross-border money transfer planning
+
+  ## Pricing
+
+  Pricing details are available on the website.
+updated_at: 2026-11-29 04:00

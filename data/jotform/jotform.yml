@@ -1,0 +1,27 @@
+name: Jotform
+description: Build forms, analyze responses. Form creation, payment forms, and
+  response workflows through the official Jotform website.
+source_url: https://www.jotform.com
+category: Partner Apps
+tags:
+  - form-builder
+  - payment-forms
+  - response-workflows
+featured: false
+markdown: |-
+  ## Overview
+
+  Jotform ChatGPT integration allows users to build forms and analyze responses.
+
+  ## Key Features
+
+  - Form creation
+  - Payment forms
+  - Response workflows
+  - Form analytics
+
+  ## Pricing
+
+  Freemium - basic features free, paid plans available.
+brand: Jotform
+updated_at: 2026-11-29 04:00

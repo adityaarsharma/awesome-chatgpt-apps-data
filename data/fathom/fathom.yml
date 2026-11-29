@@ -1,0 +1,38 @@
+name: Fathom
+description: Meeting recording, transcription, and AI summaries platform for
+  automatic Zoom/Meet/Teams call recording, AI summaries, action-item
+  extraction, and CRM sync.
+source_url: https://chatgpt.com/apps/fathom/asdk_app_69d88b99c5c481918e8da9225737e1e9
+category: Community Apps
+tags:
+  - meeting-recording
+  - transcription
+  - ai-summaries
+  - video-conferencing
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Fathom is a ChatGPT app for meeting recording, transcription, and AI
+  summaries.
+
+
+  ## Features
+
+
+  - Zoom/Meet/Teams call recording
+
+  - AI summaries
+
+  - Action-item extraction
+
+  - CRM sync
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT.
+brand: Fathom
+updated_at: 2026-11-29 04:00

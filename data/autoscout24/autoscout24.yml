@@ -1,0 +1,34 @@
+name: AutoScout24
+description: European automobile buying and leasing marketplace. Users can
+  search for new and used cars across Europe through the ChatGPT integration.
+source_url: https://www.autoscout24.com
+category: Partner Apps
+tags:
+  - automotive
+  - marketplace
+  - europe
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AutoScout24 is a European car marketplace for buying and leasing new and used
+  vehicles.
+
+
+  ## Features
+
+
+  - European used and new car marketplace search
+
+  - Vehicle browsing and comparison
+
+  - Leasing options
+
+
+  ## Pricing
+
+
+  Free to browse; paid listings for dealers.
+brand: AutoScout24
+updated_at: 2026-11-29 04:00

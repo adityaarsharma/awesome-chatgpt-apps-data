@@ -1,0 +1,30 @@
+name: Bathhouse
+description: Spa booking and reservations platform for booking sessions at
+  Bathhouse spa locations.
+source_url: https://chatgpt.com/apps/bathhouse/asdk_app_6a1f2e54bcb08191969a943d593b5861
+category: Community Apps
+tags:
+  - Spa
+  - Wellness
+  - Booking
+featured: false
+markdown: |-
+  ## Overview
+
+  Bathhouse is a spa booking and reservations platform.
+
+  ## Features
+
+  - Book spa sessions
+  - Reserve Bathhouse spa locations
+  - Wellness appointments
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Bathhouse
+updated_at: 2026-11-29 04:00

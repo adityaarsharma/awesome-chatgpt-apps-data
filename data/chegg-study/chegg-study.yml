@@ -1,0 +1,28 @@
+name: Chegg Study
+description: "Study help and homework support from ChatGPT. Use case: Get
+  step-by-step explanations for homework and study questions. Partner App for
+  homework help."
+source_url: https://chatgpt.com/apps/chegg-study/asdk_app_69ddd0bf3e408191b3c2372e20d6458c
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Homework
+  - Study Help
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  Chegg Study is a ChatGPT app for study help and homework support.
+
+  ## Key Features
+
+  - Step-by-step explanations
+  - Homework help
+  - Study question support
+
+  ## Pricing
+
+  Paid (Chegg subscription).
+brand: Chegg
+updated_at: 2026-11-29 04:00

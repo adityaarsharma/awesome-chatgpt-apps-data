@@ -1,0 +1,39 @@
+name: Hellowork
+description: Job-offer search platform for finding open positions across France.
+source_url: https://chatgpt.com/apps/hellowork/asdk_app_6a01ab92a89881919b46e570b5fa48ac
+category: Partner Apps
+tags:
+  - Job Search
+  - France
+  - Employment
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Hellowork is a job-offer search platform for finding open positions across
+  France.
+
+
+  ## Features
+
+
+  - Search job listings across France
+
+  - Find open positions
+
+  - Browse employment opportunities
+
+
+  ## Pricing
+
+
+  Not specified.
+
+
+  ## Deployment
+
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Hellowork
+updated_at: 2026-11-29 04:00

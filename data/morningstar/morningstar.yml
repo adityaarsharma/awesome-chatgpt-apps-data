@@ -1,0 +1,25 @@
+name: Morningstar
+description: Live market insights app for ChatGPT. Supports investment research
+  and fund analysis.
+source_url: https://www.morningstar.com
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Investment Research
+  - Fund Analysis
+featured: false
+markdown: |-
+  ## Overview
+
+  Morningstar is a ChatGPT app for live market insights.
+
+  ## Features
+
+  - Investment research
+  - Fund analysis
+
+  ## Pricing
+
+  Pricing details are available on the website.
+updated_at: 2026-11-29 04:00

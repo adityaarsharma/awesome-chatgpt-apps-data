@@ -1,0 +1,31 @@
+name: Manufact
+description: Deploy and monitor remote MCP servers. Enables deploying and
+  monitoring MCP servers through ChatGPT integration.
+source_url: https://chatgpt.com/apps/manufact
+category: Dev & Testing Tools
+tags:
+  - MCP
+  - Deployment
+  - Monitoring
+markdown: >
+  ## Overview
+
+
+  Manufact enables deploying and monitoring remote MCP servers via ChatGPT
+  integration.
+
+
+  ## Features
+
+
+  - Deploy and monitor remote MCP servers
+
+  - Integrated as a ChatGPT app connector
+
+
+  ## Pricing
+
+
+  Contact the vendor for pricing details.
+brand: Manufact
+updated_at: 2026-11-29 04:00

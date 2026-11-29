@@ -1,0 +1,27 @@
+name: italki language learning
+description: "Find tutors, classes, and tests from ChatGPT. Use case: Language
+  tutor matching and lesson booking. Partner App for language learning."
+source_url: https://www.italki.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Language
+  - Tutors
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  italki is a ChatGPT app for finding tutors, classes, and tests.
+
+  ## Key Features
+
+  - Language tutor matching
+  - Lesson booking
+  - Language classes
+
+  ## Pricing
+
+  Paid (per lesson).
+brand: italki
+updated_at: 2026-11-29 04:00

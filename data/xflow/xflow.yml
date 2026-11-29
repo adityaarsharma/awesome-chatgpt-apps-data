@@ -1,0 +1,25 @@
+name: Xflow
+description: FX rates and cross-border insights app for ChatGPT. Lets users
+  check foreign exchange rates and cross-border payment insights.
+source_url: https://chatgpt.com/apps/xflow/asdk_app_6a318611ad648191b9246dac6bd437bb
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - FX Rates
+  - Cross-border Payments
+featured: false
+markdown: |-
+  ## Overview
+
+  Xflow is a ChatGPT app for FX rates and cross-border insights.
+
+  ## Features
+
+  - Check foreign exchange rates
+  - Cross-border payment insights
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:01

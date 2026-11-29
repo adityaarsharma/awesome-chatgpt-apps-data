@@ -1,0 +1,26 @@
+name: Chess Position Analyzer
+description: "Analyze chess positions from ChatGPT. Use case: Evaluating board
+  positions and getting move suggestions. Community App for chess analysis."
+source_url: https://chatgpt.com/apps/chess-position-analyzer
+category: Community Apps
+tags:
+  - Community Apps
+  - Chess
+  - Analysis
+  - Entertainment
+featured: false
+markdown: |-
+  ## Overview
+
+  Chess Position Analyzer is a ChatGPT app for analyzing chess positions.
+
+  ## Key Features
+
+  - Evaluate board positions
+  - Get move suggestions
+
+  ## Pricing
+
+  Free.
+brand: Chess Position Analyzer
+updated_at: 2026-11-29 04:00

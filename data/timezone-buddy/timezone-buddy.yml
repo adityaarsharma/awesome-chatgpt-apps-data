@@ -1,0 +1,26 @@
+name: Timezone Buddy
+description: Cross-time-zone meeting scheduler for finding a meeting time that
+  works across multiple time zones.
+source_url: https://chatgpt.com/apps/timezone-buddy/asdk_app_6a2adfdc7bc48191972e53f28dd04f69
+category: Community Apps
+tags:
+  - timezone
+  - meeting-scheduling
+  - international
+featured: false
+markdown: |-
+  ## Overview
+
+  Timezone Buddy is a ChatGPT app for cross-time-zone meeting scheduling.
+
+  ## Features
+
+  - Multi-timezone meeting scheduling
+  - Time zone coordination
+  - Meeting time finder
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

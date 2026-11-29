@@ -1,0 +1,27 @@
+name: Domotz – Network Monitoring
+description: Network and device monitoring platform for checking the status of
+  monitored network devices and troubleshooting connectivity through ChatGPT.
+source_url: https://chatgpt.com/apps/domotz-network-monitoring/asdk_app_6a062a8cb7a4819184437cdd33b8aad4
+category: Community Apps
+tags:
+  - network-monitoring
+  - device-monitoring
+  - connectivity
+  - infrastructure
+featured: false
+markdown: |-
+  ## Overview
+
+  Domotz is a ChatGPT app for network and device monitoring.
+
+  ## Features
+
+  - Network device monitoring
+  - Connectivity troubleshooting
+  - Device status checking
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: Domotz
+updated_at: 2026-11-29 04:00

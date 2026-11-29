@@ -1,0 +1,27 @@
+name: Preply Language Tutor Finder
+description: "Find language tutors from ChatGPT. Use case: Language tutor
+  discovery and booking. Partner App for language tutors."
+source_url: https://preply.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Language
+  - Tutors
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  Preply Language Tutor Finder is a ChatGPT app for finding language tutors.
+
+  ## Key Features
+
+  - Language tutor discovery
+  - Lesson booking
+  - Language tutor matching
+
+  ## Pricing
+
+  Paid (per lesson).
+brand: Preply
+updated_at: 2026-11-29 04:00

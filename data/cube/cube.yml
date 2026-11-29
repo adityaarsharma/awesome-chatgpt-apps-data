@@ -1,0 +1,36 @@
+name: Cube
+description: A financial data analysis app that enables semantic layer queries
+  over warehouse data for financial reporting. It is listed under Analytics and
+  Data in the community ChatGPT apps directory. Pricing is determined by the
+  service provider and is not specified in the directory listing.
+source_url: https://cube.dev
+category: Partner Apps
+tags:
+  - financial data
+  - semantic layer
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Cube is a financial data analysis app built on OpenAI's Apps SDK. It enables
+  semantic layer queries over warehouse data for financial reporting.
+
+
+  ## Features
+
+
+  - Semantic layer queries over warehouse data
+
+  - Financial reporting
+
+  - Use case: financial data analysis
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Cube
+updated_at: 2026-11-29 04:00

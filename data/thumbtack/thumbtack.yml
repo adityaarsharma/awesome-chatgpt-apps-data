@@ -1,0 +1,40 @@
+name: Thumbtack
+description: Local service professional discovery and booking platform for
+  hiring local pros.
+source_url: https://www.thumbtack.com
+category: Partner Apps
+tags:
+  - Local Services
+  - Home Services
+  - Marketplace
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Thumbtack is a platform for discovering and booking local service
+  professionals.
+
+
+  ## Features
+
+
+  - Hire local pros
+
+  - Discover service professionals
+
+  - Book local services
+
+
+  ## Pricing
+
+
+  Freemium.
+
+
+  ## Deployment
+
+
+  Cloud-hosted web platform.
+brand: Thumbtack
+updated_at: 2026-11-29 04:00

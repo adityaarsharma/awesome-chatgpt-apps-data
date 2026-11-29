@@ -1,0 +1,28 @@
+name: SRS (Spaced Repitation System)
+description: "Spaced-repetition study system from ChatGPT. Use case: Review
+  study material on a spaced-repetition schedule to retain it long term.
+  Community App for spaced repetition."
+source_url: https://chatgpt.com/apps/srs-spaced-repitation-system/asdk_app_6a3ceda06a048191be7b3044f9b30d1b
+category: Community Apps
+tags:
+  - Community Apps
+  - Spaced Repetition
+  - Study
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  SRS (Spaced Repitation System) is a ChatGPT app for spaced-repetition study.
+
+  ## Key Features
+
+  - Review study material
+  - Spaced-repetition schedule
+  - Long-term retention
+
+  ## Pricing
+
+  Free.
+brand: SRS
+updated_at: 2026-11-29 04:00

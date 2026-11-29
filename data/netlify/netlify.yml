@@ -1,0 +1,35 @@
+name: Netlify
+description: Build and deploy on Netlify. Enables deploying a website and
+  managing Netlify projects from ChatGPT through ChatGPT integration.
+source_url: https://chatgpt.com/apps/netlify/asdk_app_691f1f8f72408191afdbbdf8242bdf86
+category: Hosting & Deployment
+tags:
+  - Deployment
+  - Hosting
+  - Netlify
+markdown: >
+  ## Overview
+
+
+  Netlify enables building and deploying on Netlify, allowing users to deploy a
+  website and manage Netlify projects from ChatGPT via ChatGPT integration.
+
+
+  ## Features
+
+
+  - Build and deploy on Netlify
+
+  - Deploy a website
+
+  - Manage Netlify projects
+
+  - Integrated as a ChatGPT app connector
+
+
+  ## Pricing
+
+
+  Free plan available; paid plans from Netlify.
+brand: Netlify
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,38 @@
+name: Coupler.io
+description: A business data connector app that aggregates Shopify, ad-platform,
+  CRM, and analytics data into dashboards and warehouses from 100+ sources. It
+  is listed under Analytics and Data in the community ChatGPT apps directory.
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+source_url: https://www.coupler.io
+category: Partner Apps
+tags:
+  - data connectors
+  - data pipelines
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Coupler.io is a business data connector app built on OpenAI's Apps SDK. It
+  aggregates Shopify, ad-platform, CRM, and analytics data into dashboards and
+  warehouses from 100+ sources.
+
+
+  ## Features
+
+
+  - Connect business data from 100+ sources
+
+  - Aggregate data into dashboards and warehouses
+
+  - Use case: data connectivity
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Coupler.io
+updated_at: 2026-11-29 04:00

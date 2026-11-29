@@ -1,0 +1,28 @@
+name: Nesha
+description: Nesha is a ChatGPT app for B2B partner discovery. It finds suitable
+  B2B partners, suppliers, or distributors by industry and region.
+source_url: https://chatgpt.com/apps/nesha
+category: Partner Apps
+tags:
+  - b2b-partner-discovery
+  - supplier-discovery
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Nesha is a ChatGPT app for B2B partner discovery.
+
+  ## Features
+
+  - B2B partner discovery
+  - Supplier discovery
+  - Distributor search by industry and region
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

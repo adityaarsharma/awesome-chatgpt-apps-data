@@ -1,0 +1,27 @@
+name: Zoom
+description: Smart meeting insights platform for getting summaries and insights
+  from your Zoom meetings through ChatGPT.
+source_url: https://chatgpt.com/apps/zoom/asdk_app_69373a13116c819189d046aea1278836
+category: Community Apps
+tags:
+  - zoom
+  - meeting-insights
+  - summaries
+  - video-conferencing
+featured: false
+markdown: |-
+  ## Overview
+
+  Zoom is a ChatGPT app for smart meeting insights.
+
+  ## Features
+
+  - Meeting summaries
+  - Meeting insights
+  - Zoom integration
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: Zoom
+updated_at: 2026-11-29 04:01

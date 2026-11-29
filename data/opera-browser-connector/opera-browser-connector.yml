@@ -1,0 +1,27 @@
+name: Opera Browser Connector
+description: Opera browser integration for driving tabs, history, and bookmarks
+  in the Opera browser from chat.
+source_url: https://www.opera.com
+category: Partner Apps
+tags:
+  - browser-integration
+  - tabs
+  - bookmarks
+  - history
+featured: false
+markdown: |-
+  ## Overview
+
+  Opera Browser Connector is an integration for Opera browser.
+
+  ## Features
+
+  - Tab control
+  - History access
+  - Bookmark management
+
+  ## Pricing
+
+  Free to use.
+brand: Opera
+updated_at: 2026-11-29 04:00

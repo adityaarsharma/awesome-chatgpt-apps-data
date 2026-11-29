@@ -1,0 +1,27 @@
+name: PDF4me
+description: "Online PDF tools from ChatGPT. Use case: Merge, split, and convert
+  PDF files online. Partner App for PDF tools."
+source_url: https://chatgpt.com/apps/pdf4me/asdk_app_69bb9bf59d108191ae696e64feb3a965
+category: Partner Apps
+tags:
+  - Partner Apps
+  - PDF
+  - Online Tools
+featured: false
+markdown: |-
+  ## Overview
+
+  PDF4me is a ChatGPT app for online PDF tools.
+
+  ## Key Features
+
+  - Merge PDF files
+  - Split PDF files
+  - Convert PDF files
+  - Online PDF tools
+
+  ## Pricing
+
+  Freemium (free tier available, paid for advanced features).
+brand: PDF4me
+updated_at: 2026-11-29 04:00

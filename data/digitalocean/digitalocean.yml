@@ -1,0 +1,27 @@
+name: DigitalOcean
+description: Cloud infrastructure provisioning tool for spinning up DigitalOcean
+  droplets to use as coding workspaces through ChatGPT.
+source_url: https://chatgpt.com/apps/digitalocean/asdk_app_6a3c278c93ac8191b29768648d63a754
+category: Community Apps
+tags:
+  - cloud
+  - vps
+  - droplets
+  - infrastructure
+featured: false
+markdown: |-
+  ## Overview
+
+  DigitalOcean is a ChatGPT app for provisioning cloud droplets.
+
+  ## Features
+
+  - Cloud droplet provisioning
+  - Coding workspace setup
+  - Infrastructure management
+
+  ## Pricing
+
+  Paid cloud service.
+brand: DigitalOcean
+updated_at: 2026-11-29 04:00

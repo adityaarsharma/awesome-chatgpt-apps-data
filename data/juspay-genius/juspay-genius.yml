@@ -1,0 +1,25 @@
+name: Juspay Genius
+description: Query payments and orders app for ChatGPT. Lets users look up
+  payment transactions and order status from their Juspay data.
+source_url: https://chatgpt.com/apps/juspay-genius/asdk_app_69cfabcbfe288191a30ae2015ab31ef3
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Payments
+  - Orders
+featured: false
+markdown: |-
+  ## Overview
+
+  Juspay Genius is a ChatGPT app for querying payments and orders.
+
+  ## Features
+
+  - Look up payment transactions
+  - Check order status
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

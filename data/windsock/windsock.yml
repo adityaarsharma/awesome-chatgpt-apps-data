@@ -1,0 +1,27 @@
+name: Windsock
+description: Aircraft valuation and research platform for researching aircraft
+  models and estimating their market value.
+source_url: https://chatgpt.com/apps/windsock/asdk_app_6a2824334d588191b362051e122252dc
+category: Community Apps
+tags:
+  - aviation
+  - aircraft
+  - valuation
+  - research
+featured: false
+markdown: |-
+  ## Overview
+
+  Windsock is a ChatGPT app for aircraft valuation and research.
+
+  ## Features
+
+  - Aircraft model research
+  - Market value estimation
+  - Aviation data
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:01

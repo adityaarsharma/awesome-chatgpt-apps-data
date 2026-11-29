@@ -1,0 +1,31 @@
+name: SpaceCloud Global
+description: SpaceCloud Global is a ChatGPT app for international rental space
+  marketplace. It helps find office, studio, or event spaces in cities
+  worldwide. Available through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/spacecloud-global
+category: Community Apps
+tags:
+  - rental-space
+  - office-space
+  - event-spaces
+  - international
+featured: false
+markdown: |-
+  ## Overview
+
+  SpaceCloud Global is a ChatGPT app for international rental space marketplace.
+
+  ## Features
+
+  - Find office, studio, or event spaces
+  - Cities worldwide coverage
+  - Rental space marketplace within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

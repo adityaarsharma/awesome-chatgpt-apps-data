@@ -1,0 +1,36 @@
+name: U.S. Gold Bureau Metal Spots
+description: Live precious metals spot prices app for ChatGPT. Lets users pull
+  live gold, silver, platinum, and palladium prices.
+source_url: https://chatgpt.com/apps/us-gold-bureau-metal-spots
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Precious Metals
+  - Spot Prices
+featured: false
+markdown: >-
+  ## Overview
+
+
+  U.S. Gold Bureau Metal Spots is a ChatGPT app for live precious metals spot
+  prices.
+
+
+  ## Features
+
+
+  - Pull live gold prices
+
+  - Pull live silver prices
+
+  - Pull live platinum prices
+
+  - Pull live palladium prices
+
+
+  ## Pricing
+
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

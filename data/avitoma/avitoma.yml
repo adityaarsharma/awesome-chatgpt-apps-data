@@ -1,0 +1,31 @@
+name: Avito.ma
+description: Morocco's leading classifieds marketplace for buying and selling
+  cars, real estate, electronics, and goods across Morocco.
+source_url: https://www.avito.ma
+category: Partner Apps
+tags:
+  - Classifieds
+  - Marketplace
+  - Morocco
+featured: false
+markdown: |-
+  ## Overview
+
+  Avito.ma is Morocco's leading classifieds marketplace.
+
+  ## Features
+
+  - Buy and sell cars
+  - Real estate listings
+  - Electronics and goods marketplace
+  - Classified advertisements
+
+  ## Pricing
+
+  Free to browse.
+
+  ## Deployment
+
+  Cloud-hosted web platform.
+brand: Avito.ma
+updated_at: 2026-11-29 04:00

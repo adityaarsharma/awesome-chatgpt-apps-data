@@ -1,0 +1,37 @@
+name: Cleartrip
+description: Flight and travel booking app for searching and booking flights at
+  competitive prices. Users can find and book flights through ChatGPT.
+source_url: https://chatgpt.com/apps/cleartrip/asdk_app_69f2ea69a7988191b90c874d39eb9cf9
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Flights
+  - Travel
+  - Booking
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Cleartrip is a ChatGPT app that enables users to search and book flights at
+  competitive prices through ChatGPT.
+
+
+  ## Features
+
+
+  - Flight search
+
+  - Flight booking
+
+  - Travel booking
+
+  - Competitive flight pricing
+
+
+  ## Pricing
+
+
+  Pricing varies by route and airline. Free to search; paid flight bookings.
+brand: Cleartrip
+updated_at: 2026-11-29 04:00

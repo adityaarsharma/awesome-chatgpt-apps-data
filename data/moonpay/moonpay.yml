@@ -1,0 +1,26 @@
+name: MoonPay
+description: Buy crypto with a credit card app for ChatGPT. Lets users purchase
+  Bitcoin or Ethereum using a debit or credit card.
+source_url: https://chatgpt.com/apps/moonpay/asdk_app_6a07aa9c220c8191bbdefade1b2629fc
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Crypto
+  - Buy Crypto
+featured: false
+markdown: |-
+  ## Overview
+
+  MoonPay is a ChatGPT app for buying crypto with a credit card.
+
+  ## Features
+
+  - Purchase Bitcoin
+  - Purchase Ethereum
+  - Debit or credit card payments
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

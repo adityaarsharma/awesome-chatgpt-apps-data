@@ -1,0 +1,35 @@
+name: "Angler Adventures: Lure Guide"
+description: A ChatGPT app that helps match fishing lures to lake conditions.
+  Recommends lures based on water conditions, target species, and season.
+source_url: https://chatgpt.com/apps/angler-adventures-lure-guide
+category: Community Apps
+tags:
+  - fishing
+  - lure-recommendation
+  - free
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Angler Adventures: Lure Guide is a ChatGPT app for fishing lure
+  recommendations.
+
+
+  ## Features
+
+
+  - Match lures to lake conditions
+
+  - Recommendations based on water conditions, target species, and season
+
+  - Accessible via ChatGPT interface
+
+
+  ## Pricing
+
+
+  Free to use as a ChatGPT app.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

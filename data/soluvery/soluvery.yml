@@ -1,0 +1,32 @@
+name: Soluvery
+description: Audit Google Drive permissions. Scan your Google Drive for
+  over-shared files and risky access permissions through ChatGPT.
+source_url: https://chatgpt.com/apps/soluvery/asdk_app_69c6417ce320819192d4b9edf3daf4ce
+category: Partner Apps
+tags:
+  - google-drive
+  - permission-audit
+  - data-security
+markdown: >-
+  ## Overview
+
+
+  Soluvery is a ChatGPT app for auditing Google Drive permissions. Users can
+  scan their Google Drive for over-shared files and risky access permissions.
+
+
+  ## Features
+
+
+  - Google Drive permission audit
+
+  - Scan for over-shared files
+
+  - Risky access permission detection
+
+
+  ## Pricing
+
+
+  Free to use.
+updated_at: 2026-11-29 04:00

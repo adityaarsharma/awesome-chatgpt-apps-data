@@ -1,0 +1,25 @@
+name: Presuo
+description: Chat with construction budgets app for ChatGPT. Lets users ask
+  questions about a construction budget and review cost breakdowns.
+source_url: https://chatgpt.com/apps/presuo/asdk_app_6a0ff4affa0c8191bb7a875b5f55ec11
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Construction Budgets
+  - Cost Breakdowns
+featured: false
+markdown: |-
+  ## Overview
+
+  Presuo is a ChatGPT app for chatting with construction budgets.
+
+  ## Features
+
+  - Ask questions about construction budget
+  - Review cost breakdowns
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

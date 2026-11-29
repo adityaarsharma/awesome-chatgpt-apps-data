@@ -1,0 +1,28 @@
+name: Edito-Pdf
+description: "Pseudonymize and redact PDF documents from ChatGPT. Use case:
+  Redact and pseudonymize sensitive data in a PDF before sharing. Partner App
+  for PDF redaction."
+source_url: https://chatgpt.com/apps/edito-pdf/asdk_app_6a2290ba9f308191b49369b96c230b3b
+category: Partner Apps
+tags:
+  - Partner Apps
+  - PDF
+  - Redaction
+  - Privacy
+featured: false
+markdown: |-
+  ## Overview
+
+  Edito-Pdf is a ChatGPT app for pseudonymizing and redacting PDF documents.
+
+  ## Key Features
+
+  - Redact sensitive data in PDFs
+  - Pseudonymize PDF content
+  - PDF document editing
+
+  ## Pricing
+
+  Paid.
+brand: Edito-Pdf
+updated_at: 2026-11-29 04:00

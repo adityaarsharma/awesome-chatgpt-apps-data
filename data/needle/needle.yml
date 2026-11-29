@@ -1,0 +1,28 @@
+name: Needle
+description: Needle is a ChatGPT app for social media research. It surfaces
+  trends, mentions, and creator insights across social platforms.
+source_url: https://chatgpt.com/apps/needle
+category: Partner Apps
+tags:
+  - social-media-research
+  - trend-analysis
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Needle is a ChatGPT app for social media research.
+
+  ## Features
+
+  - Social media trend surfacing
+  - Mention tracking
+  - Creator insights
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

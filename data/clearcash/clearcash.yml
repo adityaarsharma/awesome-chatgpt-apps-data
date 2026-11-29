@@ -1,0 +1,26 @@
+name: ClearCash
+description: AI personal finance assistant app for ChatGPT. Lets users ask
+  questions about their spending and budget to manage their money.
+source_url: https://chatgpt.com/apps/clearcash/asdk_app_69fb41d2f5a0819193f9525570ef9617
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Personal Finance
+  - Budgeting
+featured: false
+markdown: |-
+  ## Overview
+
+  ClearCash is a ChatGPT app for AI personal finance assistance.
+
+  ## Features
+
+  - Ask questions about spending
+  - Budget management
+  - Money management
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

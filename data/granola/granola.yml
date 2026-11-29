@@ -1,0 +1,28 @@
+name: Granola
+description: Granola is a tool to add your meeting context. It provides AI
+  meeting notes that augment your manual notes.
+source_url: https://www.granola.ai
+category: Partner Apps
+tags:
+  - meeting-notes
+  - ai-notes
+  - meeting-assistant
+markdown: |-
+  ## Overview
+
+  Granola is a tool for adding meeting context with AI.
+
+  ## Features
+
+  - AI meeting notes
+  - Manual note augmentation
+  - Meeting context addition
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service.
+updated_at: 2026-11-29 04:00

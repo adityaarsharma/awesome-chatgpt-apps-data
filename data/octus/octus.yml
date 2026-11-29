@@ -1,0 +1,25 @@
+name: Octus
+description: Credit data and intelligence app for ChatGPT. Lets users research
+  credit markets and distressed-debt intelligence.
+source_url: https://chatgpt.com/apps/octus/asdk_app_6a3457aed49c8191b26c94152ad21977
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Credit Data
+  - Distressed Debt
+featured: false
+markdown: |-
+  ## Overview
+
+  Octus is a ChatGPT app for credit data and intelligence.
+
+  ## Features
+
+  - Research credit markets
+  - Distressed-debt intelligence
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,26 @@
+name: LetsBot
+description: Business messaging chat manager for handling and replying to
+  business customer chats from one place through ChatGPT.
+source_url: https://chatgpt.com/apps/letsbot/asdk_app_694d5d79a9c481918305d9446a0f0d21
+category: Community Apps
+tags:
+  - business-messaging
+  - customer-chat
+  - chat-management
+featured: false
+markdown: |-
+  ## Overview
+
+  LetsBot is a ChatGPT app for managing business messaging chats.
+
+  ## Features
+
+  - Business chat handling
+  - Customer reply management
+  - Unified chat inbox
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

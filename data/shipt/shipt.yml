@@ -1,0 +1,26 @@
+name: Shipt
+description: Same-day grocery delivery. Grocery and household delivery through
+  the official Shipt website.
+source_url: https://www.shipt.com
+category: Partner Apps
+tags:
+  - grocery-delivery
+  - household-delivery
+  - same-day-delivery
+featured: false
+markdown: |-
+  ## Overview
+
+  Shipt ChatGPT integration enables same-day grocery and household delivery.
+
+  ## Key Features
+
+  - Same-day grocery delivery
+  - Household item delivery
+  - Grocery shopping
+
+  ## Pricing
+
+  Free to use; users pay for their orders plus delivery fees.
+brand: Shipt
+updated_at: 2026-11-29 04:00

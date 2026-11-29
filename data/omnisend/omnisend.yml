@@ -1,0 +1,28 @@
+name: Omnisend
+description: Omnisend is a platform for email and SMS marketing performance. It
+  analyzes Omnisend campaign metrics and segment performance.
+source_url: https://www.omnisend.com
+category: Partner Apps
+tags:
+  - email-marketing
+  - SMS-marketing
+  - marketing-analytics
+markdown: |-
+  ## Overview
+
+  Omnisend is a platform for email and SMS marketing performance.
+
+  ## Features
+
+  - Email and SMS campaign metrics
+  - Segment performance analysis
+  - Marketing analytics
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service.
+updated_at: 2026-11-29 04:00

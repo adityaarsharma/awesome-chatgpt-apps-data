@@ -1,0 +1,36 @@
+name: FootChatBall
+description: A ChatGPT app for football league tables and matches. Looks up
+  standings, fixtures, and match results across football leagues.
+source_url: https://chatgpt.com/apps/footchatball
+category: Community Apps
+tags:
+  - football
+  - league-tables
+  - match-results
+  - free
+featured: false
+markdown: >-
+  ## Overview
+
+
+  FootChatBall is a ChatGPT app for football league tables and match
+  information.
+
+
+  ## Features
+
+
+  - Look up football league standings
+
+  - View fixtures and match results
+
+  - Access football data across leagues
+
+
+  ## Pricing
+
+
+  Free to use as a ChatGPT app.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

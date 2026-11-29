@@ -1,0 +1,33 @@
+name: Mapify
+description: An AI mind map generator that turns PDFs, videos, and URLs into
+  structured visual summaries. It is listed under AI and ML in the community
+  ChatGPT apps directory. Pricing is determined by the service provider and is
+  not specified in the directory listing.
+source_url: https://mapify.so
+category: Community Apps
+tags:
+  - AI-Powered
+  - mind map
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Mapify is an AI mind map generator built on OpenAI's Apps SDK. It turns PDFs,
+  videos, and URLs into structured visual summaries.
+
+
+  ## Features
+
+
+  - Turn PDFs, videos, and URLs into structured visual summaries
+
+  - Use case: AI mind map generation
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

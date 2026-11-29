@@ -1,0 +1,37 @@
+name: Catalyst by Zoho
+description: Serverless app build, deploy, and hosting platform for building,
+  deploying, and hosting apps on Zoho's serverless platform through ChatGPT.
+source_url: https://chatgpt.com/apps/catalyst-by-zoho/asdk_app_6a16bcb9a37081919b0db1d81010fb2f
+category: Community Apps
+tags:
+  - serverless
+  - hosting
+  - app-deployment
+  - zoho
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Catalyst by Zoho is a ChatGPT app for serverless app build, deploy, and
+  hosting.
+
+
+  ## Features
+
+
+  - Serverless app building
+
+  - App deployment
+
+  - App hosting
+
+  - Zoho serverless platform
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT.
+brand: Zoho
+updated_at: 2026-11-29 04:00

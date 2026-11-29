@@ -1,0 +1,37 @@
+name: Git Diff Patcher Bridge
+description: Review and apply AI code patches safely. Enables inspecting an
+  AI-generated Git diff before applying it to your repo through ChatGPT
+  integration.
+source_url: https://chatgpt.com/apps/git-diff-patcher-bridge/asdk_app_6a11f8d088cc8191b6b6abf3eea51778
+category: Dev & Testing Tools
+tags:
+  - AI-Powered
+  - Git
+  - Code Patches
+markdown: >
+  ## Overview
+
+
+  Git Diff Patcher Bridge enables reviewing and applying AI code patches safely,
+  allowing users to inspect an AI-generated Git diff before applying it to their
+  repo via ChatGPT.
+
+
+  ## Features
+
+
+  - Review and apply AI code patches
+
+  - Inspect AI-generated Git diff
+
+  - Before applying to repo
+
+  - Integrated as a ChatGPT app connector
+
+
+  ## Pricing
+
+
+  Contact the vendor for pricing details.
+brand: Git Diff Patcher Bridge
+updated_at: 2026-11-29 04:00

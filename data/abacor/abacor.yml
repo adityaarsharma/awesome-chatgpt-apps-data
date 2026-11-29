@@ -1,0 +1,28 @@
+name: Abacor
+description: Abacor is a ChatGPT app to view meeting notes and context. It pulls
+  up notes and background from a recent meeting to follow up.
+source_url: https://chatgpt.com/apps/abacor/asdk_app_69f8c657dc2c81918f352ea2a29130e8
+category: Partner Apps
+tags:
+  - meeting-notes
+  - context
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Abacor is a ChatGPT app for viewing meeting notes and context.
+
+  ## Features
+
+  - Meeting notes viewing
+  - Meeting context retrieval
+  - Follow-up preparation
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

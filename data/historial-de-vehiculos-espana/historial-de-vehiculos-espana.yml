@@ -1,0 +1,35 @@
+name: Historial de Vehiculos España
+description: Spanish vehicle history lookup by license plate. Users can look up
+  a car's history and details using its Spanish license plate.
+source_url: https://chatgpt.com/apps/historial-de-vehiculos-espa-a/asdk_app_6a326efb9af88191b61ad98de64cb855
+category: Community Apps
+tags:
+  - automotive
+  - vehicle-history
+  - spain
+  - license-plate
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Historial de Vehiculos España is a ChatGPT app for Spanish vehicle history
+  lookups.
+
+
+  ## Features
+
+
+  - Spanish vehicle history by license plate
+
+  - Car details lookup
+
+  - Vehicle history reports
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

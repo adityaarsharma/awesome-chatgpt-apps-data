@@ -1,0 +1,29 @@
+name: Fireflies
+description: Meeting transcription and search platform for searching across
+  meeting transcripts, extracting decisions and action items, and AI-generated
+  summaries.
+source_url: https://fireflies.ai
+category: Partner Apps
+tags:
+  - meeting-transcription
+  - search
+  - action-items
+  - ai-summaries
+featured: false
+markdown: |-
+  ## Overview
+
+  Fireflies.ai is a meeting transcription and search platform.
+
+  ## Features
+
+  - Meeting transcription
+  - Transcript search
+  - Decision and action item extraction
+  - AI-generated summaries
+
+  ## Pricing
+
+  Free plan available; paid plans for advanced features.
+brand: Fireflies.ai
+updated_at: 2026-11-29 04:00

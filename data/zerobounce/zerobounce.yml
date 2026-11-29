@@ -1,0 +1,28 @@
+name: ZeroBounce
+description: ZeroBounce is a ChatGPT app for email validation and verification.
+  It validates email lists to improve deliverability.
+source_url: https://chatgpt.com/apps/zerobounce/asdk_app_69cb793cea0c8191ae8781e11beb2848
+category: Partner Apps
+tags:
+  - email-validation
+  - email-verification
+  - deliverability
+markdown: |-
+  ## Overview
+
+  ZeroBounce is a ChatGPT app for email validation and verification.
+
+  ## Features
+
+  - Email list validation
+  - Email verification
+  - Deliverability improvement
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:01

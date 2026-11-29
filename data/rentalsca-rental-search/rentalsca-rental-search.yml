@@ -1,0 +1,40 @@
+name: Rentals.ca Rental Search
+description: Rentals.ca Rental Search is a Canadian apartment, condo, and house
+  rental search platform for finding rental listings by city and budget across
+  Canada through conversation. The platform is available at rentals.ca/.
+source_url: https://rentals.ca/
+category: Partner Apps
+tags:
+  - rental-search
+  - canada
+  - apartments
+  - condos
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Rentals.ca Rental Search is a Canadian apartment, condo, and house rental
+  search platform.
+
+
+  ## Features
+
+
+  - Find rental listings by city and budget across Canada
+
+  - Canadian apartment, condo, and house rental search
+
+
+  ## Pricing
+
+
+  Pricing information not available on the source page.
+
+
+  ## Deployment
+
+
+  Cloud-based SaaS platform.
+brand: Rentals.ca
+updated_at: 2026-11-29 04:00

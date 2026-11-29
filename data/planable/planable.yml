@@ -1,0 +1,28 @@
+name: Planable
+description: Planable is a ChatGPT app to plan and schedule social media posts.
+  It drafts and schedules social posts for client approval.
+source_url: https://chatgpt.com/apps/planable/asdk_app_6a1574e90fc081918d40eca0fac88821
+category: Partner Apps
+tags:
+  - social-media-management
+  - post-scheduling
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Planable is a ChatGPT app for planning and scheduling social media posts.
+
+  ## Features
+
+  - Social media post drafting
+  - Post scheduling
+  - Client approval workflow
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

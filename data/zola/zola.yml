@@ -1,0 +1,29 @@
+name: Zola
+description: Zola is a platform for finding wedding vendors, providing wedding
+  registry and vendor discovery. The platform is available at zola.com.
+source_url: https://www.zola.com
+category: Partner Apps
+tags:
+  - wedding
+  - vendor-discovery
+  - wedding-registry
+featured: false
+markdown: |-
+  ## Overview
+
+  Zola is a platform for finding wedding vendors.
+
+  ## Features
+
+  - Wedding registry
+  - Vendor discovery
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based SaaS platform.
+brand: Zola
+updated_at: 2026-11-29 04:01

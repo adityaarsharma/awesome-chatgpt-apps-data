@@ -1,0 +1,29 @@
+name: Namp
+description: Namp is a ChatGPT app for managing project data. It organizes and
+  tracks project data and tasks in one place. Available through the ChatGPT apps
+  platform.
+source_url: https://chatgpt.com/apps/namp/asdk_app_6a267f9c28d8819181dc04450486ef5a
+category: Community Apps
+tags:
+  - project-data
+  - task-tracking
+featured: false
+markdown: |-
+  ## Overview
+
+  Namp is a ChatGPT app for managing project data and tasks.
+
+  ## Features
+
+  - Organize and track project data
+  - Track tasks in one place
+  - Project data management within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

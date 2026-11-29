@@ -1,0 +1,26 @@
+name: Internshala
+description: "Find internships and jobs from ChatGPT. Use case: Indian
+  internship and entry-level job search. Partner App for internships."
+source_url: https://internshala.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Internships
+  - Jobs
+  - India
+featured: false
+markdown: |-
+  ## Overview
+
+  Internshala is a ChatGPT app for finding internships and jobs.
+
+  ## Key Features
+
+  - Indian internship search
+  - Entry-level job search
+
+  ## Pricing
+
+  Free.
+brand: Internshala
+updated_at: 2026-11-29 04:00

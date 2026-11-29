@@ -1,0 +1,29 @@
+name: A4B CMMS
+description: A4B CMMS is a ChatGPT app for tracking assets and maintenance work.
+  It allows logging maintenance tasks and checking the status of tracked assets.
+  Available through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/a4b-cmms/asdk_app_69fce78ea9a48191af1a9f23dbe06314
+category: Community Apps
+tags:
+  - maintenance
+  - asset-tracking
+featured: false
+markdown: |-
+  ## Overview
+
+  A4B CMMS is a ChatGPT app for tracking assets and maintenance work.
+
+  ## Features
+
+  - Log maintenance tasks
+  - Check status of tracked assets
+  - Asset tracking within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

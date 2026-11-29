@@ -1,0 +1,29 @@
+name: Xmind
+description: Xmind is a mind mapping and brainstorming tool. It organizes ideas
+  with mind maps, timelines, and matrices.
+source_url: https://xmind.com
+category: Partner Apps
+tags:
+  - mind-mapping
+  - brainstorming
+  - diagrams
+markdown: |-
+  ## Overview
+
+  Xmind is a mind mapping and brainstorming tool.
+
+  ## Features
+
+  - Mind map creation
+  - Timeline creation
+  - Matrix creation
+  - Idea organization
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service, desktop and mobile apps.
+updated_at: 2026-11-29 04:01

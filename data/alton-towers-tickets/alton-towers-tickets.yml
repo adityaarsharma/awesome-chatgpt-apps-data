@@ -1,0 +1,29 @@
+name: Alton Towers Tickets
+description: A platform for browsing tickets and more. Alton Towers theme park
+  ticket purchase.
+source_url: https://www.altontowers.com
+category: Community Apps
+tags:
+  - theme-park
+  - tickets
+  - attractions
+  - paid
+featured: false
+markdown: |-
+  ## Overview
+
+  Alton Towers Tickets is a platform for purchasing theme park tickets.
+
+  ## Features
+
+  - Browse theme park tickets
+  - Ticket purchase
+  - Attraction information
+
+  ## Pricing
+
+  Paid - ticket prices vary by type and date.
+brand: Alton Towers
+brand_logo_url: https://www.altontowers.com/favicon.ico
+images: []
+updated_at: 2026-11-29 04:00

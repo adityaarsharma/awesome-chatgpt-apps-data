@@ -1,0 +1,29 @@
+name: IbiPoint — prepaid data eSIMs
+description: A ChatGPT app for prepaid data eSIMs for 200+ countries. Find and
+  buy a prepaid data eSIM for travel to a specific country.
+source_url: https://chatgpt.com/apps/ibipoint-prepaid-data-esims/asdk_app_6a23a60d6d488191bc49ed8fd8cfbcc7
+category: Community Apps
+tags:
+  - esim
+  - prepaid
+  - travel
+  - data-plans
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  IbiPoint is a ChatGPT app for prepaid data eSIMs for 200+ countries.
+
+  ## Features
+
+  - Find prepaid data eSIMs
+  - Buy eSIMs for travel
+  - Coverage for 200+ countries
+
+  ## Pricing
+
+  Free to use as a ChatGPT app; eSIM data plans are paid.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

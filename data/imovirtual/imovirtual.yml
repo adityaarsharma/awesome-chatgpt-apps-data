@@ -1,0 +1,28 @@
+name: Imovirtual
+description: Imovirtual is a Portuguese real estate marketplace for finding real
+  estate in Portugal. The platform is available at imovirtual.com.
+source_url: https://www.imovirtual.com
+category: Partner Apps
+tags:
+  - real-estate-marketplace
+  - portugal
+  - property-search
+featured: false
+markdown: |-
+  ## Overview
+
+  Imovirtual is a Portuguese real estate marketplace.
+
+  ## Features
+
+  - Find real estate in Portugal
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based SaaS platform.
+brand: Imovirtual
+updated_at: 2026-11-29 04:00

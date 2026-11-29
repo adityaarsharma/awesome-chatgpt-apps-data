@@ -1,0 +1,27 @@
+name: Udemy
+description: "Online course learning from ChatGPT. Use case: Find courses and
+  turn your questions into new skills. Partner App for online courses."
+source_url: https://chatgpt.com/apps/udemy/asdk_app_695fe602c18c8191ba4db9079e660925
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Online Courses
+  - Education
+  - Learning
+featured: false
+markdown: |-
+  ## Overview
+
+  Udemy is a ChatGPT app for online course learning.
+
+  ## Key Features
+
+  - Find courses
+  - Turn questions into skills
+  - Online learning
+
+  ## Pricing
+
+  Paid (per course).
+brand: Udemy
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,29 @@
+name: Readwise
+description: Readwise is a tool to save, read, search, and learn. It provides
+  highlights aggregation, spaced repetition, and a reader app.
+source_url: https://readwise.io
+category: Partner Apps
+tags:
+  - highlights
+  - spaced-repetition
+  - reader-app
+markdown: |-
+  ## Overview
+
+  Readwise is a tool for saving, reading, searching, and learning.
+
+  ## Features
+
+  - Highlights aggregation
+  - Spaced repetition
+  - Reader app
+  - Reading management
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service.
+updated_at: 2026-11-29 04:00

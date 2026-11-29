@@ -1,0 +1,39 @@
+name: Fr8Labs Analytics
+description: A freight data analytics app that enables asking questions about
+  shipping volumes, lanes, and freight costs. It is listed under Analytics and
+  Data in the community ChatGPT apps directory. Pricing is determined by the
+  service provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/fr8labs-analytics/asdk_app_6a316d9991cc8191be9e2fd3b45ee56a
+category: Community Apps
+tags:
+  - freight
+  - analytics
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Fr8Labs Analytics is a freight data analytics app built on OpenAI's Apps SDK.
+  It enables asking questions about shipping volumes, lanes, and freight costs.
+
+
+  ## Features
+
+
+  - Freight data analytics
+
+  - Shipping volumes
+
+  - Lanes
+
+  - Freight costs
+
+  - Use case: freight analytics
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

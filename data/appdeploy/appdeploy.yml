@@ -1,0 +1,35 @@
+name: AppDeploy
+description: Publish apps online. Enables deploying and hosting small
+  applications without infrastructure setup through ChatGPT integration.
+source_url: https://chatgpt.com/apps/appdeploy
+category: Hosting & Deployment
+tags:
+  - Deployment
+  - Hosting
+  - No-Code
+markdown: >
+  ## Overview
+
+
+  AppDeploy enables publishing apps online, allowing users to deploy and host
+  small applications without infrastructure setup via ChatGPT.
+
+
+  ## Features
+
+
+  - Publish apps online
+
+  - Deploy and host small applications
+
+  - No infrastructure setup
+
+  - Integrated as a ChatGPT app connector
+
+
+  ## Pricing
+
+
+  Contact the vendor for pricing details.
+brand: AppDeploy
+updated_at: 2026-11-29 04:00

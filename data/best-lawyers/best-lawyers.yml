@@ -1,0 +1,31 @@
+name: Best Lawyers
+description: Peer-reviewed legal directory of top-rated attorneys. Helps users
+  find lawyers by practice area, geography, and peer-recognition rankings.
+source_url: https://www.bestlawyers.com
+category: Partner Apps
+tags:
+  - Legal Directory
+  - Attorneys
+  - Peer-Reviewed
+featured: false
+markdown: |-
+  ## Overview
+
+  Best Lawyers is a peer-reviewed legal directory of top-rated attorneys.
+
+  ## Features
+
+  - Find lawyers by practice area
+  - Search by geography
+  - Peer-recognition rankings
+  - Attorney directory
+
+  ## Pricing
+
+  Free to search.
+
+  ## Deployment
+
+  Cloud-hosted web platform.
+brand: Best Lawyers
+updated_at: 2026-11-29 04:00

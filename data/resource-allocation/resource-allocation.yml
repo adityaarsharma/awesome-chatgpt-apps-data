@@ -1,0 +1,29 @@
+name: Resource Allocation
+description: Resource Allocation is a ChatGPT app for team capacity planning. It
+  matches people to projects based on skills and availability. Available through
+  the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/resource-allocation
+category: Community Apps
+tags:
+  - capacity-planning
+  - resource-management
+featured: false
+markdown: |-
+  ## Overview
+
+  Resource Allocation is a ChatGPT app for team capacity planning.
+
+  ## Features
+
+  - Match people to projects based on skills and availability
+  - Team capacity planning
+  - Resource allocation within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

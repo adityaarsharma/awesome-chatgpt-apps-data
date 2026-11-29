@@ -1,0 +1,29 @@
+name: Coda
+description: Coda is a ChatGPT app to create, search, and update docs. It
+  creates, finds, and edits Coda docs without leaving chat.
+source_url: https://chatgpt.com/apps/coda/asdk_app_69bd90ac5acc8191ba9dcd990ef07b84
+category: Partner Apps
+tags:
+  - document-management
+  - collaboration
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Coda is a ChatGPT app for creating, searching, and updating docs.
+
+  ## Features
+
+  - Coda doc creation
+  - Doc search
+  - Doc editing
+  - Chat-based document management
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,28 @@
+name: LeapScholar
+description: "Search university programs abroad from ChatGPT. Use case:
+  Study-abroad program search for Indian students. Partner App for study
+  abroad."
+source_url: https://leapscholar.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Study Abroad
+  - Universities
+  - India
+featured: false
+markdown: |-
+  ## Overview
+
+  LeapScholar is a ChatGPT app for searching university programs abroad.
+
+  ## Key Features
+
+  - Study-abroad program search
+  - Indian student support
+  - University program discovery
+
+  ## Pricing
+
+  Free.
+brand: LeapScholar
+updated_at: 2026-11-29 04:00

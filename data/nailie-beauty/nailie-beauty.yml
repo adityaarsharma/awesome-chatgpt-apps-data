@@ -1,0 +1,30 @@
+name: Nailie Beauty
+description: Platform for finding nail and beauty professionals. Enables users
+  to search nail technicians on Nailie and book beauty appointments.
+source_url: https://chatgpt.com/apps/nailie-beauty/asdk_app_69e850aba4fc8191a0268ac2d130c7f5
+category: Community Apps
+tags:
+  - Nail Salon
+  - Beauty
+  - Booking
+featured: false
+markdown: |-
+  ## Overview
+
+  Nailie Beauty is a platform for finding nail and beauty professionals.
+
+  ## Features
+
+  - Search nail technicians
+  - Book beauty appointments
+  - Nail and beauty service discovery
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Nailie Beauty
+updated_at: 2026-11-29 04:00

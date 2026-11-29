@@ -1,0 +1,29 @@
+name: Flatre
+description: Flatre is a ChatGPT app for managing real estate deals. It tracks
+  and manages property deals and transaction pipeline from ChatGPT. Available
+  through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/flatre/asdk_app_6a3941529248819187322ac590899e91
+category: Community Apps
+tags:
+  - real-estate-deals
+  - transaction-pipeline
+featured: false
+markdown: |-
+  ## Overview
+
+  Flatre is a ChatGPT app for managing real estate deals.
+
+  ## Features
+
+  - Track property deals
+  - Manage transaction pipeline
+  - Real estate deal management within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

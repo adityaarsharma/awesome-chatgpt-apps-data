@@ -1,0 +1,27 @@
+name: SourceFlag
+description: "Scan RFP PDFs from ChatGPT. Use case: Scan an RFP PDF to extract
+  requirements and flag key sourcing details. Partner App for RFP analysis."
+source_url: https://chatgpt.com/apps/sourceflag/asdk_app_6a2f0c125ef8819199422086ea0edcf0
+category: Partner Apps
+tags:
+  - Partner Apps
+  - RFP
+  - PDF
+  - Sourcing
+featured: false
+markdown: |-
+  ## Overview
+
+  SourceFlag is a ChatGPT app for scanning RFP PDFs.
+
+  ## Key Features
+
+  - Scan RFP PDFs
+  - Extract requirements
+  - Flag key sourcing details
+
+  ## Pricing
+
+  Paid.
+brand: SourceFlag
+updated_at: 2026-11-29 04:00

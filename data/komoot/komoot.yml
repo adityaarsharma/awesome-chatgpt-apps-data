@@ -1,0 +1,29 @@
+name: Komoot
+description: A ChatGPT app for planning outdoor sport routes. Helps users find
+  and plan hiking or cycling routes for outdoor trips.
+source_url: https://chatgpt.com/apps/komoot/asdk_app_6943d405cbac8191bc7aa723c333335e
+category: Community Apps
+tags:
+  - hiking
+  - cycling
+  - route-planning
+  - outdoor
+  - freemium
+featured: false
+markdown: |-
+  ## Overview
+
+  Komoot is a ChatGPT app for planning outdoor sport routes.
+
+  ## Features
+
+  - Find hiking and cycling routes
+  - Plan outdoor sport routes
+  - Outdoor trip planning
+
+  ## Pricing
+
+  Freemium - basic features free, premium features available.
+brand: Komoot
+images: []
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,29 @@
+name: TuEspacioPR
+description: TuEspacioPR is a ChatGPT app for Puerto Rico property listings. It
+  searches real estate listings across Puerto Rico. Available through the
+  ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/tuespaciopr/asdk_app_6a165bf058208191b694d46e7f567a5a
+category: Community Apps
+tags:
+  - real-estate
+  - puerto-rico
+  - property-listings
+featured: false
+markdown: |-
+  ## Overview
+
+  TuEspacioPR is a ChatGPT app for Puerto Rico property listings.
+
+  ## Features
+
+  - Search real estate listings across Puerto Rico
+  - Property listings within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

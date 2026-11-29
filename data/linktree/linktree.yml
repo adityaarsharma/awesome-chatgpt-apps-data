@@ -1,0 +1,27 @@
+name: Linktree
+description: Linktree is a tool to find creators on Linktree. It provides
+  creator link-in-bio discovery.
+source_url: https://linktr.ee
+category: Partner Apps
+tags:
+  - link-in-bio
+  - creator-discovery
+markdown: |-
+  ## Overview
+
+  Linktree is a tool for creator link-in-bio discovery and management.
+
+  ## Features
+
+  - Creator link-in-bio pages
+  - Link management
+  - Bio link discovery
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service.
+updated_at: 2026-11-29 04:00

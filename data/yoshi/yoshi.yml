@@ -1,0 +1,26 @@
+name: Yoshi
+description: Personal finance assistant app for ChatGPT. Lets users manage
+  budgets, accounts, and financial goals from chat.
+source_url: https://chatgpt.com/apps/yoshi
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Personal Finance
+  - Budgeting
+featured: false
+markdown: |-
+  ## Overview
+
+  Yoshi is a ChatGPT app for personal finance assistance.
+
+  ## Features
+
+  - Manage budgets
+  - Manage accounts
+  - Financial goals from chat
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:01

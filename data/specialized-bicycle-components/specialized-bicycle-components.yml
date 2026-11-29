@@ -1,0 +1,39 @@
+name: Specialized Bicycle Components
+description: The Specialized bike catalog. Browse Specialized road, mountain,
+  gravel, and electric bikes.
+source_url: https://www.specialized.com
+category: Community Apps
+tags:
+  - bicycles
+  - bike-catalog
+  - e-bikes
+  - retail
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Specialized Bicycle Components is the official catalog for Specialized
+  bicycles.
+
+
+  ## Features
+
+
+  - Browse Specialized road bikes
+
+  - Browse Specialized mountain bikes
+
+  - Browse Specialized gravel bikes
+
+  - Browse Specialized electric bikes
+
+
+  ## Pricing
+
+
+  Free to browse; product prices vary.
+brand: Specialized
+brand_logo_url: https://www.specialized.com/favicon.ico
+images: []
+updated_at: 2026-11-29 04:00

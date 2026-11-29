@@ -1,0 +1,32 @@
+name: Redfin
+description: Redfin is a platform for finding and touring homes for sale,
+  providing US home search with tour booking. The platform is available at
+  redfin.com.
+source_url: https://www.redfin.com
+category: Partner Apps
+tags:
+  - real-estate
+  - home-search
+  - tour-booking
+  - us
+featured: false
+markdown: |-
+  ## Overview
+
+  Redfin is a platform for finding and touring homes for sale.
+
+  ## Features
+
+  - US home search
+  - Tour booking
+  - Find and tour homes for sale
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based SaaS platform.
+brand: Redfin
+updated_at: 2026-11-29 04:00

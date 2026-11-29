@@ -1,0 +1,26 @@
+name: Quizlet
+description: "Create flashcards from ChatGPT. Use case: Flashcard generation and
+  study sets. Partner App for flashcards."
+source_url: https://quizlet.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Flashcards
+  - Study
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  Quizlet is a ChatGPT app for creating flashcards.
+
+  ## Key Features
+
+  - Flashcard generation
+  - Study sets
+
+  ## Pricing
+
+  Freemium (free tier available, paid for advanced features).
+brand: Quizlet
+updated_at: 2026-11-29 04:00

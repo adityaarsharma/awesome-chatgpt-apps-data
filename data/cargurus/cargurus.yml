@@ -1,0 +1,26 @@
+name: CarGurus
+description: Price-rating-driven car shopping platform for finding, buying, and
+  researching cars. Users can search listings and compare vehicle prices.
+source_url: https://www.cargurus.com
+category: Partner Apps
+tags:
+  - automotive
+  - car-shopping
+  - price-comparison
+featured: false
+markdown: |-
+  ## Overview
+
+  CarGurus is a car shopping platform with price-rating-driven listings.
+
+  ## Features
+
+  - Price-rating-driven car shopping
+  - New and used vehicle listings
+  - Vehicle research and comparison
+
+  ## Pricing
+
+  Free to browse; paid listings for dealers.
+brand: CarGurus
+updated_at: 2026-11-29 04:00

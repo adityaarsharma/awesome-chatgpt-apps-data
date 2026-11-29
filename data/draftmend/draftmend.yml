@@ -1,0 +1,27 @@
+name: draftmend
+description: "Review and export documents from ChatGPT. Use case: Review a
+  document for issues and export a cleaned-up version. Partner App for document
+  review."
+source_url: https://chatgpt.com/apps/draftmend/asdk_app_6a14f4e1362881918ef25e3d1784e036
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Document Review
+  - AI-Powered
+featured: false
+markdown: |-
+  ## Overview
+
+  draftmend is a ChatGPT app for reviewing and exporting documents.
+
+  ## Key Features
+
+  - Review documents for issues
+  - Export cleaned-up document versions
+  - Document review
+
+  ## Pricing
+
+  Paid.
+brand: draftmend
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,28 @@
+name: SmartCustomer
+description: SmartCustomer is a ChatGPT app for business reviews and ratings
+  lookup. It surfaces customer-feedback signals on local businesses.
+source_url: https://chatgpt.com/apps/smartcustomer
+category: Partner Apps
+tags:
+  - business-reviews
+  - customer-feedback
+  - local-business
+markdown: |-
+  ## Overview
+
+  SmartCustomer is a ChatGPT app for business reviews and ratings lookup.
+
+  ## Features
+
+  - Business review lookup
+  - Ratings lookup
+  - Customer feedback signals
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

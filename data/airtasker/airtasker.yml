@@ -1,0 +1,31 @@
+name: Airtasker
+description: Platform for posting local tasks and hiring taskers. Enables users
+  to post tasks like moving or cleaning and hire a local tasker to do it.
+source_url: https://chatgpt.com/apps/airtasker/asdk_app_6a218c0242c48191a2a249e4d8342d46
+category: Partner Apps
+tags:
+  - Local Services
+  - Task Marketplace
+  - Gig Economy
+featured: false
+markdown: |-
+  ## Overview
+
+  Airtasker is a platform for posting local tasks and hiring taskers.
+
+  ## Features
+
+  - Post local tasks
+  - Hire local taskers
+  - Tasks like moving or cleaning
+  - Service marketplace
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Airtasker
+updated_at: 2026-11-29 04:00

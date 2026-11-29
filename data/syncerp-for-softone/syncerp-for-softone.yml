@@ -1,0 +1,40 @@
+name: SyncERP for Softone
+description: A Softone ERP query app that enables asking about customers,
+  inventory, and sales figures from a Softone ERP. It is listed under Analytics
+  and Data in the community ChatGPT apps directory. Pricing is determined by the
+  service provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/syncerp-for-softone/asdk_app_6a33e5b7ed208191b24263c41e5dd7ee
+category: Community Apps
+tags:
+  - ERP
+  - Softone
+featured: false
+markdown: >-
+  ## Overview
+
+
+  SyncERP for Softone is a Softone ERP query app built on OpenAI's Apps SDK. It
+  enables asking about customers, inventory, and sales figures from a Softone
+  ERP.
+
+
+  ## Features
+
+
+  - Query Softone ERP
+
+  - Customers data
+
+  - Inventory data
+
+  - Sales figures
+
+  - Use case: ERP data queries
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

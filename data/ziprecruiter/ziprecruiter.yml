@@ -1,0 +1,40 @@
+name: ZipRecruiter
+description: Job search platform for searching across industries and roles.
+  Makes job search easy.
+source_url: https://www.ziprecruiter.com
+category: Partner Apps
+tags:
+  - Job Search
+  - Employment
+  - Recruiting
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ZipRecruiter is a job search platform for searching across industries and
+  roles.
+
+
+  ## Features
+
+
+  - Job search across industries and roles
+
+  - Easy job search
+
+  - Employment opportunities
+
+
+  ## Pricing
+
+
+  Free for job seekers.
+
+
+  ## Deployment
+
+
+  Cloud-hosted web platform.
+brand: ZipRecruiter
+updated_at: 2026-11-29 04:01

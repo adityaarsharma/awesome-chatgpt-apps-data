@@ -1,0 +1,29 @@
+name: Savecraft
+description: A ChatGPT app for goalkeeper save analysis and coaching. Analyzes
+  save patterns and refines training drills for goalies.
+source_url: https://chatgpt.com/apps/savecraft
+category: Community Apps
+tags:
+  - goalkeeper
+  - soccer
+  - save-analysis
+  - coaching
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  Savecraft is a ChatGPT app for goalkeeper save analysis and coaching.
+
+  ## Features
+
+  - Analyze goalkeeper save patterns
+  - Refine training drills for goalies
+  - Coaching insights
+
+  ## Pricing
+
+  Free to use as a ChatGPT app.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

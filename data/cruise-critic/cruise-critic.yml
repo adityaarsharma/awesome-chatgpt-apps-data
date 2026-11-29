@@ -1,0 +1,37 @@
+name: Cruise Critic
+description: Cruise vacation app for finding cruise reviews and bookings. Users
+  can discover cruise vacations and read reviews through ChatGPT.
+source_url: https://www.cruisecritic.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Cruise
+  - Travel
+  - Reviews
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Cruise Critic is a ChatGPT app that enables users to find cruise vacations and
+  access cruise reviews and bookings.
+
+
+  ## Features
+
+
+  - Cruise vacation search
+
+  - Cruise reviews
+
+  - Cruise booking information
+
+  - Cruise destination information
+
+
+  ## Pricing
+
+
+  Free to browse; paid cruise bookings vary by cruise line and itinerary.
+brand: Cruise Critic
+updated_at: 2026-11-29 04:00

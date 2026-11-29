@@ -1,0 +1,37 @@
+name: Docusign
+description: "Manage contracts from ChatGPT. Use case: Send, sign, and track
+  contracts via Docusign from chat. Partner App for contract management."
+source_url: https://www.docusign.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - E-Signature
+  - Contracts
+  - Enterprise
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Docusign is a ChatGPT app for managing contracts directly from the chat
+  interface.
+
+
+  ## Key Features
+
+
+  - Send contracts for signature
+
+  - Sign contracts
+
+  - Track contract status
+
+  - Contract management
+
+
+  ## Pricing
+
+
+  Paid (Docusign subscription).
+brand: Docusign
+updated_at: 2026-11-29 04:00

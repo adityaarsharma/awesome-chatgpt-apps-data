@@ -1,0 +1,35 @@
+name: BestColleges.com
+description: "Online college rankings and program search from ChatGPT. Use case:
+  Finding accredited online schools, comparing affordable programs, exploring
+  degree options by subject. Partner App for college search."
+source_url: https://www.bestcolleges.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - College
+  - Education
+featured: false
+markdown: >-
+  ## Overview
+
+
+  BestColleges.com is a ChatGPT app for online college rankings and program
+  search.
+
+
+  ## Key Features
+
+
+  - Find accredited online schools
+
+  - Compare affordable programs
+
+  - Explore degree options by subject
+
+
+  ## Pricing
+
+
+  Free.
+brand: BestColleges
+updated_at: 2026-11-29 04:00

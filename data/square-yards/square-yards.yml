@@ -1,0 +1,30 @@
+name: Square Yards
+description: Square Yards is a ChatGPT app for real estate search and discovery.
+  It searches and explores property listings across multiple cities from chat.
+  Available through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/square-yards
+category: Community Apps
+tags:
+  - real-estate
+  - property-search
+  - multi-city
+featured: false
+markdown: |-
+  ## Overview
+
+  Square Yards is a ChatGPT app for real estate search and discovery.
+
+  ## Features
+
+  - Search and explore property listings
+  - Multiple cities coverage
+  - Real estate search within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

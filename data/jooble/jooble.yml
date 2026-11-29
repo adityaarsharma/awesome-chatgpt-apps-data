@@ -1,0 +1,39 @@
+name: Jooble
+description: Job search platform for searching aggregated job postings from across the web.
+source_url: https://chatgpt.com/apps/jooble/asdk_app_694a7a6bdf1881918a8f015f21f376ce
+category: Partner Apps
+tags:
+  - Job Search
+  - Aggregator
+  - Employment
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Jooble is a job search platform for searching aggregated job postings from
+  across the web.
+
+
+  ## Features
+
+
+  - Search aggregated job postings
+
+  - Browse job listings from multiple sources
+
+  - Find employment opportunities
+
+
+  ## Pricing
+
+
+  Not specified.
+
+
+  ## Deployment
+
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Jooble
+updated_at: 2026-11-29 04:00

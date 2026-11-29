@@ -1,0 +1,29 @@
+name: vidIQ
+description: vidIQ is a tool for YouTube channel analytics and keyword research.
+  It finds trending keywords and optimizes YouTube videos for discovery.
+source_url: https://vidiq.com
+category: Partner Apps
+tags:
+  - youtube-analytics
+  - keyword-research
+  - video-optimization
+markdown: |-
+  ## Overview
+
+  vidIQ is a tool for YouTube channel analytics and keyword research.
+
+  ## Features
+
+  - YouTube channel analytics
+  - Keyword research
+  - Video optimization for discovery
+  - Trending keyword identification
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service.
+updated_at: 2026-11-29 04:00

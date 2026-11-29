@@ -1,0 +1,30 @@
+name: AnyVan
+description: Moving and delivery transport service for getting quotes to move
+  furniture or items from one place to another.
+source_url: https://chatgpt.com/apps/anyvan/asdk_app_6a219f551dec81919c6df87d2f3c1e6c
+category: Community Apps
+tags:
+  - Moving
+  - Delivery
+  - Transport
+featured: false
+markdown: |-
+  ## Overview
+
+  AnyVan is a moving and delivery transport service.
+
+  ## Features
+
+  - Get quotes to move furniture
+  - Transport items between locations
+  - Moving and delivery services
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: AnyVan
+updated_at: 2026-11-29 04:00

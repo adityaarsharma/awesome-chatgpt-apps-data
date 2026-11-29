@@ -1,0 +1,28 @@
+name: Nuwa
+description: Nuwa is a ChatGPT app for handwritten notes search and chat. It
+  queries and discusses your handwritten notebooks as if they were typed.
+source_url: https://chatgpt.com/apps/nuwa
+category: Partner Apps
+tags:
+  - handwritten-notes
+  - note-search
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Nuwa is a ChatGPT app for handwritten notes search and chat.
+
+  ## Features
+
+  - Handwritten notebook search
+  - Handwritten note chat
+  - Typed-like handwritten note querying
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

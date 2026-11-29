@@ -1,0 +1,26 @@
+name: Leyware
+description: "Steam game search from ChatGPT. Use case: Searching the Steam
+  catalog for games and information. Community App for Steam games."
+source_url: https://chatgpt.com/apps/leyware
+category: Community Apps
+tags:
+  - Community Apps
+  - Steam
+  - Games
+  - Entertainment
+featured: false
+markdown: |-
+  ## Overview
+
+  Leyware is a ChatGPT app for Steam game search.
+
+  ## Key Features
+
+  - Search Steam catalog
+  - Game information
+
+  ## Pricing
+
+  Free.
+brand: Leyware
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,39 @@
+name: Aiera
+description: A finance data app for professionals that provides earnings
+  transcripts, event audio, and financial event intelligence. It is listed under
+  Analytics and Data in the community ChatGPT apps directory. Pricing is
+  determined by the service provider and is not specified in the directory
+  listing.
+source_url: https://aiera.com
+category: Partner Apps
+tags:
+  - finance data
+  - earnings
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Aiera is a finance data app for professionals built on OpenAI's Apps SDK. It
+  provides earnings transcripts, event audio, and financial event intelligence.
+
+
+  ## Features
+
+
+  - Earnings transcripts
+
+  - Event audio
+
+  - Financial event intelligence
+
+  - Use case: finance data for professionals
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Aiera
+updated_at: 2026-11-29 04:00

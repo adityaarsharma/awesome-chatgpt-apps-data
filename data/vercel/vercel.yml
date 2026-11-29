@@ -1,0 +1,28 @@
+name: Vercel
+description: Next.js deployment and serverless functions platform for searching
+  docs and deploying apps through ChatGPT.
+source_url: https://vercel.com
+category: Partner Apps
+tags:
+  - nextjs
+  - deployment
+  - serverless
+  - hosting
+featured: false
+markdown: |-
+  ## Overview
+
+  Vercel is a cloud platform for frontend deployment and serverless functions.
+
+  ## Features
+
+  - Next.js deployment
+  - Serverless functions
+  - Deployment analytics
+  - Docs search
+
+  ## Pricing
+
+  Free tier available; paid plans for advanced features.
+brand: Vercel
+updated_at: 2026-11-29 04:00

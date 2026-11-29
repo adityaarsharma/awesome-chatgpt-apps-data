@@ -1,0 +1,34 @@
+name: Grubhub
+description: Food delivery and restaurant discovery. Find restaurants and order
+  food for delivery or pickup through ChatGPT.
+source_url: https://chatgpt.com/apps/grubhub/asdk_app_69b321b422a881919b21da940baf57b1
+category: Partner Apps
+tags:
+  - food-delivery
+  - restaurant-discovery
+  - takeout
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Grubhub is a ChatGPT app for food delivery and restaurant discovery. Users can
+  find restaurants and order food for delivery or pickup.
+
+
+  ## Key Features
+
+
+  - Restaurant discovery
+
+  - Food delivery ordering
+
+  - Pickup ordering
+
+
+  ## Pricing
+
+
+  Free to use; users pay for their orders plus delivery fees.
+brand: Grubhub
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,38 @@
+name: ChecklistIQ
+description: Travel checklist creator app for generating packing and pre-trip
+  checklists tailored to destination and trip type. Users can create customized
+  travel checklists through ChatGPT.
+source_url: https://chatgpt.com/apps/checklistiq
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Travel Checklist
+  - Packing
+  - Trip Planning
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ChecklistIQ is a ChatGPT app that enables users to generate packing and
+  pre-trip checklists tailored to destination and trip type.
+
+
+  ## Features
+
+
+  - Travel checklist creation
+
+  - Packing list generation
+
+  - Pre-trip checklist customization
+
+  - Destination-specific packing lists
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT.
+brand: ChecklistIQ
+updated_at: 2026-11-29 04:00

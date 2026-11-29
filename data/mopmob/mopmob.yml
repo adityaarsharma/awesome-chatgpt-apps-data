@@ -1,0 +1,30 @@
+name: MopMob
+description: Platform for managing premium cleaning jobs. Enables users to book
+  and manage premium home cleaning appointments.
+source_url: https://chatgpt.com/apps/mopmob/asdk_app_6a0e4cb3ce8c81919f11e6274839aaf3
+category: Community Apps
+tags:
+  - Cleaning
+  - Home Services
+  - Booking
+featured: false
+markdown: |-
+  ## Overview
+
+  MopMob is a platform for managing premium cleaning jobs.
+
+  ## Features
+
+  - Book premium home cleaning
+  - Manage cleaning appointments
+  - Home cleaning services
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: MopMob
+updated_at: 2026-11-29 04:00

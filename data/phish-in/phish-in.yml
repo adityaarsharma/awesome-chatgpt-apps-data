@@ -1,0 +1,38 @@
+name: Phish.in
+description: A live Phish audio archive app that streams and browses 2,000+
+  Phish concerts by date, song, or venue. It is listed under Audio and Music in
+  the community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://phish.in
+category: Partner Apps
+tags:
+  - live music
+  - concert archive
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Phish.in is a live Phish audio archive app built on OpenAI's Apps SDK. It
+  streams and browses 2,000+ Phish concerts by date, song, or venue.
+
+
+  ## Features
+
+
+  - Stream Phish concerts
+
+  - Browse concerts by date, song, or venue
+
+  - 2,000+ concerts
+
+  - Use case: live music archive
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Phish.in
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,29 @@
+name: Otter.ai
+description: Otter.ai is a tool for meeting transcription and summary. It
+  searches transcripts and pulls action items from past Otter recordings.
+source_url: https://otter.ai
+category: Partner Apps
+tags:
+  - meeting-transcription
+  - transcription
+  - summarization
+markdown: |-
+  ## Overview
+
+  Otter.ai is a tool for meeting transcription and summary.
+
+  ## Features
+
+  - Meeting transcription
+  - Meeting summarization
+  - Transcript search
+  - Action item extraction
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service.
+updated_at: 2026-11-29 04:00

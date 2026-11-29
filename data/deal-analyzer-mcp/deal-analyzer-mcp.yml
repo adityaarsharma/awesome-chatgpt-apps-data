@@ -1,0 +1,29 @@
+name: Deal Analyzer MCP
+description: Deal Analyzer MCP is a ChatGPT app for rental property deal
+  analysis. It analyzes the returns on a rental property investment deal.
+  Available through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/deal-analyzer-mcp/asdk_app_69e42b0197908191a3411a4f5e8ecf6c
+category: Community Apps
+tags:
+  - rental-property
+  - investment-analysis
+  - real-estate
+featured: false
+markdown: |-
+  ## Overview
+
+  Deal Analyzer MCP is a ChatGPT app for rental property deal analysis.
+
+  ## Features
+
+  - Analyze returns on rental property investment deals
+  - Rental property deal analysis within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

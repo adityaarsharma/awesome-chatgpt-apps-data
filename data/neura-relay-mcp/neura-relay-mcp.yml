@@ -1,0 +1,35 @@
+name: Neura Relay MCP
+description: A governance app for agent actions that lets users set guardrails
+  and approve or block AI agent actions. It is listed under AI and ML in the
+  community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/neura-relay-mcp/asdk_app_69ff65c6614c8191832cc977c582a40b
+category: Community Apps
+tags:
+  - AI-Powered
+  - governance
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Neura Relay MCP is a governance app for agent actions built on OpenAI's Apps
+  SDK. It lets users set guardrails and approve or block AI agent actions.
+
+
+  ## Features
+
+
+  - Set guardrails for AI agent actions
+
+  - Approve or block AI agent actions
+
+  - Use case: agent action governance
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

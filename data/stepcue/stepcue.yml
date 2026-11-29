@@ -1,0 +1,28 @@
+name: StepCue
+description: "Start focused study sessions from ChatGPT. Use case: Begin a
+  guided, focused study session with step-by-step cues. Community App for study
+  sessions."
+source_url: https://chatgpt.com/apps/stepcue/asdk_app_6a1350577c708191a90ae7a55ca4d8d1
+category: Community Apps
+tags:
+  - Community Apps
+  - Study Sessions
+  - Focus
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  StepCue is a ChatGPT app for starting focused study sessions.
+
+  ## Key Features
+
+  - Guided study sessions
+  - Step-by-step cues
+  - Focused study
+
+  ## Pricing
+
+  Free.
+brand: StepCue
+updated_at: 2026-11-29 04:00

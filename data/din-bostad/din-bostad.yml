@@ -1,0 +1,30 @@
+name: Din Bostad
+description: Din Bostad is a ChatGPT app for Swedish property listings search.
+  It searches Swedish real estate listings to find a home. Available through the
+  ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/din-bostad/asdk_app_6a212790a6648191a52b10823b187e65
+category: Community Apps
+tags:
+  - real-estate
+  - sweden
+  - property-search
+featured: false
+markdown: |-
+  ## Overview
+
+  Din Bostad is a ChatGPT app for Swedish property listings search.
+
+  ## Features
+
+  - Search Swedish real estate listings
+  - Find a home in Sweden
+  - Property search within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

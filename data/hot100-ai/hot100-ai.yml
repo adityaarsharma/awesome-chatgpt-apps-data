@@ -1,0 +1,33 @@
+name: Hot100.ai
+description: A weekly AI project chart that tracks trending AI projects ranked
+  by community signals. It is listed under AI and ML in the community ChatGPT
+  apps directory. Pricing is determined by the service provider and is not
+  specified in the directory listing.
+source_url: https://chatgpt.com/apps/hot100-ai
+category: Community Apps
+tags:
+  - AI-Powered
+  - charts
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Hot100.ai is a weekly AI project chart built on OpenAI's Apps SDK. It tracks
+  trending AI projects ranked by community signals.
+
+
+  ## Features
+
+
+  - Track trending AI projects ranked by community signals
+
+  - Use case: weekly AI project chart
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

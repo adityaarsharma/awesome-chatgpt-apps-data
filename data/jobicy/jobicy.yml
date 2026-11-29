@@ -1,0 +1,30 @@
+name: Jobicy
+description: Remote job search platform for browsing remote job openings
+  filtered by role and location.
+source_url: https://chatgpt.com/apps/jobicy/asdk_app_6a2f6c66e6348191abac0a9c9716cb89
+category: Community Apps
+tags:
+  - Remote Jobs
+  - Job Search
+  - Work From Home
+featured: false
+markdown: |-
+  ## Overview
+
+  Jobicy is a remote job search platform for browsing remote job openings.
+
+  ## Features
+
+  - Browse remote job openings
+  - Filter by role and location
+  - Find work-from-home opportunities
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Jobicy
+updated_at: 2026-11-29 04:00

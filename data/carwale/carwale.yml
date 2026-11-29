@@ -1,0 +1,27 @@
+name: CarWale
+description: Indian car research and purchase platform for comparing on-road
+  prices, reviews, and used cars across Indian cities.
+source_url: https://www.carwale.com
+category: Partner Apps
+tags:
+  - automotive
+  - car-research
+  - india
+  - price-comparison
+featured: false
+markdown: |-
+  ## Overview
+
+  CarWale is an Indian car research and purchase platform.
+
+  ## Features
+
+  - Indian car research
+  - On-road price comparison
+  - Reviews and used car listings
+
+  ## Pricing
+
+  Free to browse; paid listings for dealers.
+brand: CarWale
+updated_at: 2026-11-29 04:00

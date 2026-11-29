@@ -1,0 +1,31 @@
+name: Atlassian Rovo
+description: Atlassian Rovo reads and writes Jira and Confluence. It supports
+  Jira issue and Confluence page workflows. The platform is available at
+  atlassian.com/software/rovo.
+source_url: https://www.atlassian.com/software/rovo
+category: Partner Apps
+tags:
+  - Jira
+  - Confluence
+  - project-management
+featured: false
+markdown: |-
+  ## Overview
+
+  Atlassian Rovo is a tool for reading and writing Jira and Confluence content.
+
+  ## Features
+
+  - Read and write Jira issues
+  - Read and write Confluence pages
+  - Jira and Confluence workflows
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based SaaS platform.
+brand: Atlassian
+updated_at: 2026-11-29 04:00

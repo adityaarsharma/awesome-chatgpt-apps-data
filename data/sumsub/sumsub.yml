@@ -1,0 +1,35 @@
+name: Sumsub
+description: Verify users and prevent fraud. Run identity verification and fraud
+  checks on users during onboarding through ChatGPT.
+source_url: https://chatgpt.com/apps/sumsub/asdk_app_6a2a81a02bb88191b90bbecdf780591e
+category: Partner Apps
+tags:
+  - identity-verification
+  - fraud-prevention
+  - kyc
+  - aml
+markdown: >-
+  ## Overview
+
+
+  Sumsub is a user verification and fraud prevention app integrated with
+  ChatGPT. Users can run identity verification and fraud checks on users during
+  onboarding.
+
+
+  ## Features
+
+
+  - Identity verification
+
+  - Fraud checks
+
+  - User onboarding verification
+
+
+  ## Pricing
+
+
+  Contact Sumsub for pricing details.
+brand: Sumsub
+updated_at: 2026-11-29 04:00

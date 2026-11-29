@@ -1,0 +1,33 @@
+name: Post Metadata Extractor
+description: A ChatGPT app that extracts fields from social posts, pulling
+  structured fields like author and date from a social post. Built on the OpenAI
+  Apps SDK. Free to use within ChatGPT; no separate pricing listed.
+source_url: https://chatgpt.com/apps/post-metadata-extractor/asdk_app_6a2778c220848191856aa589f026800f
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  Post Metadata Extractor is a ChatGPT app for pulling structured fields such as
+  author and date from social posts.
+
+
+  ## Features
+
+
+  - Extract fields from social posts
+
+  - Pull author and date metadata
+
+  - Social post data extraction
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

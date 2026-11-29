@@ -1,0 +1,32 @@
+name: Pricey
+description: Find the lowest price. Compare prices across retailers to find the
+  cheapest option for a product through ChatGPT.
+source_url: https://chatgpt.com/apps/pricey/asdk_app_6978cefe33448191ac463fdda027ba08
+category: Partner Apps
+tags:
+  - price-comparison
+  - lowest-price
+  - shopping
+markdown: >-
+  ## Overview
+
+
+  Pricey is a ChatGPT app that helps users compare prices across retailers to
+  find the cheapest option for a product.
+
+
+  ## Features
+
+
+  - Compare prices across retailers
+
+  - Find lowest price
+
+  - Price comparison within ChatGPT
+
+
+  ## Pricing
+
+
+  Free to use.
+updated_at: 2026-11-29 04:00

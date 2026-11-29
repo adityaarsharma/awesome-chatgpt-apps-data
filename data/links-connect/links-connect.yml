@@ -1,0 +1,24 @@
+name: Links Connect
+description: Finance data connector app for ChatGPT. Lets users connect
+  financial data sources to pull figures into ChatGPT.
+source_url: https://chatgpt.com/apps/links-connect/asdk_app_6a0147bfff8c819184c7505d9b8af6aa
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Finance Data Connector
+featured: false
+markdown: |-
+  ## Overview
+
+  Links Connect is a ChatGPT app for connecting finance data sources.
+
+  ## Features
+
+  - Connect financial data sources
+  - Pull figures into ChatGPT
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

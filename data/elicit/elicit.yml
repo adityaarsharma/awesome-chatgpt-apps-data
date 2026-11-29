@@ -1,0 +1,31 @@
+name: Elicit
+description: Elicit is an AI research assistant for evidence-based literature
+  review, enabling search of scientific literature. The platform is available at
+  elicit.com.
+source_url: https://elicit.com
+category: Partner Apps
+tags:
+  - ai-research-assistant
+  - literature-review
+  - scientific-literature
+featured: true
+markdown: |-
+  ## Overview
+
+  Elicit is an AI research assistant for evidence-based literature review.
+
+  ## Features
+
+  - Search scientific literature
+  - Evidence-based literature review
+  - AI research assistant
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based SaaS platform.
+brand: Elicit
+updated_at: 2026-11-29 04:00

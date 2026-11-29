@@ -1,0 +1,33 @@
+name: Alpco
+description: A ChatGPT app for browsing the Alpco PED equipment range and
+  running equipment discovery and product range queries. Built on the OpenAI
+  Apps SDK. Free to use within ChatGPT; no separate pricing listed.
+source_url: https://chatgpt.com/apps/alpco
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  Alpco is a ChatGPT app for browsing the Alpco PED equipment range and querying
+  product information.
+
+
+  ## Features
+
+
+  - Browse Alpco PED equipment range
+
+  - Equipment discovery
+
+  - Product range queries within ChatGPT
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

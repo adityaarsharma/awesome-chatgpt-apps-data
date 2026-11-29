@@ -1,0 +1,34 @@
+name: Softonic
+description: A software discovery and downloads service to search and download
+  desktop and mobile software from a curated catalog. Official website is
+  en.softonic.com. Freemium service with free and paid software listings.
+source_url: https://en.softonic.com
+category: Partner Apps
+tags:
+  - Freemium
+  - API
+  - AI-Powered
+markdown: >-
+  ## Overview
+
+
+  Softonic is a software discovery and downloads service offering a curated
+  catalog of desktop and mobile software.
+
+
+  ## Features
+
+
+  - Search desktop and mobile software
+
+  - Download software from a curated catalog
+
+  - Software discovery
+
+
+  ## Pricing
+
+
+  Freemium service; includes free and paid software listings.
+brand: Softonic
+updated_at: 2026-11-29 04:00

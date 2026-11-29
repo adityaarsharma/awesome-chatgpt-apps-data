@@ -1,0 +1,28 @@
+name: Recordo
+description: Recordo is a ChatGPT app to capture tasks and notes. It quickly
+  captures notes and to-dos during a conversation.
+source_url: https://chatgpt.com/apps/recordo/asdk_app_696ccf3ce720819197969581ed8f425b
+category: Partner Apps
+tags:
+  - task-capture
+  - note-taking
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Recordo is a ChatGPT app for capturing tasks and notes.
+
+  ## Features
+
+  - Quick note capture
+  - To-do capture
+  - Conversation note taking
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

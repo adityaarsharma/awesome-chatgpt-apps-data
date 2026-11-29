@@ -1,0 +1,34 @@
+name: 0-100 WiFi Internet Speed Test
+description: A ChatGPT app that runs broadband and 5G internet speed tests to
+  check download and upload rates. Built on the OpenAI Apps SDK and accessible
+  directly within ChatGPT. Free to use within ChatGPT; no separate pricing
+  listed.
+source_url: https://chatgpt.com/apps/0-100-wifi-internet-speed-test/asdk_app_6963c1dcd0308191aa3857d94c4cb909
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  0-100 WiFi Internet Speed Test is a ChatGPT app for testing broadband and 5G
+  internet connection speeds directly within a chat.
+
+
+  ## Features
+
+
+  - Broadband and 5G internet speed testing
+
+  - Check download and upload rates
+
+  - Run a quick speed test from the ChatGPT interface
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

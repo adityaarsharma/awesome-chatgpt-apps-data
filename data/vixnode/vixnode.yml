@@ -1,0 +1,26 @@
+name: VIXNODE
+description: AI website builder for generating and publishing a website by
+  describing what you want through ChatGPT.
+source_url: https://chatgpt.com/apps/vixnode/asdk_app_69b4222b08148191a1473ac4c9170ad9
+category: Community Apps
+tags:
+  - website-builder
+  - ai-generated
+  - description-based
+featured: false
+markdown: |-
+  ## Overview
+
+  VIXNODE is a ChatGPT app for building websites with AI.
+
+  ## Features
+
+  - AI website generation
+  - Website publishing
+  - Description-based creation
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

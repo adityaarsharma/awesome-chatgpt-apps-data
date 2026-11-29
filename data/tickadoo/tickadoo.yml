@@ -1,0 +1,28 @@
+name: tickadoo
+description: A ChatGPT app for finding and booking live experiences. Discover
+  and book tickets to live experiences and events.
+source_url: https://chatgpt.com/apps/tickadoo/asdk_app_69be6f6bf4b481918a2d44ce5d9a9ea9
+category: Community Apps
+tags:
+  - live-experiences
+  - event-booking
+  - ticket-discovery
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  tickadoo is a ChatGPT app for finding and booking live experiences.
+
+  ## Features
+
+  - Discover live experiences
+  - Book tickets to events
+  - Live experience discovery
+
+  ## Pricing
+
+  Free to use as a ChatGPT app; ticket prices vary by event.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

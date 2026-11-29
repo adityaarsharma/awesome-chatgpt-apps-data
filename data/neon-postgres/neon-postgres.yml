@@ -1,0 +1,28 @@
+name: Neon Postgres
+description: Serverless PostgreSQL database management platform for database
+  branching, schema management, and PostgreSQL-backed backends.
+source_url: https://neon.com
+category: Partner Apps
+tags:
+  - postgresql
+  - database
+  - serverless
+  - backend
+featured: false
+markdown: |-
+  ## Overview
+
+  Neon Postgres is a serverless PostgreSQL database platform.
+
+  ## Features
+
+  - Serverless PostgreSQL
+  - Database branching
+  - Schema management
+  - PostgreSQL-backed backend
+
+  ## Pricing
+
+  Free tier available; paid plans for production use.
+brand: Neon
+updated_at: 2026-11-29 04:00

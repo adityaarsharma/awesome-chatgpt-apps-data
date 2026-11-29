@@ -1,0 +1,33 @@
+name: Corporate Weather
+description: DACH workplace climate radar. Check workplace sentiment and
+  labor-market climate across the DACH region through ChatGPT.
+source_url: https://chatgpt.com/apps/corporate-weather/asdk_app_6a203f40f5148191abe930f995f56b3f
+category: Community Apps
+tags:
+  - workplace-sentiment
+  - labor-market
+  - dach-region
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Corporate Weather is a ChatGPT app for DACH workplace climate radar. Users can
+  check workplace sentiment and labor-market climate across the DACH region.
+
+
+  ## Key Features
+
+
+  - Workplace sentiment analysis
+
+  - Labor market climate data
+
+  - DACH region insights
+
+
+  ## Pricing
+
+
+  Free to use.
+updated_at: 2026-11-29 04:00

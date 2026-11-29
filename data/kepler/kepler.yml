@@ -1,0 +1,28 @@
+name: Kepler
+description: Kepler is a ChatGPT app to save links and build AI memory. It saves
+  articles and links to a personal knowledge base you can query later.
+source_url: https://chatgpt.com/apps/kepler/asdk_app_69edd82715588191b446100d64d68e7d
+category: Partner Apps
+tags:
+  - link-saving
+  - knowledge-base
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Kepler is a ChatGPT app for saving links and building AI memory.
+
+  ## Features
+
+  - Article and link saving
+  - Personal knowledge base
+  - Knowledge base querying
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

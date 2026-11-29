@@ -1,0 +1,33 @@
+name: Bitdefender
+description: URL safety and threat checking. Check whether a suspicious URL is
+  safe before clicking it through ChatGPT.
+source_url: https://chatgpt.com/apps/bitdefender/asdk_app_69ae8d10d5b48191bd9eadb52dfcc22d
+category: Partner Apps
+tags:
+  - url-safety
+  - threat-checking
+  - cybersecurity
+markdown: >-
+  ## Overview
+
+
+  Bitdefender is a URL safety and threat checking app integrated with ChatGPT.
+  Users can check whether a suspicious URL is safe before clicking it.
+
+
+  ## Features
+
+
+  - URL safety checking
+
+  - Threat detection
+
+  - Suspicious link verification
+
+
+  ## Pricing
+
+
+  Free to use.
+brand: Bitdefender
+updated_at: 2026-11-29 04:00

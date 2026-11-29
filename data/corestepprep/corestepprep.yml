@@ -1,0 +1,28 @@
+name: CoreStepPrep
+description: "Personalized USMLE exam prep from ChatGPT. Use case: Practice
+  USMLE questions with a personalized study plan. Community App for medical exam
+  prep."
+source_url: https://chatgpt.com/apps/corestepprep/asdk_app_6a1501c985a08191b98745ae356e2db4
+category: Community Apps
+tags:
+  - Community Apps
+  - USMLE
+  - Medical
+  - Exam Prep
+featured: false
+markdown: |-
+  ## Overview
+
+  CoreStepPrep is a ChatGPT app for personalized USMLE exam prep.
+
+  ## Key Features
+
+  - Practice USMLE questions
+  - Personalized study plan
+  - Medical exam preparation
+
+  ## Pricing
+
+  Free.
+brand: CoreStepPrep
+updated_at: 2026-11-29 04:00

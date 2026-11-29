@@ -1,0 +1,33 @@
+name: QRCM
+description: A ChatGPT app that generates and customizes QR codes, creating
+  branded QR codes with custom styling and tracking. Built on the OpenAI Apps
+  SDK. Free to use within ChatGPT; no separate pricing listed.
+source_url: https://chatgpt.com/apps/qrcm
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  QRCM is a ChatGPT app for generating and customizing branded QR codes with
+  custom styling and tracking.
+
+
+  ## Features
+
+
+  - Generate QR codes
+
+  - Customize QR code styling
+
+  - Branded QR codes with tracking
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

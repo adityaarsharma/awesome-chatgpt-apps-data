@@ -1,0 +1,28 @@
+name: AI Proposal Maker
+description: AI Proposal Maker is a ChatGPT app that creates client proposals to
+  send. It drafts polished sales proposals ready to send to clients.
+source_url: https://chatgpt.com/apps/ai-proposal-maker/asdk_app_6a2ea4d58190819195f5e8b78735ba97
+category: Partner Apps
+tags:
+  - sales
+  - proposal-generation
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  AI Proposal Maker is a ChatGPT app that creates client-ready sales proposals.
+
+  ## Features
+
+  - Client proposal generation
+  - Polished sales proposal drafting
+  - Client-ready document output
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

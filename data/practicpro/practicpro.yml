@@ -1,0 +1,29 @@
+name: PracticPro
+description: PracticPro is a ChatGPT app for running your business from chat. It
+  manages clients, tasks, and operations for your business in one chat.
+  Available through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/practicpro/asdk_app_69dfe3803970819187d8db35d1082ea1
+category: Community Apps
+tags:
+  - business-management
+  - client-management
+featured: false
+markdown: |-
+  ## Overview
+
+  PracticPro is a ChatGPT app for running your business from chat.
+
+  ## Features
+
+  - Manage clients, tasks, and operations
+  - Run business from one chat
+  - Business management within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

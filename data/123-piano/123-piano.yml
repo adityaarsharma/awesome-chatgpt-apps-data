@@ -1,0 +1,35 @@
+name: 123 Piano
+description: An interactive piano in chat that lets users play notes and chords
+  directly inside ChatGPT. It is listed under Audio and Music in the community
+  ChatGPT apps directory. Pricing is determined by the service provider and is
+  not specified in the directory listing.
+source_url: https://chatgpt.com/apps/123-piano
+category: Community Apps
+tags:
+  - piano
+  - music
+featured: false
+markdown: >-
+  ## Overview
+
+
+  123 Piano is an interactive piano app built on OpenAI's Apps SDK. It lets
+  users play notes and chords directly inside ChatGPT.
+
+
+  ## Features
+
+
+  - Interactive piano in chat
+
+  - Play notes and chords
+
+  - Use case: piano playing
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

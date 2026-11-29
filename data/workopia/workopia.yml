@@ -1,0 +1,30 @@
+name: Workopia
+description: Job search and career advice platform for finding jobs, getting
+  career advice, and refining resumes.
+source_url: https://chatgpt.com/apps/workopia
+category: Community Apps
+tags:
+  - Job Search
+  - Career Advice
+  - Resumes
+featured: false
+markdown: |-
+  ## Overview
+
+  Workopia is a job search and career advice platform.
+
+  ## Features
+
+  - Find jobs
+  - Get career advice
+  - Refine resumes
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Workopia
+updated_at: 2026-11-29 04:01

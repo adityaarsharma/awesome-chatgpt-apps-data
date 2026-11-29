@@ -1,0 +1,35 @@
+name: DataAssist-IO
+description: An organizational data query app that enables asking questions to
+  query an organization's data. It is listed under Analytics and Data in the
+  community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/dataassist-io/asdk_app_6a26ec50353c8191b5774172b9a972cb
+category: Community Apps
+tags:
+  - organizational data
+  - data queries
+featured: false
+markdown: >-
+  ## Overview
+
+
+  DataAssist-IO is an organizational data query app built on OpenAI's Apps SDK.
+  It enables asking questions to query an organization's data.
+
+
+  ## Features
+
+
+  - Query organizational data
+
+  - Natural language questions
+
+  - Use case: organizational data queries
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

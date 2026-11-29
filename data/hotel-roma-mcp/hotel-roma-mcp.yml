@@ -1,0 +1,38 @@
+name: HOTEL ROMA MCP
+description: Hotel availability app for checking availability at Hotel Roma
+  Palmanova. Users can look up open dates and rooms for Hotel Roma in Palmanova
+  through ChatGPT.
+source_url: https://chatgpt.com/apps/hotel-roma-mcp/asdk_app_69fa4b9f4f508191b9756c7df69a0624
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Hotels
+  - Palmanova
+  - Availability
+featured: false
+markdown: >-
+  ## Overview
+
+
+  HOTEL ROMA MCP is a ChatGPT app that enables users to check availability at
+  Hotel Roma Palmanova.
+
+
+  ## Features
+
+
+  - Hotel availability check
+
+  - Open dates search
+
+  - Room availability lookup
+
+  - Hotel Roma Palmanova booking
+
+
+  ## Pricing
+
+
+  Pricing varies by room type and dates. Free to search; paid bookings.
+brand: HOTEL ROMA MCP
+updated_at: 2026-11-29 04:00

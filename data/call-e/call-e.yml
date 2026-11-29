@@ -1,0 +1,27 @@
+name: CALL-E
+description: Outbound voice agent platform for making phone calls for
+  verification and routine calls.
+source_url: https://airudder.com/botlab
+category: Partner Apps
+tags:
+  - voice-calls
+  - outbound
+  - phone-calls
+  - voice-agents
+featured: false
+markdown: |-
+  ## Overview
+
+  CALL-E is a platform for making outbound voice calls through AI agents.
+
+  ## Features
+
+  - Outbound voice calls
+  - Verification calls
+  - Routine call automation
+
+  ## Pricing
+
+  Paid service.
+brand: Airudder
+updated_at: 2026-11-29 04:00

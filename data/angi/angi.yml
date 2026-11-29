@@ -1,0 +1,32 @@
+name: Angi
+description: Platform for finding skilled local home-service pros. Helps users
+  discover and book contractors for home repairs, remodeling, cleaning, and
+  other home services.
+source_url: https://www.angi.com
+category: Partner Apps
+tags:
+  - Home Services
+  - Contractors
+  - Home Improvement
+featured: false
+markdown: |-
+  ## Overview
+
+  Angi is a platform for finding skilled local home-service professionals.
+
+  ## Features
+
+  - Find local home-service pros
+  - Book contractors for home repairs
+  - Remodeling and cleaning services
+  - Service provider directory
+
+  ## Pricing
+
+  Free to browse.
+
+  ## Deployment
+
+  Cloud-hosted web platform.
+brand: Angi
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,25 @@
+name: TickerSage
+description: Live stock and crypto data app for ChatGPT. Supports real-time
+  market data lookup.
+source_url: https://tickersage.com
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Stock Data
+  - Crypto Data
+  - Real-time Market Data
+featured: false
+markdown: |-
+  ## Overview
+
+  TickerSage is a ChatGPT app for live stock and crypto data.
+
+  ## Features
+
+  - Real-time market data lookup
+
+  ## Pricing
+
+  Pricing details are available on the website.
+updated_at: 2026-11-29 04:00

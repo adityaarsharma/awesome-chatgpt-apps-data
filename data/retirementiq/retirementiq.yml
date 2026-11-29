@@ -1,0 +1,25 @@
+name: RetirementIQ
+description: Retirement readiness scoring app for ChatGPT. Lets users score
+  retirement readiness and surface gaps in their plan.
+source_url: https://chatgpt.com/apps/retirementiq
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Retirement Readiness
+  - Retirement Planning
+featured: false
+markdown: |-
+  ## Overview
+
+  RetirementIQ is a ChatGPT app for retirement readiness scoring.
+
+  ## Features
+
+  - Score retirement readiness
+  - Surface gaps in plan
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

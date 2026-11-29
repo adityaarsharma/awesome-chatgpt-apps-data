@@ -1,0 +1,26 @@
+name: Boxoffice
+description: "Find theaters and movie times from ChatGPT. Use case: Movie
+  showtime and theater lookup. Partner App for movie showtimes."
+source_url: https://www.boxoffice.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Movies
+  - Showtimes
+  - Entertainment
+featured: false
+markdown: |-
+  ## Overview
+
+  Boxoffice is a ChatGPT app for finding theaters and movie times.
+
+  ## Key Features
+
+  - Movie showtime lookup
+  - Theater lookup
+
+  ## Pricing
+
+  Free.
+brand: Boxoffice
+updated_at: 2026-11-29 04:00

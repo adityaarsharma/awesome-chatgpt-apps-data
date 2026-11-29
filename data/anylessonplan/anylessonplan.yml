@@ -1,0 +1,27 @@
+name: AnyLessonPlan
+description: "Generate lesson plans from ChatGPT. Use case: Drafting structured
+  lesson plans for any topic and grade level. Community App for lesson
+  planning."
+source_url: https://chatgpt.com/apps/anylessonplan
+category: Community Apps
+tags:
+  - Community Apps
+  - Lesson Plans
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  AnyLessonPlan is a ChatGPT app for generating lesson plans.
+
+  ## Key Features
+
+  - Draft structured lesson plans
+  - Any topic
+  - Any grade level
+
+  ## Pricing
+
+  Free.
+brand: AnyLessonPlan
+updated_at: 2026-11-29 04:00

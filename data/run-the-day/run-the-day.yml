@@ -1,0 +1,29 @@
+name: Run The Day
+description: A ChatGPT app for finding running races and registering fast.
+  Search upcoming local races by distance and date, then register without
+  leaving the chat.
+source_url: https://chatgpt.com/apps/run-the-day/asdk_app_69a1473949b88191857ad88246d58c09
+category: Community Apps
+tags:
+  - running
+  - race-registration
+  - race-discovery
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  Run The Day is a ChatGPT app for finding and registering for running races.
+
+  ## Features
+
+  - Search upcoming local races by distance and date
+  - Register for races from chat
+  - Race discovery
+
+  ## Pricing
+
+  Free to use as a ChatGPT app; race registration fees apply.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

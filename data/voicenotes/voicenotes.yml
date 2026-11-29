@@ -1,0 +1,28 @@
+name: Voicenotes
+description: Voicenotes is a tool to interact with your Voicenotes. It captures
+  and interacts with personal voice notes via AI.
+source_url: https://voicenotes.com
+category: Partner Apps
+tags:
+  - voice-notes
+  - ai-interaction
+  - personal-notes
+markdown: |-
+  ## Overview
+
+  Voicenotes is a tool for interacting with your Voicenotes.
+
+  ## Features
+
+  - Voice note capture
+  - AI interaction with voice notes
+  - Personal voice notes management
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service.
+updated_at: 2026-11-29 04:00

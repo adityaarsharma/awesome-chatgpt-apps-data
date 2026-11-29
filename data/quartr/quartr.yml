@@ -1,0 +1,26 @@
+name: Quartr
+description: AI-powered company research app for ChatGPT. Supports earnings
+  calls, investor materials, and company research.
+source_url: https://quartr.com
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Company Research
+  - Earnings Calls
+featured: false
+markdown: |-
+  ## Overview
+
+  Quartr is a ChatGPT app for AI-powered company research.
+
+  ## Features
+
+  - Earnings calls
+  - Investor materials
+  - Company research
+
+  ## Pricing
+
+  Pricing details are available on the website.
+updated_at: 2026-11-29 04:00

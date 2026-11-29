@@ -1,0 +1,30 @@
+name: Jobs by Wizehire
+description: Wizehire-powered job search and apply platform for searching
+  openings posted via the Wizehire ATS used by 18,000+ small businesses.
+source_url: https://wizehire.com
+category: Partner Apps
+tags:
+  - Job Search
+  - ATS
+  - Small Business
+featured: false
+markdown: |-
+  ## Overview
+
+  Jobs by Wizehire is a Wizehire-powered job search and apply platform.
+
+  ## Features
+
+  - Search openings posted via Wizehire ATS
+  - Apply to jobs
+  - Used by 18,000+ small businesses
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted web platform.
+brand: Wizehire
+updated_at: 2026-11-29 04:00

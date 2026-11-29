@@ -1,0 +1,38 @@
+name: DrugBank
+description: Drug intelligence, interactions, and pharmacology lookup. Look up
+  drug-drug interactions, mechanisms, pharmacokinetics, and FDA label data
+  through ChatGPT.
+source_url: https://chatgpt.com/apps/drugbank/asdk_app_69de842128008191a89b8568406633d9
+category: Community Apps
+tags:
+  - drug-information
+  - pharmacology
+  - drug-interactions
+featured: false
+markdown: >-
+  ## Overview
+
+
+  DrugBank is a ChatGPT app for drug intelligence, interactions, and
+  pharmacology lookup. Users can look up drug-drug interactions, mechanisms,
+  pharmacokinetics, and FDA label data.
+
+
+  ## Key Features
+
+
+  - Drug-drug interaction lookup
+
+  - Pharmacology data
+
+  - FDA label information
+
+  - Pharmacokinetics data
+
+
+  ## Pricing
+
+
+  Free to use.
+brand: DrugBank
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,28 @@
+name: Read AI
+description: Read AI is a tool for meeting notes and conversational search. It
+  auto-generates meeting recaps and searches across past conversations.
+source_url: https://www.read.ai
+category: Partner Apps
+tags:
+  - meeting-notes
+  - conversational-search
+  - meeting-recaps
+markdown: |-
+  ## Overview
+
+  Read AI is a tool for meeting notes and conversational search.
+
+  ## Features
+
+  - Meeting recap auto-generation
+  - Conversation search
+  - Past conversation search
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service.
+updated_at: 2026-11-29 04:00

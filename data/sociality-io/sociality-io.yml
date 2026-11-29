@@ -1,0 +1,29 @@
+name: Sociality.io
+description: Sociality.io is a ChatGPT app to analyze social media data. It
+  pulls social media performance metrics and analyzes engagement across
+  channels.
+source_url: https://chatgpt.com/apps/sociality-io/asdk_app_6a2fd66dea448191989fe9b347da2f36
+category: Partner Apps
+tags:
+  - social-media-analytics
+  - engagement-analysis
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  Sociality.io is a ChatGPT app for analyzing social media data.
+
+  ## Features
+
+  - Social media performance metrics
+  - Engagement analysis across channels
+  - Social data analysis
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

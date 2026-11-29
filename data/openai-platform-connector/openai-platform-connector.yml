@@ -1,0 +1,27 @@
+name: OpenAI Platform Connector
+description: OpenAI API platform connector for creating an OpenAI API key after
+  connecting Platform.
+source_url: https://platform.openai.com
+category: Partner Apps
+tags:
+  - connector
+  - openai-api
+  - api-key
+  - developer-platform
+featured: false
+markdown: |-
+  ## Overview
+
+  OpenAI Platform Connector is an OpenAI Connector for API platform access.
+
+  ## Features
+
+  - OpenAI API key creation
+  - Platform connection
+  - Developer tools access
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: OpenAI
+updated_at: 2026-11-29 04:00

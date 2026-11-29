@@ -1,0 +1,33 @@
+name: MSDS Chain
+description: A ChatGPT app providing chemical safety data for labs, looking up
+  safety data sheets and handling guidance for lab chemicals. Built on the
+  OpenAI Apps SDK. Free to use within ChatGPT; no separate pricing listed.
+source_url: https://chatgpt.com/apps/msds-chain/asdk_app_6a1a6612e2b08191abe0fc3316f4e636
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  MSDS Chain is a ChatGPT app for looking up chemical safety data sheets and
+  handling guidance for lab chemicals.
+
+
+  ## Features
+
+
+  - Look up safety data sheets (SDS/MSDS)
+
+  - Chemical handling guidance
+
+  - Lab chemical safety data
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

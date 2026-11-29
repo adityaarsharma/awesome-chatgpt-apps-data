@@ -1,0 +1,29 @@
+name: StubHub
+description: A ChatGPT app for browsing events and finding tickets. Search for
+  concerts and games and find tickets to buy.
+source_url: https://chatgpt.com/apps/stubhub/asdk_app_69409265562881918da363fb751f0b2b
+category: Community Apps
+tags:
+  - event-tickets
+  - concert-tickets
+  - sports-tickets
+  - ticket-marketplace
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  StubHub is a ChatGPT app for browsing events and finding tickets.
+
+  ## Features
+
+  - Search for concerts and games
+  - Find tickets to buy
+  - Event ticket discovery
+
+  ## Pricing
+
+  Free to use as a ChatGPT app; ticket prices vary by event.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

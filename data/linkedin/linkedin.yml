@@ -1,0 +1,40 @@
+name: LinkedIn
+description: Professional network search and discovery platform for finding
+  candidates, recruiters, or contacts by role and company.
+source_url: https://www.linkedin.com
+category: Partner Apps
+tags:
+  - Professional Network
+  - Recruiting
+  - Social
+featured: false
+markdown: >-
+  ## Overview
+
+
+  LinkedIn is a professional network for searching and discovering candidates,
+  recruiters, or contacts.
+
+
+  ## Features
+
+
+  - Find candidates, recruiters, or contacts by role and company
+
+  - Professional networking
+
+  - Job search and recruitment
+
+
+  ## Pricing
+
+
+  Freemium.
+
+
+  ## Deployment
+
+
+  Cloud-hosted web platform.
+brand: LinkedIn
+updated_at: 2026-11-29 04:00

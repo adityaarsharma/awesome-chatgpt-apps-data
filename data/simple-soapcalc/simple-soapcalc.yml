@@ -1,0 +1,25 @@
+name: Simple SoapCalc
+description: A ChatGPT app providing a soap-making lye and oil calculator for
+  lye calculations. Built on the OpenAI Apps SDK. Free to use within ChatGPT; no
+  separate pricing listed.
+source_url: https://chatgpt.com/apps/simple-soapcalc
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: |-
+  ## Overview
+
+  Simple SoapCalc is a ChatGPT app for soap-making lye and oil calculations.
+
+  ## Features
+
+  - Soap-making lye calculator
+  - Oil calculations for soap making
+  - Trusted lye calculations
+
+  ## Pricing
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

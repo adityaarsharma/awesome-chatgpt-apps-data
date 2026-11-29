@@ -1,0 +1,27 @@
+name: Garchi CMS
+description: MCP-based content management system for managing CMS content via
+  natural language through an MCP server.
+source_url: https://chatgpt.com/apps/garchi-cms
+category: Community Apps
+tags:
+  - cms
+  - content-management
+  - mcp
+  - natural-language
+featured: false
+markdown: |-
+  ## Overview
+
+  Garchi CMS is a ChatGPT app for MCP-based content management.
+
+  ## Features
+
+  - CMS content management
+  - Natural language interface
+  - MCP server integration
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

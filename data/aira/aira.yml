@@ -1,0 +1,26 @@
+name: Aira
+description: Virtual receptionist call log reviewer for reviewing and
+  summarizing calls handled by your virtual receptionist through ChatGPT.
+source_url: https://chatgpt.com/apps/aira/asdk_app_6a18c052aaa881919f0066e4e62f3a79
+category: Community Apps
+tags:
+  - call-logs
+  - virtual-receptionist
+  - call-summary
+featured: false
+markdown: |-
+  ## Overview
+
+  Aira is a ChatGPT app for reviewing receptionist call logs.
+
+  ## Features
+
+  - Call log review
+  - Call summarization
+  - Virtual receptionist integration
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

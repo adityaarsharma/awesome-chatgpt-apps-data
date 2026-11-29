@@ -1,0 +1,38 @@
+name: MSCI
+description: An investment data and analytics app that pulls index and ESG data
+  for institutional portfolio research. It is listed under Analytics and Data in
+  the community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://www.msci.com
+category: Partner Apps
+tags:
+  - investment data
+  - ESG
+featured: false
+markdown: >-
+  ## Overview
+
+
+  MSCI is an investment data and analytics app built on OpenAI's Apps SDK. It
+  pulls index and ESG data for institutional portfolio research.
+
+
+  ## Features
+
+
+  - Index data
+
+  - ESG data
+
+  - Institutional portfolio research
+
+  - Use case: investment data and analytics
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: MSCI
+updated_at: 2026-11-29 04:00

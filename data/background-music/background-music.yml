@@ -1,0 +1,37 @@
+name: Background Music
+description: An ambient and focus music playback app that plays ambient
+  background music while working or relaxing. It is listed under Audio and Music
+  in the community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/background-music/asdk_app_6a23043f0aa48191aaecfc90cc2d317e
+category: Community Apps
+tags:
+  - background music
+  - focus music
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Background Music is an ambient and focus music playback app built on OpenAI's
+  Apps SDK. It plays ambient background music while working or relaxing.
+
+
+  ## Features
+
+
+  - Ambient music playback
+
+  - Focus music
+
+  - Background music
+
+  - Use case: background music
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

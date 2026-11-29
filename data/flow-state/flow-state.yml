@@ -1,0 +1,29 @@
+name: Flow State
+description: A ChatGPT app for building endurance training plans. Creates
+  structured running or cycling training plans for upcoming races.
+source_url: https://chatgpt.com/apps/flow-state/asdk_app_69fba9b0478081919b350556a92f0f77
+category: Community Apps
+tags:
+  - endurance-training
+  - running
+  - cycling
+  - race-planning
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  Flow State is a ChatGPT app for building endurance training plans.
+
+  ## Features
+
+  - Build structured running training plans
+  - Build structured cycling training plans
+  - Race preparation planning
+
+  ## Pricing
+
+  Free to use as a ChatGPT app.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

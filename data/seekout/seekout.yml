@@ -1,0 +1,40 @@
+name: SeekOut
+description: Talent sourcing platform for finding and sourcing candidates
+  matching role skills and building sourcing shortlists.
+source_url: https://chatgpt.com/apps/seekout/asdk_app_69f8dfd382048191829f4025e39c853e
+category: Partner Apps
+tags:
+  - Recruiting
+  - Talent Sourcing
+  - AI-Powered
+featured: false
+markdown: >-
+  ## Overview
+
+
+  SeekOut is a talent sourcing platform for finding candidates matching role
+  skills.
+
+
+  ## Features
+
+
+  - Search for candidates matching role skills
+
+  - Build sourcing shortlists
+
+  - Talent discovery and recruitment
+
+
+  ## Pricing
+
+
+  Not specified.
+
+
+  ## Deployment
+
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: SeekOut
+updated_at: 2026-11-29 04:00

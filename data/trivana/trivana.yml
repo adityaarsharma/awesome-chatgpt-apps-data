@@ -1,0 +1,27 @@
+name: Trivana
+description: "Hosted trivia game creator from ChatGPT. Use case: Create and host
+  trivia games for a group. Community App for trivia games."
+source_url: https://chatgpt.com/apps/trivana/asdk_app_6a0cee4e93ec8191ae6a7317c795621f
+category: Community Apps
+tags:
+  - Community Apps
+  - Trivia
+  - Games
+  - Entertainment
+featured: false
+markdown: |-
+  ## Overview
+
+  Trivana is a ChatGPT app for hosted trivia game creation.
+
+  ## Key Features
+
+  - Create trivia games
+  - Host trivia games
+  - For groups
+
+  ## Pricing
+
+  Free.
+brand: Trivana
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,25 @@
+name: Granatum Financeiro
+description: Business financial analysis app for ChatGPT. Lets users analyze
+  their company's cash flow and financial reports.
+source_url: https://chatgpt.com/apps/granatum-financeiro/asdk_app_6a32a7da351c81919db830cd602abcf5
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Business Financial Analysis
+  - Cash Flow
+featured: false
+markdown: |-
+  ## Overview
+
+  Granatum Financeiro is a ChatGPT app for business financial analysis.
+
+  ## Features
+
+  - Analyze company cash flow
+  - Review financial reports
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

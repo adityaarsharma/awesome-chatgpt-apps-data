@@ -1,0 +1,28 @@
+name: Edvoy
+description: "Study abroad guidance and applications from ChatGPT. Use case:
+  Find universities abroad and get help with the application process. Community
+  App for study abroad."
+source_url: https://chatgpt.com/apps/edvoy/asdk_app_6a070b4634bc81918ff5c8b6b7522644
+category: Community Apps
+tags:
+  - Community Apps
+  - Study Abroad
+  - Universities
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  Edvoy is a ChatGPT app for study abroad guidance and applications.
+
+  ## Key Features
+
+  - Find universities abroad
+  - Application process help
+  - Study abroad guidance
+
+  ## Pricing
+
+  Free.
+brand: Edvoy
+updated_at: 2026-11-29 04:00

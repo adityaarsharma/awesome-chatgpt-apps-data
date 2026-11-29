@@ -1,0 +1,29 @@
+name: ZZAIM
+description: "Korean K-12 lesson planner from ChatGPT. Use case: Plan K-12
+  lessons aligned to Korean curriculum standards. Community App for Korean
+  education."
+source_url: https://chatgpt.com/apps/zzaim
+category: Community Apps
+tags:
+  - Community Apps
+  - Korean
+  - K-12
+  - Lesson Planning
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  ZZAIM is a ChatGPT app for Korean K-12 lesson planning.
+
+  ## Key Features
+
+  - Plan K-12 lessons
+  - Korean curriculum standards
+  - Lesson planning
+
+  ## Pricing
+
+  Free.
+brand: ZZAIM
+updated_at: 2026-11-29 04:01

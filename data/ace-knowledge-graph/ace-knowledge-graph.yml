@@ -1,0 +1,27 @@
+name: Ace Knowledge Graph
+description: "Turn docs and topics to graphs from ChatGPT. Use case: Building
+  knowledge graphs from study material. Community App for knowledge
+  visualization."
+source_url: https://chatgpt.com/apps/ace-knowledge-graph
+category: Community Apps
+tags:
+  - Community Apps
+  - Knowledge Graph
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  Ace Knowledge Graph is a ChatGPT app for turning docs and topics into graphs.
+
+  ## Key Features
+
+  - Build knowledge graphs from study material
+  - Convert docs to graphs
+  - Convert topics to graphs
+
+  ## Pricing
+
+  Free.
+brand: Ace Knowledge Graph
+updated_at: 2026-11-29 04:00

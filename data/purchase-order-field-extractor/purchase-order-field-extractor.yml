@@ -1,0 +1,33 @@
+name: Purchase Order Field Extractor
+description: A ChatGPT app that extracts purchase order fields, pulling line
+  items and totals from a purchase order document. Built on the OpenAI Apps SDK.
+  Free to use within ChatGPT; no separate pricing listed.
+source_url: https://chatgpt.com/apps/purchase-order-field-extractor/asdk_app_6a1bdc98d8588191bf1799dbcbf81eba
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  Purchase Order Field Extractor is a ChatGPT app for pulling line items and
+  totals from purchase order documents.
+
+
+  ## Features
+
+
+  - Extract purchase order fields
+
+  - Pull line items and totals
+
+  - Purchase order data extraction
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

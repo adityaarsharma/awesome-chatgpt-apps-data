@@ -1,0 +1,35 @@
+name: Strive PDF Generator
+description: "LaTeX to PDF and math worksheet from ChatGPT. Use case: Generating
+  math worksheets and LaTeX-rendered PDFs. Partner App for math PDF generation."
+source_url: https://www.strivemath.com/pdf
+category: Partner Apps
+tags:
+  - Partner Apps
+  - PDF
+  - Math
+  - LaTeX
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Strive PDF Generator is a ChatGPT app for LaTeX to PDF conversion and math
+  worksheet generation.
+
+
+  ## Key Features
+
+
+  - LaTeX to PDF conversion
+
+  - Math worksheet generation
+
+  - PDF rendering
+
+
+  ## Pricing
+
+
+  Paid.
+brand: Strive
+updated_at: 2026-11-29 04:00

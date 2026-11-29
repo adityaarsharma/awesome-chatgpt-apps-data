@@ -1,0 +1,25 @@
+name: Mortgage IQ
+description: Mortgage rate and payment calculator app for ChatGPT. Lets users
+  get free rate comparisons and payment breakdowns for home loans.
+source_url: https://chatgpt.com/apps/mortgage-iq
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Mortgage
+  - Home Loans
+featured: false
+markdown: |-
+  ## Overview
+
+  Mortgage IQ is a ChatGPT app for mortgage rate and payment calculations.
+
+  ## Features
+
+  - Free rate comparisons
+  - Payment breakdowns for home loans
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

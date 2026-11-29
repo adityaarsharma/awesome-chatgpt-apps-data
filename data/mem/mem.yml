@@ -1,0 +1,28 @@
+name: Mem
+description: Mem is a tool to save and search notes and meetings. It provides
+  AI-organized notes and meeting transcript search.
+source_url: https://get.mem.ai
+category: Partner Apps
+tags:
+  - note-taking
+  - ai-organized-notes
+  - meeting-search
+markdown: |-
+  ## Overview
+
+  Mem is a tool for saving and searching notes and meetings.
+
+  ## Features
+
+  - AI-organized notes
+  - Meeting transcript search
+  - Note saving and searching
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based web service.
+updated_at: 2026-11-29 04:00

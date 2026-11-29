@@ -1,0 +1,27 @@
+name: Blossom
+description: "AI language diary from ChatGPT. Use case: Practicing language
+  journaling with AI feedback to improve fluency. Community App for language
+  learning."
+source_url: https://chatgpt.com/apps/blossom
+category: Community Apps
+tags:
+  - Community Apps
+  - Language
+  - Diary
+featured: false
+markdown: |-
+  ## Overview
+
+  Blossom is a ChatGPT app for AI language diary.
+
+  ## Key Features
+
+  - Language journaling
+  - AI feedback
+  - Improve fluency
+
+  ## Pricing
+
+  Free.
+brand: Blossom
+updated_at: 2026-11-29 04:00

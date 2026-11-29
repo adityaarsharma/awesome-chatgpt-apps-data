@@ -1,0 +1,29 @@
+name: Lugg
+description: On-demand movers and trucks platform for same-day moving and delivery help.
+source_url: https://lugg.com
+category: Partner Apps
+tags:
+  - Moving
+  - Delivery
+  - On-Demand
+featured: false
+markdown: |-
+  ## Overview
+
+  Lugg is an on-demand movers and trucks platform.
+
+  ## Features
+
+  - Same-day moving help
+  - Delivery assistance
+  - On-demand trucks and movers
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted web platform.
+brand: Lugg
+updated_at: 2026-11-29 04:00

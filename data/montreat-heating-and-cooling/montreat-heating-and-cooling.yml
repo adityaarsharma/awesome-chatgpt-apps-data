@@ -1,0 +1,31 @@
+name: Montreat Heating and Cooling
+description: HVAC pricing and booking platform for getting quotes for air
+  conditioning repair and scheduling technician visits.
+source_url: https://chatgpt.com/apps/montreat-heating-and-cooling/asdk_app_6a15b97fede88191a22ba908ec835b05
+category: Community Apps
+tags:
+  - HVAC
+  - Heating
+  - Cooling
+  - Booking
+featured: false
+markdown: |-
+  ## Overview
+
+  Montreat Heating and Cooling provides HVAC pricing and booking.
+
+  ## Features
+
+  - Get quotes for air conditioning repair
+  - Schedule technician visits
+  - HVAC service booking
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Montreat Heating and Cooling
+updated_at: 2026-11-29 04:00

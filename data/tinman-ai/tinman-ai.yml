@@ -1,0 +1,26 @@
+name: Tinman AI
+description: Complex loan scenario solver app for ChatGPT. Lets users work
+  through unusual mortgage and loan structuring questions.
+source_url: https://chatgpt.com/apps/tinman-ai
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Loan Scenarios
+  - Mortgage
+  - Loan Structuring
+featured: false
+markdown: |-
+  ## Overview
+
+  Tinman AI is a ChatGPT app for complex loan scenario solving.
+
+  ## Features
+
+  - Work through unusual mortgage questions
+  - Loan structuring questions
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

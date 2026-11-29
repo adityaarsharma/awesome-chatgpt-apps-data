@@ -1,0 +1,25 @@
+name: AgentCollect
+description: Query your accounts-receivable portfolio app for ChatGPT. Allows
+  users to ask questions about their AR and collections portfolio to prioritize
+  follow-ups.
+source_url: https://chatgpt.com/apps/agentcollect/asdk_app_6a3400e6f6548191896791fc84c02b85
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Accounts Receivable
+featured: false
+markdown: |-
+  ## Overview
+
+  AgentCollect is a ChatGPT app for querying accounts-receivable portfolios.
+
+  ## Features
+
+  - Query AR and collections portfolio
+  - Prioritize follow-ups
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

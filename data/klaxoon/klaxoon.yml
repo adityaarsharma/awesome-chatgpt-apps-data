@@ -1,0 +1,29 @@
+name: Klaxoon
+description: Collaboration whiteboard platform for reading, summarizing, and
+  updating collaboration whiteboards, preparing workshops, and turning board
+  content into structured tasks and summaries.
+source_url: https://klaxoon.com
+category: Partner Apps
+tags:
+  - collaboration
+  - whiteboards
+  - workshops
+  - summarization
+featured: false
+markdown: |-
+  ## Overview
+
+  Klaxoon is a collaboration platform for whiteboards and workshops.
+
+  ## Features
+
+  - Whiteboard reading and summarization
+  - Whiteboard updates
+  - Workshop preparation
+  - Board content to tasks
+
+  ## Pricing
+
+  Paid service.
+brand: Klaxoon
+updated_at: 2026-11-29 04:00

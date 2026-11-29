@@ -1,0 +1,27 @@
+name: Wayground
+description: "Create quizzes and flashcards from ChatGPT. Use case: Quiz and
+  flashcard generation for educators. Partner App for educators."
+source_url: https://wayground.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Quizzes
+  - Flashcards
+  - Educators
+featured: false
+markdown: |-
+  ## Overview
+
+  Wayground is a ChatGPT app for creating quizzes and flashcards.
+
+  ## Key Features
+
+  - Quiz generation
+  - Flashcard generation
+  - For educators
+
+  ## Pricing
+
+  Free.
+brand: Wayground
+updated_at: 2026-11-29 04:00

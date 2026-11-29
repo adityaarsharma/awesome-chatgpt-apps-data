@@ -1,0 +1,33 @@
+name: Key-Value Pair Extractor
+description: A ChatGPT app that extracts key-value pairs from text, pulling
+  structured key-value pairs out of unstructured text or documents. Built on the
+  OpenAI Apps SDK. Free to use within ChatGPT; no separate pricing listed.
+source_url: https://chatgpt.com/apps/key-value-pair-extractor/asdk_app_6a113c98a1048191bef4a057ea726ab7
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  Key-Value Pair Extractor is a ChatGPT app for extracting structured key-value
+  pairs from unstructured text or documents.
+
+
+  ## Features
+
+
+  - Extract key-value pairs from text
+
+  - Parse unstructured documents into pairs
+
+  - Structured data extraction within ChatGPT
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

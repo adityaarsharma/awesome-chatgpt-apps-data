@@ -1,0 +1,30 @@
+name: Innovist
+description: Innovist is a ChatGPT app for clean and transparent science. It
+  provides access to transparently sourced scientific information. Available
+  through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/innovist
+category: Community Apps
+tags:
+  - science
+  - transparent-research
+  - scientific-information
+featured: false
+markdown: |-
+  ## Overview
+
+  Innovist is a ChatGPT app for clean and transparent science.
+
+  ## Features
+
+  - Access transparently sourced scientific information
+  - Clean science
+  - Scientific information within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

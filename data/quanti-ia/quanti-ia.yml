@@ -1,0 +1,37 @@
+name: Quanti IA
+description: A marketing data warehouse query app that enables asking
+  natural-language questions against a marketing data warehouse. It is listed
+  under Analytics and Data in the community ChatGPT apps directory. Pricing is
+  determined by the service provider and is not specified in the directory
+  listing.
+source_url: https://chatgpt.com/apps/quanti-ia/asdk_app_69e0ace8682481919ed9bce7fb231a52
+category: Community Apps
+tags:
+  - marketing data warehouse
+  - natural language queries
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Quanti IA is a marketing data warehouse query app built on OpenAI's Apps SDK.
+  It enables asking natural-language questions against a marketing data
+  warehouse.
+
+
+  ## Features
+
+
+  - Query marketing data warehouse
+
+  - Natural language questions
+
+  - Use case: marketing data queries
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

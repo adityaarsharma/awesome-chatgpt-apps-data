@@ -1,0 +1,35 @@
+name: ShipStatic
+description: Deploy static websites instantly. Enables deploying a static
+  website and getting a live URL from chat through ChatGPT integration.
+source_url: https://chatgpt.com/apps/shipstatic/asdk_app_6a06f62b2f50819181136d58192063d1
+category: Hosting & Deployment
+tags:
+  - Deployment
+  - Static Websites
+  - AI-Powered
+markdown: >
+  ## Overview
+
+
+  ShipStatic enables deploying static websites instantly, allowing users to
+  deploy a static website and get a live URL from chat via ChatGPT.
+
+
+  ## Features
+
+
+  - Deploy static websites instantly
+
+  - Get a live URL
+
+  - From chat
+
+  - Integrated as a ChatGPT app connector
+
+
+  ## Pricing
+
+
+  Contact the vendor for pricing details.
+brand: ShipStatic
+updated_at: 2026-11-29 04:00

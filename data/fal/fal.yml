@@ -1,0 +1,33 @@
+name: Fal
+description: A generative AI media creation app that generates images or media
+  using Fal's AI models. It is listed under AI and ML in the community ChatGPT
+  apps directory. Pricing is determined by the service provider and is not
+  specified in the directory listing.
+source_url: https://chatgpt.com/apps/fal/asdk_app_6a19d5012d308191a00a48780f7dcdcc
+category: Community Apps
+tags:
+  - AI-Powered
+  - media generation
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Fal is a generative AI media creation app built on OpenAI's Apps SDK. It
+  generates images or media using Fal's AI models.
+
+
+  ## Features
+
+
+  - Generate images or media using Fal's AI models
+
+  - Use case: generative AI media creation
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

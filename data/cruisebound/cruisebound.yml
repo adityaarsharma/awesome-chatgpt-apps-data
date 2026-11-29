@@ -1,0 +1,41 @@
+name: Cruisebound
+description: Cruise booking platform app with deal aggregation for searching
+  ocean and river cruises across cruise lines. Users can compare deals and
+  itineraries through ChatGPT.
+source_url: https://www.cruisebound.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Cruise
+  - Travel
+  - Deal Aggregation
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Cruisebound is a ChatGPT app that enables users to search ocean and river
+  cruises across cruise lines, compare deals, and view itineraries.
+
+
+  ## Features
+
+
+  - Ocean cruise search
+
+  - River cruise search
+
+  - Cruise deal comparison
+
+  - Itinerary comparison
+
+  - Multi-cruise-line search
+
+
+  ## Pricing
+
+
+  Pricing varies by cruise line, itinerary, and cabin type. Free to search; paid
+  cruise bookings.
+brand: Cruisebound
+updated_at: 2026-11-29 04:00

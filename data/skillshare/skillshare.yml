@@ -1,0 +1,27 @@
+name: Skillshare
+description: "Find creative classes by chat from ChatGPT. Use case: Creative
+  skills classes and workshops. Partner App for creative education."
+source_url: https://www.skillshare.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Creative
+  - Classes
+  - Education
+featured: false
+markdown: |-
+  ## Overview
+
+  Skillshare is a ChatGPT app for finding creative classes.
+
+  ## Key Features
+
+  - Creative skills classes
+  - Workshops
+  - Class discovery
+
+  ## Pricing
+
+  Paid (subscription).
+brand: Skillshare
+updated_at: 2026-11-29 04:00

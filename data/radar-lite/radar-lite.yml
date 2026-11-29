@@ -1,0 +1,32 @@
+name: Radar Lite
+description: Check domain security posture. Scan a domain's email and DNS
+  security configuration for weaknesses through ChatGPT.
+source_url: https://chatgpt.com/apps/radar-lite/asdk_app_69d4ed7b2b1c8191a0ba97ee80d3b4db
+category: Partner Apps
+tags:
+  - domain-security
+  - dns-security
+  - email-security
+markdown: >-
+  ## Overview
+
+
+  Radar Lite is a ChatGPT app for checking domain security posture. Users can
+  scan a domain's email and DNS security configuration for weaknesses.
+
+
+  ## Features
+
+
+  - Domain security scanning
+
+  - Email security configuration check
+
+  - DNS security analysis
+
+
+  ## Pricing
+
+
+  Free to use.
+updated_at: 2026-11-29 04:00

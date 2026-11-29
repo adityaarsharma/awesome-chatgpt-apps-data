@@ -1,0 +1,26 @@
+name: Brex
+description: Automate expense workflows app for ChatGPT. Provides corporate
+  cards and expense management for startups.
+source_url: https://www.brex.com
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Expense Management
+  - Corporate Cards
+featured: false
+markdown: |-
+  ## Overview
+
+  Brex is a ChatGPT app for automating expense workflows.
+
+  ## Features
+
+  - Corporate cards
+  - Expense management for startups
+  - Expense workflow automation
+
+  ## Pricing
+
+  Pricing details are available on the website.
+updated_at: 2026-11-29 04:00

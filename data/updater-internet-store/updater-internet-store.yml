@@ -1,0 +1,30 @@
+name: Updater Internet Store
+description: A platform for finding internet and TV plans. ISP and TV plan
+  comparison for movers.
+source_url: https://updater.com
+category: Community Apps
+tags:
+  - internet
+  - tv-plans
+  - isp-comparison
+  - moving
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  Updater Internet Store is a platform for finding internet and TV plans.
+
+  ## Features
+
+  - ISP and TV plan comparison
+  - Plan discovery for movers
+  - Internet and TV service lookup
+
+  ## Pricing
+
+  Free to use; service plans are paid.
+brand: Updater
+brand_logo_url: https://updater.com/favicon.ico
+images: []
+updated_at: 2026-11-29 04:00

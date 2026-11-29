@@ -1,0 +1,26 @@
+name: Chessy
+description: "Play chess against ChatGPT from ChatGPT. Use case: Casual chess
+  matches with an LLM opponent. Community App for chess."
+source_url: https://chatgpt.com/apps/chessy
+category: Community Apps
+tags:
+  - Community Apps
+  - Chess
+  - Games
+  - AI Opponent
+featured: false
+markdown: |-
+  ## Overview
+
+  Chessy is a ChatGPT app for playing chess against ChatGPT.
+
+  ## Key Features
+
+  - Casual chess matches
+  - LLM opponent
+
+  ## Pricing
+
+  Free.
+brand: Chessy
+updated_at: 2026-11-29 04:00

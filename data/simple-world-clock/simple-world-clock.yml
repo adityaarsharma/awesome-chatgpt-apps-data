@@ -1,0 +1,33 @@
+name: Simple World Clock
+description: A ChatGPT app providing a world clock and time-zone lookup to check
+  the current time in any city worldwide. Built on the OpenAI Apps SDK. Free to
+  use within ChatGPT; no separate pricing listed.
+source_url: https://chatgpt.com/apps/simple-world-clock
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: >-
+  ## Overview
+
+
+  Simple World Clock is a ChatGPT app for world clock and time-zone lookups
+  across cities worldwide.
+
+
+  ## Features
+
+
+  - World clock
+
+  - Time-zone lookup
+
+  - Current time in any city
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,33 @@
+name: Streak
+description: CRM that lives inside Gmail. Provides inbox-native CRM and pipeline
+  management through ChatGPT integration.
+source_url: https://www.streak.com
+category: Partner Apps
+tags:
+  - CRM
+  - Gmail
+  - Pipeline
+markdown: >
+  ## Overview
+
+
+  Streak is a CRM that lives inside Gmail, providing inbox-native CRM and
+  pipeline management via ChatGPT.
+
+
+  ## Features
+
+
+  - Inbox-native CRM
+
+  - Pipeline management
+
+  - Gmail integration
+
+
+  ## Pricing
+
+
+  Contact the vendor for pricing details.
+brand: Streak
+updated_at: 2026-11-29 04:00

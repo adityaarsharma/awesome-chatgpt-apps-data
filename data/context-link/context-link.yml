@@ -1,0 +1,35 @@
+name: Context Link
+description: A business data query app that enables asking questions about
+  connected business data in plain language. It is listed under Analytics and
+  Data in the community ChatGPT apps directory. Pricing is determined by the
+  service provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/context-link/asdk_app_6943a31d7bb08191816ba15d2f88846c
+category: Community Apps
+tags:
+  - business data
+  - natural language queries
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Context Link is a business data query app built on OpenAI's Apps SDK. It
+  enables asking questions about connected business data in plain language.
+
+
+  ## Features
+
+
+  - Ask questions about connected business data
+
+  - Plain language queries
+
+  - Use case: business data queries
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

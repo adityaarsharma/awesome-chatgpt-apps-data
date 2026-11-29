@@ -1,0 +1,40 @@
+name: FoundRole
+description: Job search and application tracking platform. Enables users to
+  search job openings and track application progress in one place.
+source_url: https://chatgpt.com/apps/foundrole/asdk_app_6a21bbefe8bc81919d395e1b9e90b91d
+category: Community Apps
+tags:
+  - Job Search
+  - Application Tracking
+  - Careers
+featured: false
+markdown: >-
+  ## Overview
+
+
+  FoundRole helps users search job openings and track their application
+  progress.
+
+
+  ## Features
+
+
+  - Search job openings
+
+  - Track application progress
+
+  - Centralized job search management
+
+
+  ## Pricing
+
+
+  Not specified.
+
+
+  ## Deployment
+
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: FoundRole
+updated_at: 2026-11-29 04:00

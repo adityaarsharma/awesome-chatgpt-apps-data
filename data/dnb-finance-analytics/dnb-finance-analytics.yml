@@ -1,0 +1,37 @@
+name: D&B Finance Analytics
+description: Business credit and risk intelligence app for ChatGPT. Supports
+  querying the D&B Commercial Graph for due diligence, credit decisions, and
+  counterparty risk.
+source_url: https://www.dnb.com/en-us/products/dnb-credit-intelligence.html
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Business Credit
+  - Risk Intelligence
+featured: false
+markdown: >-
+  ## Overview
+
+
+  D&B Finance Analytics is a ChatGPT app for business credit and risk
+  intelligence.
+
+
+  ## Features
+
+
+  - Query D&B Commercial Graph
+
+  - Due diligence
+
+  - Credit decisions
+
+  - Counterparty risk
+
+
+  ## Pricing
+
+
+  Pricing details are available on the website.
+updated_at: 2026-11-29 04:00

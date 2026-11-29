@@ -1,0 +1,25 @@
+name: NP Ledger
+description: Nonprofit fund accounting app for ChatGPT. Lets users track
+  restricted funds and generate nonprofit accounting reports.
+source_url: https://chatgpt.com/apps/np-ledger/asdk_app_6a2c8e7b24688191812a1d7c533e417f
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Nonprofit Accounting
+  - Fund Accounting
+featured: false
+markdown: |-
+  ## Overview
+
+  NP Ledger is a ChatGPT app for nonprofit fund accounting.
+
+  ## Features
+
+  - Track restricted funds
+  - Generate nonprofit accounting reports
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,26 @@
+name: Teams Connector
+description: Microsoft Teams chat connector for looking up chats and messages.
+source_url: https://www.microsoft.com/microsoft-teams
+category: Partner Apps
+tags:
+  - connector
+  - microsoft-teams
+  - chat
+  - messages
+featured: false
+markdown: |-
+  ## Overview
+
+  Teams Connector is an OpenAI Connector for Microsoft Teams chat access.
+
+  ## Features
+
+  - Chat lookup
+  - Message retrieval
+  - Microsoft Teams integration
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: Microsoft
+updated_at: 2026-11-29 04:00

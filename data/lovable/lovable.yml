@@ -1,0 +1,27 @@
+name: Lovable
+description: Prompt-to-app generation platform for building apps and websites
+  with full-stack output.
+source_url: https://lovable.dev
+category: Partner Apps
+tags:
+  - app-builder
+  - website-builder
+  - prompt-to-app
+  - full-stack
+featured: false
+markdown: |-
+  ## Overview
+
+  Lovable is a prompt-to-app generation platform.
+
+  ## Features
+
+  - Prompt-to-app generation
+  - Full-stack output
+  - App and website building
+
+  ## Pricing
+
+  Paid service.
+brand: Lovable
+updated_at: 2026-11-29 04:00

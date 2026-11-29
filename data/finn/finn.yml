@@ -1,0 +1,26 @@
+name: FINN
+description: Car subscription service that lets users browse car subscription
+  options and arrange flexible leases through ChatGPT.
+source_url: https://chatgpt.com/apps/finn/asdk_app_69a957610170819189c91507fa3ed4b7
+category: Community Apps
+tags:
+  - automotive
+  - car-subscription
+  - leasing
+featured: false
+markdown: |-
+  ## Overview
+
+  FINN is a car subscription service integrated with ChatGPT.
+
+  ## Features
+
+  - Car subscription browsing
+  - Flexible lease arrangement
+  - Vehicle subscription options
+
+  ## Pricing
+
+  Paid subscription service.
+brand: FINN
+updated_at: 2026-11-29 04:00

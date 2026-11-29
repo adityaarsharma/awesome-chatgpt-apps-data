@@ -1,0 +1,30 @@
+name: Laundryheap
+description: Platform for booking laundry and dry cleaning pickups. Enables
+  users to schedule laundry pickup and delivery time from chat.
+source_url: https://chatgpt.com/apps/laundryheap/asdk_app_6992c6ed041881919acdff0663c78164
+category: Community Apps
+tags:
+  - Laundry
+  - Dry Cleaning
+  - Booking
+featured: false
+markdown: |-
+  ## Overview
+
+  Laundryheap is a platform for booking laundry and dry cleaning pickups.
+
+  ## Features
+
+  - Schedule laundry pickup
+  - Book dry cleaning delivery
+  - Laundry service scheduling
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Laundryheap
+updated_at: 2026-11-29 04:00

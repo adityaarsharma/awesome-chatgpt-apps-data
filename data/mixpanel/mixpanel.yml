@@ -1,0 +1,39 @@
+name: Mixpanel
+description: A product analytics app that enables event-based product analytics,
+  cohorts, and retention analysis. It is listed under Analytics and Data in the
+  community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://mixpanel.com
+category: Partner Apps
+tags:
+  - product analytics
+  - cohorts
+  - retention
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Mixpanel is a product analytics app built on OpenAI's Apps SDK. It enables
+  event-based product analytics, cohorts, and retention analysis.
+
+
+  ## Features
+
+
+  - Event-based product analytics
+
+  - Cohorts
+
+  - Retention analysis
+
+  - Use case: product analytics
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Mixpanel
+updated_at: 2026-11-29 04:00

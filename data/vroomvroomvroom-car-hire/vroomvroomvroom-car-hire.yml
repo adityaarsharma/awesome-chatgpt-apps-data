@@ -1,0 +1,25 @@
+name: VroomVroomVroom - Car Hire
+description: Car rental comparison service for comparing rental car prices across providers.
+source_url: https://chatgpt.com/apps/vroomvroomvroom
+category: Community Apps
+tags:
+  - automotive
+  - car-rental
+  - price-comparison
+featured: false
+markdown: |-
+  ## Overview
+
+  VroomVroomVroom is a ChatGPT app for comparing car rental prices.
+
+  ## Features
+
+  - Car rental price comparison
+  - Multiple provider comparison
+  - Rental car search
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: VroomVroomVroom
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,26 @@
+name: ConvertAPI
+description: "File conversion and PDF tools from ChatGPT. Use case: Convert
+  files between formats and manipulate PDFs. Partner App for file conversion."
+source_url: https://chatgpt.com/apps/convertapi/asdk_app_6a17fa4d3fb88191b6883b3ea98dd68f
+category: Partner Apps
+tags:
+  - Partner Apps
+  - File Conversion
+  - PDF
+featured: false
+markdown: |-
+  ## Overview
+
+  ConvertAPI is a ChatGPT app for file conversion and PDF manipulation.
+
+  ## Key Features
+
+  - Convert files between formats
+  - Manipulate PDFs
+  - File conversion tools
+
+  ## Pricing
+
+  Paid.
+brand: ConvertAPI
+updated_at: 2026-11-29 04:00

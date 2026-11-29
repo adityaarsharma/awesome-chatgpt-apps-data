@@ -1,0 +1,35 @@
+name: Facile.it Energia
+description: A service to compare gas and electricity offers in Italy, used for
+  comparing energy offers. Official website is facile.it. Paid/commercial
+  service; pricing varies by offer.
+source_url: https://www.facile.it
+category: Partner Apps
+tags:
+  - Paid
+  - API
+  - AI-Powered
+markdown: >-
+  ## Overview
+
+
+  Facile.it Energia is an Italian service for comparing gas and electricity
+  offers.
+
+
+  ## Features
+
+
+  - Compare gas offers in Italy
+
+  - Compare electricity offers in Italy
+
+  - Energy offer comparison
+
+
+  ## Pricing
+
+
+  Commercial/paid comparison service; pricing varies by energy offer and
+  provider.
+brand: Facile.it
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,28 @@
+name: MindMap
+description: MindMap is a ChatGPT app to create mind map diagrams. It generates
+  mind map diagrams from topics or notes.
+source_url: https://chatgpt.com/apps/mindmap
+category: Partner Apps
+tags:
+  - mind-mapping
+  - diagram-creation
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  MindMap is a ChatGPT app for creating mind map diagrams.
+
+  ## Features
+
+  - Mind map diagram generation
+  - Topic to mind map conversion
+  - Note to mind map conversion
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,39 @@
+name: MotionHub
+description: MotionHub is a ChatGPT app for workspace control connector. It
+  manages MotionHub projects and tasks via chat. Available through the ChatGPT
+  apps platform.
+source_url: https://chatgpt.com/apps/motionhub
+category: Community Apps
+tags:
+  - workspace-control
+  - project-management
+featured: false
+markdown: >-
+  ## Overview
+
+
+  MotionHub is a ChatGPT app for workspace control and project management via
+  chat.
+
+
+  ## Features
+
+
+  - Manage MotionHub projects and tasks
+
+  - Workspace control connector
+
+  - Project management within ChatGPT
+
+
+  ## Pricing
+
+
+  Pricing information not available on the source page.
+
+
+  ## Deployment
+
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,30 @@
+name: OriginalVoices
+description: OriginalVoices is a ChatGPT app for human-sourced expert insight.
+  It provides qualitative input from real practitioners on a topic or question.
+  Available through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/originalvoices
+category: Community Apps
+tags:
+  - expert-insight
+  - qualitative-research
+  - practitioners
+featured: false
+markdown: |-
+  ## Overview
+
+  OriginalVoices is a ChatGPT app for human-sourced expert insight.
+
+  ## Features
+
+  - Qualitative input from real practitioners
+  - Expert insight on topics or questions
+  - Human-sourced insight within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

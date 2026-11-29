@@ -1,0 +1,25 @@
+name: TracX Logis
+description: A ChatGPT app for shipment tracking and freight booking, tracking
+  shipments and booking global freight. Built on the OpenAI Apps SDK. Free to
+  use within ChatGPT; no separate pricing listed.
+source_url: https://chatgpt.com/apps/tracx-logis/asdk_app_69f17238be6881918aba65470bb66854
+category: Community Apps
+tags:
+  - Free Plan
+  - AI-Powered
+  - Utilities
+markdown: |-
+  ## Overview
+
+  TracX Logis is a ChatGPT app for shipment tracking and global freight booking.
+
+  ## Features
+
+  - Track shipments
+  - Book global freight
+  - Shipment and freight management
+
+  ## Pricing
+
+  Free to use within ChatGPT; no separate pricing listed on the app page.
+updated_at: 2026-11-29 04:00

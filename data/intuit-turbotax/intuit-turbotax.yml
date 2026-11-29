@@ -1,0 +1,25 @@
+name: Intuit TurboTax
+description: Tax estimates, prep, and experts app for ChatGPT. Provides tax
+  filing assistance and expert review.
+source_url: https://turbotax.intuit.com
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Tax Filing
+  - Tax Preparation
+featured: false
+markdown: |-
+  ## Overview
+
+  Intuit TurboTax is a ChatGPT app for tax estimates, prep, and experts.
+
+  ## Features
+
+  - Tax filing assistance
+  - Expert review
+
+  ## Pricing
+
+  Pricing details are available on the website.
+updated_at: 2026-11-29 04:00

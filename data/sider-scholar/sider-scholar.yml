@@ -1,0 +1,32 @@
+name: Sider Scholar
+description: Sider Scholar is a platform for searching 350M+ papers, saving, and
+  chatting with papers. It provides scholarly search, save, and chat with
+  papers. The platform is available at sider.ai/scholar.
+source_url: https://sider.ai/scholar
+category: Partner Apps
+tags:
+  - scholarly-search
+  - paper-chat
+  - research-papers
+featured: false
+markdown: |-
+  ## Overview
+
+  Sider Scholar is a platform for scholarly search, save, and chat with papers.
+
+  ## Features
+
+  - Search 350M+ papers
+  - Save papers
+  - Chat with papers
+  - Scholarly search
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based SaaS platform.
+brand: Sider
+updated_at: 2026-11-29 04:00

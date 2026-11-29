@@ -1,0 +1,30 @@
+name: SparkSpot
+description: Platform for finding parking spots. Enables parking spot discovery
+  and reservations.
+source_url: https://sparkspot.be
+category: Partner Apps
+tags:
+  - Parking
+  - Reservation
+  - Local Services
+featured: false
+markdown: |-
+  ## Overview
+
+  SparkSpot is a platform for finding and reserving parking spots.
+
+  ## Features
+
+  - Parking spot discovery
+  - Parking reservations
+  - Local parking services
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted web platform.
+brand: SparkSpot
+updated_at: 2026-11-29 04:00

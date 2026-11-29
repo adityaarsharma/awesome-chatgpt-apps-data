@@ -1,0 +1,29 @@
+name: Bandsintown
+description: "Live music discovery — concerts, tour dates, and ticket info from
+  ChatGPT. Use case: Personalized concert recommendations, tour-date alerts for
+  favorite artists, ticket purchase routing. Partner App for music discovery."
+source_url: https://www.bandsintown.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Music
+  - Concerts
+  - Entertainment
+featured: false
+markdown: |-
+  ## Overview
+
+  Bandsintown is a ChatGPT app for live music discovery.
+
+  ## Key Features
+
+  - Concert recommendations
+  - Tour dates
+  - Ticket info
+  - Ticket purchase routing
+
+  ## Pricing
+
+  Free.
+brand: Bandsintown
+updated_at: 2026-11-29 04:00

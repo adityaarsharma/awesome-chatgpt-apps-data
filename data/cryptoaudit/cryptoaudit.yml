@@ -1,0 +1,25 @@
+name: CryptoAudit
+description: On-chain analytics and crypto market checks app for ChatGPT. A
+  crypto market analysis tool.
+source_url: https://chatgpt.com/apps/cryptoaudit
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Crypto
+  - On-chain Analytics
+featured: false
+markdown: |-
+  ## Overview
+
+  CryptoAudit is a ChatGPT app for on-chain analytics and crypto market checks.
+
+  ## Features
+
+  - Crypto market analysis
+  - On-chain analytics
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

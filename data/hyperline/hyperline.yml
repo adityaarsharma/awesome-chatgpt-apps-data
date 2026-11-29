@@ -1,0 +1,27 @@
+name: Hyperline
+description: CPQ, billing, and revenue management app for ChatGPT. Lets users
+  generate quotes, manage subscription billing, and track revenue.
+source_url: https://chatgpt.com/apps/hyperline/asdk_app_6a1da415f0908191b74b5b89f9546b4f
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - CPQ
+  - Billing
+  - Revenue Management
+featured: false
+markdown: |-
+  ## Overview
+
+  Hyperline is a ChatGPT app for CPQ, billing, and revenue management.
+
+  ## Features
+
+  - Generate quotes
+  - Manage subscription billing
+  - Track revenue
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

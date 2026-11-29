@@ -1,0 +1,29 @@
+name: Timebook
+description: Timebook is a ChatGPT app for billable time tracking. It logs and
+  reviews billable hours across projects. Available through the ChatGPT apps
+  platform.
+source_url: https://chatgpt.com/apps/timebook/asdk_app_6a00269ef3bc8191b4238be56cffcbaa
+category: Community Apps
+tags:
+  - time-tracking
+  - billable-hours
+featured: false
+markdown: |-
+  ## Overview
+
+  Timebook is a ChatGPT app for billable time tracking.
+
+  ## Features
+
+  - Log and review billable hours
+  - Track time across projects
+  - Time tracking within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

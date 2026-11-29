@@ -1,0 +1,30 @@
+name: MYCOlive
+description: MYCOlive is a ChatGPT app for home rental marketplace. It searches
+  rental listings and connects with landlords. Available through the ChatGPT
+  apps platform.
+source_url: https://chatgpt.com/apps/mycolive
+category: Community Apps
+tags:
+  - rental-marketplace
+  - home-rental
+  - landlord-connection
+featured: false
+markdown: |-
+  ## Overview
+
+  MYCOlive is a ChatGPT app for home rental marketplace.
+
+  ## Features
+
+  - Search rental listings
+  - Connect with landlords
+  - Home rental marketplace within ChatGPT
+
+  ## Pricing
+
+  Pricing information not available on the source page.
+
+  ## Deployment
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

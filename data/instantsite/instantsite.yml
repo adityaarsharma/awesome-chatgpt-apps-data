@@ -1,0 +1,26 @@
+name: InstantSite
+description: Website builder for generating a working website from a short
+  description of your business through ChatGPT.
+source_url: https://chatgpt.com/apps/instantsite/asdk_app_694ae02d15d4819184a0dd83b23fffb7
+category: Community Apps
+tags:
+  - website-builder
+  - ai-generated
+  - business-website
+featured: false
+markdown: |-
+  ## Overview
+
+  InstantSite is a ChatGPT app for building websites in seconds.
+
+  ## Features
+
+  - Website generation
+  - Business description input
+  - Working website output
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

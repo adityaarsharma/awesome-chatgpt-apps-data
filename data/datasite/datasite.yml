@@ -1,0 +1,29 @@
+name: Datasite
+description: "Virtual data rooms for M&A and dealmaking from ChatGPT. Use case:
+  Diligence document management, deal pipeline tracking, AI-powered redaction
+  across deal artifacts. Partner App for virtual data rooms."
+source_url: https://datasite.com
+category: Partner Apps
+tags:
+  - Partner Apps
+  - M&A
+  - Virtual Data Room
+  - Enterprise
+featured: false
+markdown: |-
+  ## Overview
+
+  Datasite is a ChatGPT app for virtual data rooms used in M&A and dealmaking.
+
+  ## Key Features
+
+  - Virtual data rooms for M&A
+  - Diligence document management
+  - Deal pipeline tracking
+  - AI-powered redaction across deal artifacts
+
+  ## Pricing
+
+  Paid (Enterprise).
+brand: Datasite
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,25 @@
+name: Kova
+description: Keep investments aligned to strategy app for ChatGPT. Lets users
+  check whether their portfolio holdings still match their investment strategy.
+source_url: https://chatgpt.com/apps/kova/asdk_app_6a24c5960aac81919da9dd774c404f90
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Investment Strategy
+  - Portfolio Alignment
+featured: false
+markdown: |-
+  ## Overview
+
+  Kova is a ChatGPT app for keeping investments aligned to strategy.
+
+  ## Features
+
+  - Check portfolio holdings alignment
+  - Investment strategy review
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

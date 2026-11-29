@@ -1,0 +1,28 @@
+name: memorystore.in
+description: memorystore.in is a ChatGPT app to search your saved short videos.
+  It finds and recalls short videos you've saved.
+source_url: https://chatgpt.com/apps/memorystore-in/asdk_app_69e5d4869c148191aa5cf405cdbd0fc6
+category: Partner Apps
+tags:
+  - video-search
+  - saved-videos
+  - AI-Powered
+markdown: |-
+  ## Overview
+
+  memorystore.in is a ChatGPT app for searching saved short videos.
+
+  ## Features
+
+  - Saved short video search
+  - Video recall
+  - Video memory management
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

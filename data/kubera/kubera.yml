@@ -1,0 +1,31 @@
+name: Kubera
+description: Net-worth tracker for self-managed wealth app for ChatGPT.
+  Aggregates bank, brokerage, crypto, real-estate, and alt assets into one
+  balance sheet with allocation insights and benchmarks.
+source_url: https://www.kubera.com
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Net Worth
+  - Wealth Tracking
+featured: false
+markdown: |-
+  ## Overview
+
+  Kubera is a ChatGPT app for net-worth tracking for self-managed wealth.
+
+  ## Features
+
+  - Aggregate bank assets
+  - Aggregate brokerage assets
+  - Aggregate crypto assets
+  - Aggregate real-estate assets
+  - Aggregate alt assets
+  - Allocation insights
+  - Benchmarks
+
+  ## Pricing
+
+  Pricing details are available on the website.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,35 @@
+name: Finances Connector
+description: First-party OpenAI financial accounts connector for securely
+  connecting accounts to get personalized financial insights.
+source_url: https://chatgpt.com/connectors
+category: Partner Apps
+tags:
+  - connector
+  - finance
+  - financial-accounts
+  - personal-insights
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Finances Connector is a first-party OpenAI connector for financial account
+  integration.
+
+
+  ## Features
+
+
+  - Secure account connection
+
+  - Personalized financial insights
+
+  - Financial data access
+
+
+  ## Pricing
+
+
+  Free to use within ChatGPT.
+brand: OpenAI
+updated_at: 2026-11-29 04:00

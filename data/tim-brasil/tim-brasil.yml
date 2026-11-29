@@ -1,0 +1,29 @@
+name: TIM Brasil
+description: A ChatGPT app for Brazilian mobile carrier services. Check plans
+  and account info for TIM mobile service in Brazil.
+source_url: https://chatgpt.com/apps/tim-brasil/asdk_app_6a209ccc3df881919c7046091d790d8e
+category: Community Apps
+tags:
+  - mobile-carrier
+  - brazil
+  - telecom
+  - account-info
+  - free
+featured: false
+markdown: |-
+  ## Overview
+
+  TIM Brasil is a ChatGPT app for Brazilian mobile carrier services.
+
+  ## Features
+
+  - Check TIM mobile plans
+  - View account information
+  - Brazilian mobile service support
+
+  ## Pricing
+
+  Free to use as a ChatGPT app; mobile service is paid.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 04:00

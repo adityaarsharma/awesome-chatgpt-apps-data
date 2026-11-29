@@ -1,0 +1,28 @@
+name: Fattal
+description: Fattal hotels app for finding and booking Fattal hotels. Users can
+  search for and book a stay at a Fattal hotel through ChatGPT.
+source_url: https://chatgpt.com/apps/fattal/asdk_app_69f8cf01dd8881919e6c8518af5451b7
+category: Partner Apps
+tags:
+  - Partner Apps
+  - Hotels
+  - Fattal
+  - Booking
+featured: false
+markdown: |-
+  ## Overview
+
+  Fattal is a ChatGPT app that enables users to find and book Fattal hotels.
+
+  ## Features
+
+  - Fattal hotel search
+  - Hotel booking
+  - Fattal accommodation reservation
+  - Hotel stay booking
+
+  ## Pricing
+
+  Pricing varies by property and dates. Free to search; paid bookings.
+brand: Fattal
+updated_at: 2026-11-29 04:00

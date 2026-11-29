@@ -1,0 +1,26 @@
+name: Qminder
+description: Queue and appointment management platform for managing customer
+  queues and booking appointments for a location.
+source_url: https://chatgpt.com/apps/qminder/asdk_app_695b8d2700f48191a180a205ba0194b9
+category: Community Apps
+tags:
+  - queue-management
+  - appointments
+  - customer-service
+featured: false
+markdown: |-
+  ## Overview
+
+  Qminder is a ChatGPT app for queue and appointment management.
+
+  ## Features
+
+  - Customer queue management
+  - Appointment booking
+  - Location-based scheduling
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: Qminder
+updated_at: 2026-11-29 04:00

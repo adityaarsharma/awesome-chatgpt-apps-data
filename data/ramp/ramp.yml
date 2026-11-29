@@ -1,0 +1,27 @@
+name: Ramp
+description: Automate finance tasks app for ChatGPT. Provides corporate cards,
+  expense management, and finance automation.
+source_url: https://ramp.com
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Expense Management
+  - Corporate Cards
+  - Finance Automation
+featured: false
+markdown: |-
+  ## Overview
+
+  Ramp is a ChatGPT app for automating finance tasks.
+
+  ## Features
+
+  - Corporate cards
+  - Expense management
+  - Finance automation
+
+  ## Pricing
+
+  Pricing details are available on the website.
+updated_at: 2026-11-29 04:00

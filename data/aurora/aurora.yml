@@ -1,0 +1,30 @@
+name: Aurora
+description: eDiscovery data access platform for querying and retrieving case
+  data from Consilio eDiscovery environments.
+source_url: https://chatgpt.com/apps/aurora/asdk_app_6a271a3048848191bc4bb54e66eafef9
+category: Community Apps
+tags:
+  - eDiscovery
+  - Legal
+  - Case Data
+featured: false
+markdown: |-
+  ## Overview
+
+  Aurora provides access to Consilio eDiscovery data for legal teams.
+
+  ## Features
+
+  - Query and retrieve case data
+  - Access Consilio eDiscovery environment
+  - Legal data retrieval
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Aurora
+updated_at: 2026-11-29 04:00

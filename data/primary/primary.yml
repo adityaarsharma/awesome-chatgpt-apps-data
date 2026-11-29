@@ -1,0 +1,24 @@
+name: Primary
+description: Financial markets data integration app for ChatGPT. Lets users
+  access financial market data through the Primary integration.
+source_url: https://chatgpt.com/apps/primary/asdk_app_69ca0ccd449c8191b0c839836a75b5f0
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Financial Markets Data
+  - Integration
+featured: false
+markdown: |-
+  ## Overview
+
+  Primary is a ChatGPT app for financial markets data integration.
+
+  ## Features
+
+  - Access financial market data
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

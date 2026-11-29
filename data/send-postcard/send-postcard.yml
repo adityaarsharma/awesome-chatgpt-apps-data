@@ -1,0 +1,27 @@
+name: Send Postcard
+description: Physical postcard design and mailing service for designing a
+  postcard, adding a message, and having it printed and mailed to a recipient.
+source_url: https://chatgpt.com/apps/send-postcard/asdk_app_6a313a923fc4819181da310cc03c4166
+category: Community Apps
+tags:
+  - postcards
+  - physical-mail
+  - printing
+  - mailing
+featured: false
+markdown: |-
+  ## Overview
+
+  Send Postcard is a ChatGPT app for designing and mailing physical postcards.
+
+  ## Features
+
+  - Postcard design
+  - Message addition
+  - Printing and mailing
+
+  ## Pricing
+
+  Free to use within ChatGPT.
+brand: ""
+updated_at: 2026-11-29 04:00

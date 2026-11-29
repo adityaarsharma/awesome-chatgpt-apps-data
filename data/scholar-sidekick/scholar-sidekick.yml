@@ -1,0 +1,42 @@
+name: Scholar Sidekick
+description: Scholar Sidekick is a ChatGPT app for verifying, formatting, and
+  citing papers. It checks citations, formats references, and verifies sources
+  for academic papers. Available through the ChatGPT apps platform.
+source_url: https://chatgpt.com/apps/scholar-sidekick/asdk_app_6a1cfe08d3a081919ed00f619418c457
+category: Community Apps
+tags:
+  - citation-verification
+  - academic-writing
+  - reference-formatting
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Scholar Sidekick is a ChatGPT app for verifying, formatting, and citing
+  papers.
+
+
+  ## Features
+
+
+  - Check citations
+
+  - Format references
+
+  - Verify sources for academic papers
+
+  - Citation management within ChatGPT
+
+
+  ## Pricing
+
+
+  Pricing information not available on the source page.
+
+
+  ## Deployment
+
+
+  Cloud-based via ChatGPT platform.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,40 @@
+name: Alation
+description: An enterprise data catalog context app that enables searching
+  catalog assets, auditing table metadata, and tracing data lineage from chat.
+  It is listed under Analytics and Data in the community ChatGPT apps directory.
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+source_url: https://chatgpt.com/apps/alation
+category: Partner Apps
+tags:
+  - data catalog
+  - metadata
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Alation is an enterprise data catalog context app built on OpenAI's Apps SDK.
+  It enables searching catalog assets, auditing table metadata, and tracing data
+  lineage from chat.
+
+
+  ## Features
+
+
+  - Search catalog assets
+
+  - Audit table metadata
+
+  - Trace data lineage from chat
+
+  - Use case: enterprise data catalog context
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Alation
+updated_at: 2026-11-29 04:00

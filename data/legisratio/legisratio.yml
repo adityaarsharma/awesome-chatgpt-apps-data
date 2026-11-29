@@ -1,0 +1,30 @@
+name: LegisRatio
+description: Platform for accessing Italian legal content. Enables users to look
+  up legal texts and references for research or compliance.
+source_url: https://chatgpt.com/apps/legisratio/asdk_app_694970d3cbf4819197e9878f5ae7953a
+category: Community Apps
+tags:
+  - Legal Research
+  - Italian Law
+  - Compliance
+featured: false
+markdown: |-
+  ## Overview
+
+  LegisRatio provides access to Italian legal content.
+
+  ## Features
+
+  - Look up legal texts
+  - Access legal references
+  - Legal research and compliance
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: LegisRatio
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,33 @@
+name: Experian Insurance
+description: Quick auto insurance estimates. Auto insurance quote comparison via Experian.
+source_url: https://www.experian.com
+category: Partner Apps
+tags:
+  - auto-insurance
+  - insurance-estimates
+  - credit-based-insurance
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Experian Insurance provides quick auto insurance estimates. Users can get auto
+  insurance quote comparison via Experian.
+
+
+  ## Key Features
+
+
+  - Auto insurance estimates
+
+  - Quick insurance quotes
+
+  - Credit-based insurance pricing
+
+
+  ## Pricing
+
+
+  Free to use.
+brand: Experian
+updated_at: 2026-11-29 04:00

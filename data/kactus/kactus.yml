@@ -1,0 +1,30 @@
+name: Kactus
+description: Corporate venue discovery platform for finding meeting rooms, event
+  spaces, and corporate venues for offsites.
+source_url: https://chatgpt.com/apps/kactus
+category: Community Apps
+tags:
+  - Corporate Venues
+  - Meeting Rooms
+  - Event Spaces
+featured: false
+markdown: |-
+  ## Overview
+
+  Kactus is a corporate venue discovery platform.
+
+  ## Features
+
+  - Find meeting rooms
+  - Discover event spaces
+  - Corporate venues for offsites
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: Kactus
+updated_at: 2026-11-29 04:00

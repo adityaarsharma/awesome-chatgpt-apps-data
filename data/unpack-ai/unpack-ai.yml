@@ -1,0 +1,33 @@
+name: Unpack AI
+description: A question-first brainstorming app that drives ideation by
+  exploring root questions before generating answers. It is listed under AI and
+  ML in the community ChatGPT apps directory. Pricing is determined by the
+  service provider and is not specified in the directory listing.
+source_url: https://chatgpt.com/apps/unpack-ai
+category: Community Apps
+tags:
+  - AI-Powered
+  - brainstorming
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Unpack AI is a question-first brainstorming app built on OpenAI's Apps SDK. It
+  drives ideation by exploring root questions before generating answers.
+
+
+  ## Features
+
+
+  - Explore root questions before generating answers
+
+  - Use case: question-first brainstorming
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,34 @@
+name: Tavily AI
+description: A real-time web data app for agents that pulls live, agent-ready
+  web search results into AI workflows. It is listed under AI and ML in the
+  community ChatGPT apps directory. Pricing is determined by the service
+  provider and is not specified in the directory listing.
+source_url: https://tavily.com
+category: Partner Apps
+tags:
+  - AI-Powered
+  - web data
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Tavily AI is a real-time web data app for agents built on OpenAI's Apps SDK.
+  It pulls live, agent-ready web search results into AI workflows.
+
+
+  ## Features
+
+
+  - Pull live, agent-ready web search results into AI workflows
+
+  - Use case: real-time web data for agents
+
+
+  ## Pricing
+
+
+  Pricing is determined by the service provider and is not specified in the
+  directory listing.
+brand: Tavily
+updated_at: 2026-11-29 04:00

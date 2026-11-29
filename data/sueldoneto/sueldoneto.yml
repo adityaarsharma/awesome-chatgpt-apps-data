@@ -1,0 +1,26 @@
+name: SueldoNeto
+description: Spanish net-salary calculator app for ChatGPT. Lets users calculate
+  take-home pay in Spain after taxes and deductions.
+source_url: https://chatgpt.com/apps/sueldoneto
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Net Salary
+  - Spain
+  - Tax Calculator
+featured: false
+markdown: |-
+  ## Overview
+
+  SueldoNeto is a ChatGPT app for Spanish net-salary calculation.
+
+  ## Features
+
+  - Calculate take-home pay in Spain
+  - After taxes and deductions
+
+  ## Pricing
+
+  Pricing details are available within the app.
+updated_at: 2026-11-29 04:00

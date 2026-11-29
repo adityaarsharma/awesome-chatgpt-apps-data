@@ -1,0 +1,28 @@
+name: Atria
+description: Atria is a ChatGPT app for ad research and creative building. It
+  researches competitor ads and generates new ad creatives for campaigns.
+source_url: https://chatgpt.com/apps/atria/asdk_app_6a28d089f0cc8191b65dff43933d0adb
+category: Partner Apps
+tags:
+  - advertising
+  - AI-Powered
+  - ad-creative
+markdown: |-
+  ## Overview
+
+  Atria is a ChatGPT app for ad research and creative building.
+
+  ## Features
+
+  - Competitor ad research
+  - Ad creative generation
+  - Campaign creative building
+
+  ## Pricing
+
+  Pricing information not available from the source.
+
+  ## Deployment
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00

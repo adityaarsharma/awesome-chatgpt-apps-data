@@ -1,0 +1,26 @@
+name: Ria Money Transfer
+description: Rates and transfer quotes app for ChatGPT. Supports international
+  money transfer rate lookup and remittance.
+source_url: https://www.riamoneytransfer.com
+category: Partner Apps
+tags:
+  - API
+  - AI-Powered
+  - Money Transfer
+  - Remittance
+  - Rates
+featured: false
+markdown: |-
+  ## Overview
+
+  Ria Money Transfer is a ChatGPT app for rates and transfer quotes.
+
+  ## Features
+
+  - International money transfer rate lookup
+  - Remittance
+
+  ## Pricing
+
+  Pricing details are available on the website.
+updated_at: 2026-11-29 04:00

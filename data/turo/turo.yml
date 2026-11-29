@@ -1,0 +1,25 @@
+name: Turo
+description: Peer-to-peer car rental discovery platform for searching Turo car rentals.
+source_url: https://turo.com
+category: Partner Apps
+tags:
+  - automotive
+  - car-rental
+  - peer-to-peer
+featured: false
+markdown: |-
+  ## Overview
+
+  Turo is a peer-to-peer car rental platform.
+
+  ## Features
+
+  - Peer-to-peer car rental discovery
+  - Vehicle rental search
+  - Car sharing
+
+  ## Pricing
+
+  Paid rental service.
+brand: Turo
+updated_at: 2026-11-29 04:00

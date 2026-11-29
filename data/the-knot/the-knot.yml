@@ -1,0 +1,30 @@
+name: The Knot
+description: Wedding vendor discovery platform for finding and comparing wedding
+  vendors for events.
+source_url: https://chatgpt.com/apps/the-knot/asdk_app_6948281ec3b8819192a431bb40b2c598
+category: Community Apps
+tags:
+  - Wedding
+  - Vendors
+  - Event Planning
+featured: false
+markdown: |-
+  ## Overview
+
+  The Knot is a wedding vendor discovery platform.
+
+  ## Features
+
+  - Find wedding vendors
+  - Compare vendors for events
+  - Wedding vendor directory
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  Cloud-hosted via ChatGPT Apps platform.
+brand: The Knot
+updated_at: 2026-11-29 04:00

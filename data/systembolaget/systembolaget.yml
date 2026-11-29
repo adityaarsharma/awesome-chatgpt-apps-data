@@ -1,0 +1,33 @@
+name: Systembolaget
+description: Find products and stores. Swedish state alcohol retailer product
+  search through ChatGPT.
+source_url: https://www.systembolaget.se
+category: Partner Apps
+tags:
+  - alcohol-retailer
+  - sweden
+  - product-search
+markdown: >-
+  ## Overview
+
+
+  Systembolaget is a Swedish state alcohol retailer app integrated with ChatGPT.
+  Users can find products and stores.
+
+
+  ## Features
+
+
+  - Find products
+
+  - Locate stores
+
+  - Swedish alcohol retailer
+
+
+  ## Pricing
+
+
+  Products vary in price; free to browse, paid purchases.
+brand: Systembolaget
+updated_at: 2026-11-29 04:00

@@ -1,0 +1,26 @@
+name: TriviaQuiz
+description: "Live quiz game hosting from ChatGPT. Use case: Run live quiz games
+  with players in real time. Community App for live quizzes."
+source_url: https://chatgpt.com/apps/triviaquiz/asdk_app_6a3d831799548191b741018490f151e0
+category: Community Apps
+tags:
+  - Community Apps
+  - Live Quizzes
+  - Games
+  - Entertainment
+featured: false
+markdown: |-
+  ## Overview
+
+  TriviaQuiz is a ChatGPT app for live quiz game hosting.
+
+  ## Key Features
+
+  - Run live quiz games
+  - Real-time players
+
+  ## Pricing
+
+  Free.
+brand: TriviaQuiz
+updated_at: 2026-11-29 04:00

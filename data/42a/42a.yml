@@ -1,0 +1,40 @@
+name: 42A
+description: 42A is a ChatGPT app that improves brand visibility in AI search.
+  It checks how your brand surfaces in AI search results and provides
+  recommendations to improve it. The app analyzes brand presence across
+  AI-powered search results.
+source_url: https://chatgpt.com/apps/42a/asdk_app_6a07832f0e008191874fd70fd83c4331
+category: Partner Apps
+tags:
+  - AI-Powered
+  - SEO
+  - brand-visibility
+markdown: >-
+  ## Overview
+
+
+  42A is a ChatGPT app built with the OpenAI Apps SDK that helps brands improve
+  their visibility in AI search results.
+
+
+  ## Features
+
+
+  - Brand visibility analysis in AI search results
+
+  - Recommendations for improving AI search presence
+
+  - Integration with ChatGPT interface
+
+
+  ## Pricing
+
+
+  Pricing information not available from the source.
+
+
+  ## Deployment
+
+
+  Cloud-based, accessed through ChatGPT.
+updated_at: 2026-11-29 04:00
