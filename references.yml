@@ -1,12 +1,28 @@
-- url: "https://developers.openai.com/apps-sdk"
-  title: "developers.openai.com — Plugin development for ChatGPT and Codex | OpenAI Developers"
-- url: "https://raw.githubusercontent.com/rdmgator12/awesome-chatgpt-apps/HEAD/README.md"
-  title: "GitHub list — rdmgator12/awesome-chatgpt-apps (18★)"
-- url: "https://raw.githubusercontent.com/mcp-use/awesome-chatgpt-apps/HEAD/README.md"
-  title: "GitHub list — mcp-use/awesome-chatgpt-apps (8★)"
-- url: "https://raw.githubusercontent.com/vercel-labs/chatgpt-apps-sdk-nextjs-starter/HEAD/README.md"
-  title: "GitHub list — vercel-labs/chatgpt-apps-sdk-nextjs-starter"
-- url: "https://raw.githubusercontent.com/alpic-ai/apps-sdk-template/HEAD/README.md"
-  title: "GitHub list — alpic-ai/apps-sdk-template"
-- url: "https://github.com/topics/chatgpt-apps"
-  title: "GitHub topic — `chatgpt-apps` (76 repos)"
+- url: https://developers.openai.com/apps-sdk
+  normalized_url: https://developers.openai.com/apps-sdk
+  first_seen_at: 2026-11-29T03:05:54.891Z
+  last_attempted_at: 2026-11-29T03:05:54.891Z
+  last_success_at: 2026-11-29T03:05:54.891Z
+  status: success
+  items_created: 1
+  pipeline: agent-pipeline
+- url: https://github.com/topics/chatgpt-apps
+  title: GitHub topic — `chatgpt-apps` (76 repos)
+  normalized_url: https://github.com/topics/chatgpt-apps
+- url: https://raw.githubusercontent.com/alpic-ai/apps-sdk-template/HEAD/README.md
+  title: GitHub list — alpic-ai/apps-sdk-template
+  normalized_url: https://raw.githubusercontent.com/alpic-ai/apps-sdk-template/HEAD/README.md
+- url: https://raw.githubusercontent.com/mcp-use/awesome-chatgpt-apps/HEAD/README.md
+  title: GitHub list — mcp-use/awesome-chatgpt-apps (8★)
+  normalized_url: https://raw.githubusercontent.com/mcp-use/awesome-chatgpt-apps/HEAD/README.md
+- url: https://raw.githubusercontent.com/rdmgator12/awesome-chatgpt-apps/HEAD/README.md
+  normalized_url: https://raw.githubusercontent.com/rdmgator12/awesome-chatgpt-apps/HEAD/README.md
+  first_seen_at: 2026-11-29T04:00:33.090Z
+  last_attempted_at: 2026-11-29T04:00:33.090Z
+  last_success_at: 2026-11-29T04:00:33.090Z
+  status: success
+  items_created: 1524
+  pipeline: agent-pipeline
+- url: https://raw.githubusercontent.com/vercel-labs/chatgpt-apps-sdk-nextjs-starter/HEAD/README.md
+  title: GitHub list — vercel-labs/chatgpt-apps-sdk-nextjs-starter
+  normalized_url: https://raw.githubusercontent.com/vercel-labs/chatgpt-apps-sdk-nextjs-starter/HEAD/README.md

@@ -5,15 +5,26 @@ items_name: Items
 paging_mode: paging
 copyright_year: 2026
 name: Awesome ChatGPT Apps
-initial_prompt: "A curated directory of apps built for ChatGPT with the OpenAI
-  Apps SDK, plus templates, frameworks and dev tools for building them. Include
-  products such as Apps SDK (OpenAI), Skybridge (Alpic), mcp-use, Booking.com,
-  Canva, Coursera, Figma, Expedia, Spotify, Zillow, plus other notable
-  commercial and open-source options. Categories: Partner Apps, Community Apps,
-  Starter Templates, Frameworks & SDKs, Hosting & Deployment, Dev & Testing
-  Tools. For every item capture the official website, a short factual
-  description, pricing model (free, freemium, paid, open source), deployment
-  (cloud or self-hosted), key features and integrations."
+initial_prompt: |-
+  A curated directory of apps built for ChatGPT with the OpenAI Apps SDK, plus templates, frameworks and dev tools for building them. Include products such as Apps SDK (OpenAI), Skybridge (Alpic), mcp-use, Booking.com, Canva, Coursera, Figma, Expedia, Spotify, Zillow, plus other notable commercial and open-source options. Categories: Partner Apps, Community Apps, Starter Templates, Frameworks & SDKs, Hosting & Deployment, Dev & Testing Tools. For every item capture the official website, a short factual description, pricing model (free, freemium, paid, open source), deployment (cloud or self-hosted), key features and integrations.
+
+  Initial categories: Partner Apps; Community Apps; Starter Templates; Frameworks & SDKs; Hosting & Deployment; Dev & Testing Tools.
+  Target keywords: chatgpt apps, apps sdk, chatgpt app directory, openai apps sdk.
+
+  Start with these source lists (use the raw README link for GitHub lists):
+  - https://developers.openai.com/apps-sdk
+  - https://raw.githubusercontent.com/rdmgator12/awesome-chatgpt-apps/HEAD/README.md
+  - https://raw.githubusercontent.com/mcp-use/awesome-chatgpt-apps/HEAD/README.md
+  - https://raw.githubusercontent.com/vercel-labs/chatgpt-apps-sdk-nextjs-starter/HEAD/README.md
+  - https://raw.githubusercontent.com/alpic-ai/apps-sdk-template/HEAD/README.md
+  - https://github.com/topics/chatgpt-apps
+
+  Inclusion rules: every item is a real product, service, open-source project or platform in scope; never a statistic, quote, blog post, person or general concept.
+  One item per product. The item URL is the official website (never an affiliate link, review-site page or "top 10" article). Skip discontinued products and sites that no longer resolve.
+  Descriptions: 2-4 factual sentences, no hype; state the pricing model; for open source state the license and link the repository.
+  Each item gets exactly one primary category from the initial categories; do not create near-duplicate categories.
+  Tags where they apply: Open Source, Self-Hosted, Free Plan, Freemium, Paid, Enterprise, API, AI-Powered, plus niche-specific ones.
+  Never use G2, Capterra, GetApp, TrustRadius, AlternativeTo, Product Hunt, SourceForge/Slashdot, There's An AI For That or Toolify as sources.
 website_repo: ever-works/awesome-chatgpt-apps-website
 company_website: https://chatgpt-apps.ever.works
 settings:
@@ -31,8 +42,63 @@ pagination:
 custom_menu:
   header: []
   footer: []
-version: 0.1.0
+version: 0.1.1
 activity_sync:
   mode: pull
 providers:
   pipeline: agent-pipeline
+metadata:
+  last_request_data:
+    generation_method: create-update
+    update_with_pull_request: false
+    website_repository_creation_method: create-using-template
+    name: Awesome ChatGPT Apps
+    prompt: |-
+      A curated directory of apps built for ChatGPT with the OpenAI Apps SDK, plus templates, frameworks and dev tools for building them. Include products such as Apps SDK (OpenAI), Skybridge (Alpic), mcp-use, Booking.com, Canva, Coursera, Figma, Expedia, Spotify, Zillow, plus other notable commercial and open-source options. Categories: Partner Apps, Community Apps, Starter Templates, Frameworks & SDKs, Hosting & Deployment, Dev & Testing Tools. For every item capture the official website, a short factual description, pricing model (free, freemium, paid, open source), deployment (cloud or self-hosted), key features and integrations.
+
+      Initial categories: Partner Apps; Community Apps; Starter Templates; Frameworks & SDKs; Hosting & Deployment; Dev & Testing Tools.
+      Target keywords: chatgpt apps, apps sdk, chatgpt app directory, openai apps sdk.
+
+      Start with these source lists (use the raw README link for GitHub lists):
+      - https://developers.openai.com/apps-sdk
+      - https://raw.githubusercontent.com/rdmgator12/awesome-chatgpt-apps/HEAD/README.md
+      - https://raw.githubusercontent.com/mcp-use/awesome-chatgpt-apps/HEAD/README.md
+      - https://raw.githubusercontent.com/vercel-labs/chatgpt-apps-sdk-nextjs-starter/HEAD/README.md
+      - https://raw.githubusercontent.com/alpic-ai/apps-sdk-template/HEAD/README.md
+      - https://github.com/topics/chatgpt-apps
+
+      Inclusion rules: every item is a real product, service, open-source project or platform in scope; never a statistic, quote, blog post, person or general concept.
+      One item per product. The item URL is the official website (never an affiliate link, review-site page or "top 10" article). Skip discontinued products and sites that no longer resolve.
+      Descriptions: 2-4 factual sentences, no hype; state the pricing model; for open source state the license and link the repository.
+      Each item gets exactly one primary category from the initial categories; do not create near-duplicate categories.
+      Tags where they apply: Open Source, Self-Hosted, Free Plan, Freemium, Paid, Enterprise, API, AI-Powered, plus niche-specific ones.
+      Never use G2, Capterra, GetApp, TrustRadius, AlternativeTo, Product Hunt, SourceForge/Slashdot, There's An AI For That or Toolify as sources.
+    model: nvidia/nemotron-3.5-super-vl:free
+    providers:
+      pipeline: agent-pipeline
+    pluginConfig:
+      target_items: 50
+      max_pages_to_process: 8
+      capture_screenshots: false
+    _processedPluginConfig: {}
+  initial_prompt: |-
+    A curated directory of apps built for ChatGPT with the OpenAI Apps SDK, plus templates, frameworks and dev tools for building them. Include products such as Apps SDK (OpenAI), Skybridge (Alpic), mcp-use, Booking.com, Canva, Coursera, Figma, Expedia, Spotify, Zillow, plus other notable commercial and open-source options. Categories: Partner Apps, Community Apps, Starter Templates, Frameworks & SDKs, Hosting & Deployment, Dev & Testing Tools. For every item capture the official website, a short factual description, pricing model (free, freemium, paid, open source), deployment (cloud or self-hosted), key features and integrations.
+
+    Initial categories: Partner Apps; Community Apps; Starter Templates; Frameworks & SDKs; Hosting & Deployment; Dev & Testing Tools.
+    Target keywords: chatgpt apps, apps sdk, chatgpt app directory, openai apps sdk.
+
+    Start with these source lists (use the raw README link for GitHub lists):
+    - https://developers.openai.com/apps-sdk
+    - https://raw.githubusercontent.com/rdmgator12/awesome-chatgpt-apps/HEAD/README.md
+    - https://raw.githubusercontent.com/mcp-use/awesome-chatgpt-apps/HEAD/README.md
+    - https://raw.githubusercontent.com/vercel-labs/chatgpt-apps-sdk-nextjs-starter/HEAD/README.md
+    - https://raw.githubusercontent.com/alpic-ai/apps-sdk-template/HEAD/README.md
+    - https://github.com/topics/chatgpt-apps
+
+    Inclusion rules: every item is a real product, service, open-source project or platform in scope; never a statistic, quote, blog post, person or general concept.
+    One item per product. The item URL is the official website (never an affiliate link, review-site page or "top 10" article). Skip discontinued products and sites that no longer resolve.
+    Descriptions: 2-4 factual sentences, no hype; state the pricing model; for open source state the license and link the repository.
+    Each item gets exactly one primary category from the initial categories; do not create near-duplicate categories.
+    Tags where they apply: Open Source, Self-Hosted, Free Plan, Freemium, Paid, Enterprise, API, AI-Powered, plus niche-specific ones.
+    Never use G2, Capterra, GetApp, TrustRadius, AlternativeTo, Product Hunt, SourceForge/Slashdot, There's An AI For That or Toolify as sources.
+model: nvidia/nemotron-3.5-super-vl:free

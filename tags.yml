@@ -1,32 +1,4550 @@
 - id: ai-powered
-  name: "AI-Powered"
+  name: AI Powered
 - id: travel
-  name: "Travel"
+  name: Travel
 - id: free-plan
-  name: "Free Plan"
+  name: Free Plan
 - id: api
-  name: "API"
+  name: API
 - id: free
-  name: "Free"
+  name: Free
 - id: design
-  name: "Design"
+  name: Design
 - id: freemium
-  name: "Freemium"
+  name: Freemium
 - id: education
-  name: "Education"
+  name: Education
 - id: music
-  name: "Music"
+  name: Music
 - id: real-estate
-  name: "Real Estate"
+  name: Real Estate
 - id: grocery
-  name: "Grocery"
+  name: Grocery
 - id: open-source
-  name: "Open Source"
+  name: Open Source
 - id: self-hosted
-  name: "Self-Hosted"
+  name: Self Hosted
 - id: cloud
-  name: "Cloud"
+  name: Cloud
 - id: paid
-  name: "Paid"
+  name: Paid
 - id: enterprise
-  name: "Enterprise"
+  name: Enterprise
+- id: utilities
+  name: Utilities
+- id: recipes
+  name: Recipes
+- id: cooking
+  name: Cooking
+- id: food
+  name: Food
+- id: recruiting
+  name: Recruiting
+- id: ats
+  name: ATS
+- id: piano
+  name: Piano
+- id: astrology
+  name: Astrology
+- id: birth-charts
+  name: Birth Charts
+- id: horoscopes
+  name: Horoscopes
+- id: partner-apps
+  name: Partner Apps
+- id: asia
+  name: Asia
+- id: multi-modal
+  name: Multi Modal
+- id: booking
+  name: Booking
+- id: e-commerce
+  name: E Commerce
+- id: gifts
+  name: Gifts
+- id: flowers
+  name: Flowers
+- id: meeting-prep
+  name: Meeting Prep
+- id: notes
+  name: Notes
+- id: point-of-sale
+  name: Point Of Sale
+- id: inventory
+  name: Inventory
+- id: retail-management
+  name: Retail Management
+- id: home-services
+  name: Home Services
+- id: contractors
+  name: Contractors
+- id: denmark
+  name: Denmark
+- id: seo
+  name: SEO
+- id: brand-visibility
+  name: Brand Visibility
+- id: crm
+  name: CRM
+- id: community-apps
+  name: Community Apps
+- id: sudoku
+  name: Sudoku
+- id: games
+  name: Games
+- id: entertainment
+  name: Entertainment
+- id: dictionary
+  name: Dictionary
+- id: dog-breeds
+  name: Dog Breeds
+- id: pets
+  name: Pets
+- id: information
+  name: Information
+- id: bible
+  name: Bible
+- id: scripture
+  name: Scripture
+- id: religious-study
+  name: Religious Study
+- id: london
+  name: London
+- id: transit
+  name: Transit
+- id: transportation
+  name: Transportation
+- id: maintenance
+  name: Maintenance
+- id: asset-tracking
+  name: Asset Tracking
+- id: microsoft-teams
+  name: Microsoft Teams
+- id: project-management
+  name: Project Management
+- id: meeting-notes
+  name: Meeting Notes
+- id: context
+  name: Context
+- id: urban-exploration
+  name: Urban Exploration
+- id: crossword
+  name: Crossword
+- id: word-search
+  name: Word Search
+- id: fashion
+  name: Fashion
+- id: styling
+  name: Styling
+- id: outfit
+  name: Outfit
+- id: study
+  name: Study
+- id: academic-writing
+  name: Academic Writing
+- id: calorie-tracking
+  name: Calorie Tracking
+- id: nutrition
+  name: Nutrition
+- id: meal-logging
+  name: Meal Logging
+- id: checkers
+  name: Checkers
+- id: coaching
+  name: Coaching
+- id: chess
+  name: Chess
+- id: ai-opponent
+  name: AI Opponent
+- id: asian-groceries
+  name: Asian Groceries
+- id: marketplace
+  name: Marketplace
+- id: saas-management
+  name: Saas Management
+- id: shadow-it
+  name: Shadow It
+- id: access-management
+  name: Access Management
+- id: rank-tracking
+  name: Rank Tracking
+- id: transcription
+  name: Transcription
+- id: whisper
+  name: Whisper
+- id: audio-video
+  name: Audio Video
+- id: knowledge-graph
+  name: Knowledge Graph
+- id: remittance
+  name: Remittance
+- id: quiz
+  name: Quiz
+- id: breathing
+  name: Breathing
+- id: calming
+  name: Calming
+- id: focus
+  name: Focus
+- id: media-library
+  name: Media Library
+- id: news
+  name: News
+- id: turkish-news
+  name: Turkish News
+- id: court-tracking
+  name: Court Tracking
+- id: sales
+  name: Sales
+- id: knowledge
+  name: Knowledge
+- id: car-rental
+  name: Car Rental
+- id: europe
+  name: Europe
+- id: no-code
+  name: No Code
+- id: app-builder
+  name: App Builder
+- id: mobile-apps
+  name: Mobile Apps
+- id: web-apps
+  name: Web Apps
+- id: marketing-analytics
+  name: Marketing Analytics
+- id: creative-analysis
+  name: Creative Analysis
+- id: mortgage-automation
+  name: Mortgage Automation
+- id: lending
+  name: Lending
+- id: flights
+  name: Flights
+- id: pdf
+  name: PDF
+- id: audience-insights
+  name: Audience Insights
+- id: photo-editing
+  name: Photo Editing
+- id: adobe
+  name: Adobe
+- id: campaign-management
+  name: Campaign Management
+- id: advertising
+  name: Advertising
+- id: training
+  name: Training
+- id: loans
+  name: Loans
+- id: chat-interface
+  name: Chat Interface
+- id: bnpl
+  name: BNPL
+- id: payments
+  name: Payments
+- id: scanner
+  name: Scanner
+- id: accounts-receivable
+  name: Accounts Receivable
+- id: salesforce
+  name: Salesforce
+- id: presentations
+  name: Presentations
+- id: multi-agent
+  name: Multi Agent
+- id: fact-checking
+  name: Fact Checking
+- id: verification
+  name: Verification
+- id: ai-debates
+  name: Ai Debates
+- id: negotiation
+  name: Negotiation
+- id: backlink-analysis
+  name: Backlink Analysis
+- id: keyword-research
+  name: Keyword Research
+- id: restaurant
+  name: Restaurant
+- id: reservations
+  name: Reservations
+- id: business-planning
+  name: Business Planning
+- id: document-generation
+  name: Document Generation
+- id: strategy
+  name: Strategy
+- id: running
+  name: Running
+- id: cycling
+  name: Cycling
+- id: triathlon
+  name: Triathlon
+- id: training-plans
+  name: Training Plans
+- id: proposal-generation
+  name: Proposal Generation
+- id: knowledge-base
+  name: Knowledge Base
+- id: document-management
+  name: Document Management
+- id: finance-data
+  name: Finance Data
+- id: earnings
+  name: Earnings
+- id: fashion-erp
+  name: Fashion Erp
+- id: production
+  name: Production
+- id: order-management
+  name: Order Management
+- id: credit-risk
+  name: Credit Risk
+- id: call-logs
+  name: Call Logs
+- id: virtual-receptionist
+  name: Virtual Receptionist
+- id: call-summary
+  name: Call Summary
+- id: data-platform
+  name: Data Platform
+- id: connectors
+  name: Connectors
+- id: analytics
+  name: Analytics
+- id: airport-transfer
+  name: Airport Transfer
+- id: database
+  name: Database
+- id: spreadsheet
+  name: Spreadsheet
+- id: local-services
+  name: Local Services
+- id: task-marketplace
+  name: Task Marketplace
+- id: gig-economy
+  name: Gig Economy
+- id: auto-insurance
+  name: Auto Insurance
+- id: insurance-quotes
+  name: Insurance Quotes
+- id: quote-comparison
+  name: Quote Comparison
+- id: airline
+  name: Airline
+- id: india
+  name: India
+- id: accounting
+  name: Accounting
+- id: invoicing
+  name: Invoicing
+- id: data-catalog
+  name: Data Catalog
+- id: metadata
+  name: Metadata
+- id: albanian-insurance
+  name: Albanian Insurance
+- id: albania-insurance
+  name: Albania Insurance
+- id: web3
+  name: Web3
+- id: blockchain
+  name: Blockchain
+- id: fpa
+  name: FP&A
+- id: financial-planning
+  name: Financial Planning
+- id: thought-leadership
+  name: Thought Leadership
+- id: innovation
+  name: Innovation
+- id: qa
+  name: QA
+- id: agent-platform
+  name: Agent Platform
+- id: hotels
+  name: Hotels
+- id: accor
+  name: Accor
+- id: loyalty
+  name: Loyalty
+- id: affirmations
+  name: Affirmations
+- id: mindset
+  name: Mindset
+- id: wellness
+  name: Wellness
+- id: color
+  name: Color
+- id: creative
+  name: Creative
+- id: tides
+  name: Tides
+- id: coastal-activities
+  name: Coastal Activities
+- id: zodiac
+  name: Zodiac
+- id: car-insurance
+  name: Car Insurance
+- id: spain-insurance
+  name: Spain Insurance
+- id: allianz
+  name: Allianz
+- id: hiking
+  name: Hiking
+- id: trail-discovery
+  name: Trail Discovery
+- id: outdoor
+  name: Outdoor
+- id: retail-intelligence
+  name: Retail Intelligence
+- id: market-data
+  name: Market Data
+- id: middle-east
+  name: Middle East
+- id: trading
+  name: Trading
+- id: stocks
+  name: Stocks
+- id: crypto
+  name: Crypto
+- id: stock-analysis
+  name: Stock Analysis
+- id: pixel-art
+  name: Pixel Art
+- id: collaborative
+  name: Collaborative
+- id: legal-malpractice
+  name: Legal Malpractice
+- id: attorney-insurance
+  name: Attorney Insurance
+- id: malpractice-premiums
+  name: Malpractice Premiums
+- id: ski-rental
+  name: Ski Rental
+- id: sports-equipment
+  name: Sports Equipment
+- id: theme-park
+  name: Theme Park
+- id: tickets
+  name: Tickets
+- id: attractions
+  name: Attractions
+- id: vacation-rental
+  name: Vacation Rental
+- id: puerto-vallarta
+  name: Puerto Vallarta
+- id: condo
+  name: Condo
+- id: biomedical
+  name: Biomedical
+- id: research
+  name: Research
+- id: evidence-synthesis
+  name: Evidence Synthesis
+- id: drawing
+  name: Drawing
+- id: nature-sounds
+  name: Nature Sounds
+- id: ambient-audio
+  name: Ambient Audio
+- id: pension
+  name: Pension
+- id: retirement
+  name: Retirement
+- id: company-reviews
+  name: Company Reviews
+- id: salary-data
+  name: Salary Data
+- id: job-search
+  name: Job Search
+- id: korean-beauty
+  name: Korean Beauty
+- id: amore-mall
+  name: Amore Mall
+- id: skincare
+  name: Skincare
+- id: search-visibility
+  name: Search Visibility
+- id: product-analytics
+  name: Product Analytics
+- id: user-behavior
+  name: User Behavior
+- id: home-improvement
+  name: Home Improvement
+- id: fishing
+  name: Fishing
+- id: lure-recommendation
+  name: Lure Recommendation
+- id: photography
+  name: Photography
+- id: art
+  name: Art
+- id: language
+  name: Language
+- id: conversation
+  name: Conversation
+- id: wedding-planning
+  name: Wedding Planning
+- id: event-scheduling
+  name: Event Scheduling
+- id: multi-day-events
+  name: Multi Day Events
+- id: fact-lookup
+  name: Fact Lookup
+- id: lesson-plans
+  name: Lesson Plans
+- id: mortgage-calculator
+  name: Mortgage Calculator
+- id: ocr
+  name: OCR
+- id: moving
+  name: Moving
+- id: delivery
+  name: Delivery
+- id: transport
+  name: Transport
+- id: apartment-search
+  name: Apartment Search
+- id: rental
+  name: Rental
+- id: real-estate-marketplace
+  name: Real Estate Marketplace
+- id: mcp
+  name: MCP
+- id: developer-education
+  name: Developer Education
+- id: data-cleaning
+  name: Data Cleaning
+- id: developer-tools
+  name: Developer Tools
+- id: image-generation
+  name: Image Generation
+- id: deployment
+  name: Deployment
+- id: hosting
+  name: Hosting
+- id: music-streaming
+  name: Music Streaming
+- id: playlists
+  name: Playlists
+- id: study-abroad
+  name: Study Abroad
+- id: app-reviews
+  name: App Reviews
+- id: insights
+  name: Insights
+- id: coupons
+  name: Coupons
+- id: deals
+  name: Deals
+- id: shopping
+  name: Shopping
+- id: coffee
+  name: Coffee
+- id: uae
+  name: Uae
+- id: website-builder
+  name: Website Builder
+- id: ai
+  name: Ai
+- id: company-website
+  name: Company Website
+- id: digital-consultant
+  name: Digital Consultant
+- id: task-management
+  name: Task Management
+- id: payroll
+  name: Payroll
+- id: hr-workflows
+  name: Hr Workflows
+- id: leave-management
+  name: Leave Management
+- id: business-assistant
+  name: Business Assistant
+- id: tarot
+  name: Tarot
+- id: divination
+  name: Divination
+- id: card-readings
+  name: Card Readings
+- id: stylist
+  name: Stylist
+- id: outfit-recommendations
+  name: Outfit Recommendations
+- id: assessment
+  name: Assessment
+- id: birth-chart
+  name: Birth Chart
+- id: horoscope
+  name: Horoscope
+- id: daily-readings
+  name: Daily Readings
+- id: card-pulls
+  name: Card Pulls
+- id: natal-chart
+  name: Natal Chart
+- id: daily-horoscope
+  name: Daily Horoscope
+- id: search-analytics
+  name: Search Analytics
+- id: real-estate-portal
+  name: Real Estate Portal
+- id: luxembourg
+  name: Luxembourg
+- id: property-search
+  name: Property Search
+- id: jira
+  name: Jira
+- id: confluence
+  name: Confluence
+- id: visa
+  name: Visa
+- id: documentation
+  name: Documentation
+- id: ad-creative
+  name: Ad Creative
+- id: internet
+  name: Internet
+- id: wireless
+  name: Wireless
+- id: telecom
+  name: Telecom
+- id: plans
+  name: Plans
+- id: audience-analysis
+  name: Audience Analysis
+- id: segmentation
+  name: Segmentation
+- id: ediscovery
+  name: EDiscovery
+- id: legal
+  name: Legal
+- id: case-data
+  name: Case Data
+- id: insurance-search
+  name: Insurance Search
+- id: calculator
+  name: Calculator
+- id: automotive
+  name: Automotive
+- id: finance
+  name: Finance
+- id: iot
+  name: IoT
+- id: vending-machine-telemetry
+  name: Vending Machine Telemetry
+- id: repair
+  name: Repair
+- id: canada
+  name: Canada
+- id: uk
+  name: Uk
+- id: usa
+  name: Usa
+- id: romania
+  name: Romania
+- id: saas-billing
+  name: SaaS Billing
+- id: subscription-management
+  name: Subscription Management
+- id: classifieds
+  name: Classifieds
+- id: morocco
+  name: Morocco
+- id: email-marketing
+  name: Email Marketing
+- id: marketing-automation
+  name: Marketing Automation
+- id: voice-recording
+  name: Voice Recording
+- id: audio-recording
+  name: Audio Recording
+- id: voiceover
+  name: Voiceover
+- id: agency
+  name: Agency
+- id: time-tracking
+  name: Time Tracking
+- id: sketch
+  name: Sketch
+- id: visualization
+  name: Visualization
+- id: business-website
+  name: Business Website
+- id: background
+  name: Background
+- id: websites
+  name: Websites
+- id: background-music
+  name: Background Music
+- id: focus-music
+  name: Focus Music
+- id: casting
+  name: Casting
+- id: acting
+  name: Acting
+- id: ux-research
+  name: UX Research
+- id: ai-moderated-interviews
+  name: AI Moderated Interviews
+- id: virtual-assistant
+  name: Virtual Assistant
+- id: hiring
+  name: Hiring
+- id: services
+  name: Services
+- id: concerts
+  name: Concerts
+- id: savings
+  name: Savings
+- id: cd
+  name: CD
+- id: spain
+  name: Spain
+- id: resorts
+  name: Resorts
+- id: new-zealand
+  name: New Zealand
+- id: shopping-assistant
+  name: Shopping Assistant
+- id: product-comparison
+  name: Product Comparison
+- id: artisan-goods
+  name: Artisan Goods
+- id: fragrances
+  name: Fragrances
+- id: handcrafted
+  name: Handcrafted
+- id: low-code
+  name: Low Code
+- id: app-development
+  name: App Development
+- id: security-posture
+  name: Security Posture
+- id: compliance
+  name: Compliance
+- id: security-management
+  name: Security Management
+- id: spa
+  name: Spa
+- id: direct-booking
+  name: Direct Booking
+- id: real-time
+  name: Real Time
+- id: math
+  name: Math
+- id: puzzle
+  name: Puzzle
+- id: templates
+  name: Templates
+- id: bed-and-breakfast
+  name: Bed And Breakfast
+- id: italy
+  name: Italy
+- id: spelling
+  name: Spelling
+- id: facial
+  name: Facial
+- id: nyc
+  name: NYC
+- id: concierge
+  name: Concierge
+- id: grocery-delivery
+  name: Grocery Delivery
+- id: fuel
+  name: Fuel
+- id: chile
+  name: Chile
+- id: legal-directory
+  name: Legal Directory
+- id: attorneys
+  name: Attorneys
+- id: peer-reviewed
+  name: Peer Reviewed
+- id: college
+  name: College
+- id: car-insurance-quotes
+  name: Car Insurance Quotes
+- id: insurance-comparison
+  name: Insurance Comparison
+- id: government-bids
+  name: Government Bids
+- id: rfp
+  name: Rfp
+- id: government-contracting
+  name: Government Contracting
+- id: financial-data
+  name: Financial Data
+- id: geospatial
+  name: Geospatial
+- id: spatial-intelligence
+  name: Spatial Intelligence
+- id: connector
+  name: Connector
+- id: bigquery
+  name: Bigquery
+- id: sql
+  name: Sql
+- id: data-warehouse
+  name: Data Warehouse
+- id: bill-splitting
+  name: Bill Splitting
+- id: personal-finance
+  name: Personal Finance
+- id: scientific-figures
+  name: Scientific Figures
+- id: customer-support
+  name: Customer Support
+- id: url-safety
+  name: Url Safety
+- id: threat-checking
+  name: Threat Checking
+- id: cybersecurity
+  name: Cybersecurity
+- id: ordering
+  name: Ordering
+- id: business-insurance
+  name: Business Insurance
+- id: small-business-insurance
+  name: Small Business Insurance
+- id: australia-insurance
+  name: Australia Insurance
+- id: block-explorer
+  name: Block Explorer
+- id: diary
+  name: Diary
+- id: cdp
+  name: CDP
+- id: growth-opportunity
+  name: Growth Opportunity
+- id: business-management
+  name: Business Management
+- id: scheduling
+  name: Scheduling
+- id: translation
+  name: Translation
+- id: esim
+  name: Esim
+- id: data-plans
+  name: Data Plans
+- id: corporate-governance
+  name: Corporate Governance
+- id: board-management
+  name: Board Management
+- id: workout-plans
+  name: Workout Plans
+- id: fitness-programs
+  name: Fitness Programs
+- id: beachbody
+  name: Beachbody
+- id: custom-merch
+  name: Custom Merch
+- id: apparel
+  name: Apparel
+- id: print-on-demand
+  name: Print On Demand
+- id: no-commission
+  name: No Commission
+- id: food-delivery
+  name: Food Delivery
+- id: french-language
+  name: French Language
+- id: local-merchants
+  name: Local Merchants
+- id: conversational-ai
+  name: Conversational AI
+- id: electronics
+  name: Electronics
+- id: appliances
+  name: Appliances
+- id: french-retailer
+  name: French Retailer
+- id: file-storage
+  name: File Storage
+- id: movies
+  name: Movies
+- id: showtimes
+  name: Showtimes
+- id: turkish-fashion
+  name: Turkish Fashion
+- id: boyner
+  name: Boyner
+- id: bbq
+  name: Bbq
+- id: grilling
+  name: Grilling
+- id: planning
+  name: Planning
+- id: workflows
+  name: Workflows
+- id: social-listening
+  name: Social Listening
+- id: brand-monitoring
+  name: Brand Monitoring
+- id: meditation
+  name: Meditation
+- id: sleep
+  name: Sleep
+- id: hypnotherapy
+  name: Hypnotherapy
+- id: expense-management
+  name: Expense Management
+- id: corporate-cards
+  name: Corporate Cards
+- id: ai-visibility
+  name: AI Visibility
+- id: interview-analysis
+  name: Interview Analysis
+- id: page-editor
+  name: Page Editor
+- id: isp-comparison
+  name: Isp Comparison
+- id: broadband
+  name: Broadband
+- id: chatbot
+  name: Chatbot
+- id: wings
+  name: Wings
+- id: customer-insights
+  name: Customer Insights
+- id: product-insights
+  name: Product Insights
+- id: app-management
+  name: App Management
+- id: agents
+  name: Agents
+- id: fast-food
+  name: Fast Food
+- id: bus
+  name: Bus
+- id: train
+  name: Train
+- id: cross-border
+  name: Cross Border
+- id: business-answers
+  name: Business Answers
+- id: source-backed
+  name: Source Backed
+- id: brazil
+  name: Brazil
+- id: intercity
+  name: Intercity
+- id: personal-memory
+  name: Personal Memory
+- id: memory-layer
+  name: Memory Layer
+- id: price-comparison
+  name: Price Comparison
+- id: product-reviews
+  name: Product Reviews
+- id: travel-services
+  name: Travel Services
+- id: insurance
+  name: Insurance
+- id: ai-consultant
+  name: Ai Consultant
+- id: business-strategy
+  name: Business Strategy
+- id: operations
+  name: Operations
+- id: ecommerce
+  name: Ecommerce
+- id: korean
+  name: Korean
+- id: storefront
+  name: Storefront
+- id: online-store
+  name: Online Store
+- id: team-workspace
+  name: Team Workspace
+- id: appointments
+  name: Appointments
+- id: meetings
+  name: Meetings
+- id: calendar
+  name: Calendar
+- id: strength-training
+  name: Strength Training
+- id: fitness-analytics
+  name: Fitness Analytics
+- id: voice-calls
+  name: Voice Calls
+- id: outbound
+  name: Outbound
+- id: phone-calls
+  name: Phone Calls
+- id: voice-agents
+  name: Voice Agents
+- id: health
+  name: Health
+- id: photo-tracking
+  name: Photo Tracking
+- id: rv-rental
+  name: RV Rental
+- id: motorhome
+  name: Motorhome
+- id: caravan
+  name: Caravan
+- id: road-trip
+  name: Road Trip
+- id: document-scanning
+  name: Document Scanning
+- id: interview-scheduling
+  name: Interview Scheduling
+- id: customer-feedback
+  name: Customer Feedback
+- id: product-roadmap
+  name: Product Roadmap
+- id: whiteboard
+  name: Whiteboard
+- id: personal-knowledge-management
+  name: Personal Knowledge Management
+- id: networked-notes
+  name: Networked Notes
+- id: spending-tracker
+  name: Spending Tracker
+- id: car-shopping
+  name: Car Shopping
+- id: comparison
+  name: Comparison
+- id: data-marketplace
+  name: Data Marketplace
+- id: pay-as-you-go
+  name: Pay As You Go
+- id: used-cars
+  name: Used Cars
+- id: trading-cards
+  name: Trading Cards
+- id: vehicle-history
+  name: Vehicle History
+- id: instant-offers
+  name: Instant Offers
+- id: auto-parts
+  name: Auto Parts
+- id: retailer
+  name: Retailer
+- id: html-publishing
+  name: Html Publishing
+- id: ai-generated
+  name: Ai Generated
+- id: shareable-links
+  name: Shareable Links
+- id: password-protected
+  name: Password Protected
+- id: car-listings
+  name: Car Listings
+- id: emerging-markets
+  name: Emerging Markets
+- id: australia
+  name: Australia
+- id: reviews
+  name: Reviews
+- id: car-research
+  name: Car Research
+- id: cashback
+  name: Cashback
+- id: serverless
+  name: Serverless
+- id: app-deployment
+  name: App Deployment
+- id: zoho
+  name: Zoho
+- id: reporting
+  name: Reporting
+- id: catholic
+  name: Catholic
+- id: churches
+  name: Churches
+- id: mass-times
+  name: Mass Times
+- id: market-intelligence
+  name: Market Intelligence
+- id: competitive-intelligence
+  name: Competitive Intelligence
+- id: data-connectors
+  name: Data Connectors
+- id: beauty
+  name: Beauty
+- id: product-recommendations
+  name: Product Recommendations
+- id: survey-analysis
+  name: Survey Analysis
+- id: sentiment-analysis
+  name: Sentiment Analysis
+- id: open-ended-responses
+  name: Open Ended Responses
+- id: certificates
+  name: Certificates
+- id: badges
+  name: Badges
+- id: personal-shopper
+  name: Personal Shopper
+- id: ai-shopping
+  name: Ai Shopping
+- id: tennis
+  name: Tennis
+- id: pickleball
+  name: Pickleball
+- id: partner-matching
+  name: Partner Matching
+- id: petitions
+  name: Petitions
+- id: civic-engagement
+  name: Civic Engagement
+- id: activism
+  name: Activism
+- id: b2b
+  name: B2B
+- id: attribution
+  name: Attribution
+- id: gtm-intelligence
+  name: GTM Intelligence
+- id: subscription-analytics
+  name: Subscription Analytics
+- id: revenue
+  name: Revenue
+- id: ad-campaigns
+  name: Ad Campaigns
+- id: marketing
+  name: Marketing
+- id: game-cheats
+  name: Game Cheats
+- id: walkthroughs
+  name: Walkthroughs
+- id: travel-checklist
+  name: Travel Checklist
+- id: packing
+  name: Packing
+- id: trip-planning
+  name: Trip Planning
+- id: kitchen-assistant
+  name: Kitchen Assistant
+- id: recipe-planning
+  name: Recipe Planning
+- id: meal-planning
+  name: Meal Planning
+- id: homework
+  name: Homework
+- id: study-help
+  name: Study Help
+- id: multiplayer
+  name: Multiplayer
+- id: analysis
+  name: Analysis
+- id: openings
+  name: Openings
+- id: healthcare
+  name: Healthcare
+- id: careers
+  name: Careers
+- id: private-equity
+  name: Private Equity
+- id: portfolio-data
+  name: Portfolio Data
+- id: limited-partner
+  name: Limited Partner
+- id: chemistry
+  name: Chemistry
+- id: simulation
+  name: Simulation
+- id: digital-asset-management
+  name: Digital Asset Management
+- id: streaming
+  name: Streaming
+- id: action-items
+  name: Action Items
+- id: context-retrieval
+  name: Context Retrieval
+- id: automation
+  name: Automation
+- id: live-shopping
+  name: Live Shopping
+- id: korean-retail
+  name: Korean Retail
+- id: esg
+  name: ESG
+- id: sustainability
+  name: Sustainability
+- id: risk-analysis
+  name: Risk Analysis
+- id: prospecting
+  name: Prospecting
+- id: budgeting
+  name: Budgeting
+- id: ai-assistant
+  name: Ai Assistant
+- id: govcon
+  name: Govcon
+- id: subscription-data
+  name: Subscription Data
+- id: organizer
+  name: Organizer
+- id: inventory-management
+  name: Inventory Management
+- id: personal-items
+  name: Personal Items
+- id: media-management
+  name: Media Management
+- id: cdn
+  name: CDN
+- id: mobile-ads
+  name: Mobile Ads
+- id: monetization
+  name: Monetization
+- id: win-loss
+  name: Win Loss
+- id: decision-intelligence
+  name: Decision Intelligence
+- id: global-markets
+  name: Global Markets
+- id: investment-research
+  name: Investment Research
+- id: agent-management
+  name: Agent Management
+- id: collaboration
+  name: Collaboration
+- id: python
+  name: Python
+- id: coding
+  name: Coding
+- id: reading
+  name: Reading
+- id: phonics
+  name: Phonics
+- id: form-management
+  name: Form Management
+- id: form-analysis
+  name: Form Analysis
+- id: form-submissions
+  name: Form Submissions
+- id: ttb
+  name: Ttb
+- id: alcohol-labeling
+  name: Alcohol Labeling
+- id: certificate-of-label-approval
+  name: Certificate Of Label Approval
+- id: college-apparel
+  name: College Apparel
+- id: fan-gear
+  name: Fan Gear
+- id: merchandise
+  name: Merchandise
+- id: online-degrees
+  name: Online Degrees
+- id: palette
+  name: Palette
+- id: community
+  name: Community
+- id: ai-search
+  name: AI Search
+- id: data-monitoring
+  name: Data Monitoring
+- id: scientific-research
+  name: Scientific Research
+- id: literature-synthesis
+  name: Literature Synthesis
+- id: construction
+  name: Construction
+- id: consulting
+  name: Consulting
+- id: freelance
+  name: Freelance
+- id: project-based-work
+  name: Project Based Work
+- id: contact-center
+  name: Contact Center
+- id: association
+  name: Association
+- id: business-data
+  name: Business Data
+- id: natural-language-queries
+  name: Natural Language Queries
+- id: dictation-notes
+  name: Dictation Notes
+- id: voice-notes
+  name: Voice Notes
+- id: file-conversion
+  name: File Conversion
+- id: backend-as-a-service
+  name: Backend As A Service
+- id: usmle
+  name: USMLE
+- id: medical
+  name: Medical
+- id: exam-prep
+  name: Exam Prep
+- id: workplace-sentiment
+  name: Workplace Sentiment
+- id: labor-market
+  name: Labor Market
+- id: dach-region
+  name: Dach Region
+- id: document-search
+  name: Document Search
+- id: holiday-rental
+  name: Holiday Rental
+- id: puglia
+  name: Puglia
+- id: vacation
+  name: Vacation
+- id: holiday-rentals
+  name: Holiday Rentals
+- id: cottages
+  name: Cottages
+- id: data-pipelines
+  name: Data Pipelines
+- id: course-creation
+  name: Course Creation
+- id: enterprise-search
+  name: Enterprise Search
+- id: e-bike
+  name: E Bike
+- id: model-finder
+  name: Model Finder
+- id: market-research
+  name: Market Research
+- id: code-snippets
+  name: Code Snippets
+- id: video
+  name: Video
+- id: partnerships
+  name: Partnerships
+- id: data
+  name: Data
+- id: cruise
+  name: Cruise
+- id: deal-aggregation
+  name: Deal Aggregation
+- id: on-chain-analytics
+  name: On Chain Analytics
+- id: portfolio
+  name: Portfolio
+- id: semantic-layer
+  name: Semantic Layer
+- id: resume-builder
+  name: Resume Builder
+- id: cv
+  name: CV
+- id: ireland
+  name: Ireland
+- id: institutional-allocators
+  name: Institutional Allocators
+- id: fund-data
+  name: Fund Data
+- id: financial-kpis
+  name: Financial KPIs
+- id: auditable
+  name: Auditable
+- id: personal-injury
+  name: Personal Injury
+- id: legal-help
+  name: Legal Help
+- id: law
+  name: Law
+- id: technical-data
+  name: Technical Data
+- id: context-lookup
+  name: Context Lookup
+- id: organizational-data
+  name: Organizational Data
+- id: data-queries
+  name: Data Queries
+- id: observability
+  name: Observability
+- id: logs
+  name: Logs
+- id: metrics
+  name: Metrics
+- id: traces
+  name: Traces
+- id: optimization
+  name: Optimization
+- id: finance-management
+  name: Finance Management
+- id: ma
+  name: M&A
+- id: virtual-data-room
+  name: Virtual Data Room
+- id: conversational
+  name: Conversational
+- id: dc-government
+  name: Dc Government
+- id: procurement
+  name: Procurement
+- id: contract-awards
+  name: Contract Awards
+- id: rental-property
+  name: Rental Property
+- id: investment-analysis
+  name: Investment Analysis
+- id: discount-codes
+  name: Discount Codes
+- id: global-hr
+  name: Global Hr
+- id: contractor-management
+  name: Contractor Management
+- id: international-hiring
+  name: International Hiring
+- id: data-notebooks
+  name: Data Notebooks
+- id: ai-agents
+  name: Ai Agents
+- id: abm
+  name: ABM
+- id: account-intelligence
+  name: Account Intelligence
+- id: corporate-events
+  name: Corporate Events
+- id: event-planning
+  name: Event Planning
+- id: entertainment-booking
+  name: Entertainment Booking
+- id: architecture
+  name: Architecture
+- id: dubai
+  name: Dubai
+- id: government
+  name: Government
+- id: datasets
+  name: Datasets
+- id: personal
+  name: Personal
+- id: relationship
+  name: Relationship
+- id: vps
+  name: Vps
+- id: droplets
+  name: Droplets
+- id: infrastructure
+  name: Infrastructure
+- id: finance-analytics
+  name: Finance Analytics
+- id: sweden
+  name: Sweden
+- id: direct-rates
+  name: Direct Rates
+- id: promos
+  name: Promos
+- id: ferry
+  name: Ferry
+- id: business-credit
+  name: Business Credit
+- id: risk-intelligence
+  name: Risk Intelligence
+- id: product-knowledge
+  name: Product Knowledge
+- id: mobile-topup
+  name: Mobile Topup
+- id: prepaid
+  name: Prepaid
+- id: recharge
+  name: Recharge
+- id: e-signature
+  name: E Signature
+- id: contracts
+  name: Contracts
+- id: network-monitoring
+  name: Network Monitoring
+- id: device-monitoring
+  name: Device Monitoring
+- id: connectivity
+  name: Connectivity
+- id: llc-formation
+  name: LLC Formation
+- id: business-compliance
+  name: Business Compliance
+- id: groceries
+  name: Groceries
+- id: escrow
+  name: Escrow
+- id: month-end-close
+  name: Month End Close
+- id: research-repository
+  name: Research Repository
+- id: business-news
+  name: Business News
+- id: news-archives
+  name: News Archives
+- id: licensed-content
+  name: Licensed Content
+- id: sports-betting
+  name: Sports Betting
+- id: fantasy-sports
+  name: Fantasy Sports
+- id: document-review
+  name: Document Review
+- id: gift-exchange
+  name: Gift Exchange
+- id: secret-santa
+  name: Secret Santa
+- id: holiday
+  name: Holiday
+- id: flashcards
+  name: Flashcards
+- id: spaced-repetition
+  name: Spaced Repetition
+- id: drug-information
+  name: Drug Information
+- id: pharmacology
+  name: Pharmacology
+- id: drug-interactions
+  name: Drug Interactions
+- id: drury-hotels
+  name: Drury Hotels
+- id: sauces
+  name: Sauces
+- id: seasonings
+  name: Seasonings
+- id: task-capture
+  name: Task Capture
+- id: product-alternatives
+  name: Product Alternatives
+- id: dupes
+  name: Dupes
+- id: affordable-shopping
+  name: Affordable Shopping
+- id: property-market-intelligence
+  name: Property Market Intelligence
+- id: music-promotion
+  name: Music Promotion
+- id: video-promotion
+  name: Video Promotion
+- id: marketing-partner
+  name: Marketing Partner
+- id: international
+  name: International
+- id: redaction
+  name: Redaction
+- id: privacy
+  name: Privacy
+- id: vehicle-valuation
+  name: Vehicle Valuation
+- id: universities
+  name: Universities
+- id: online-learning
+  name: Online Learning
+- id: courses
+  name: Courses
+- id: group-travel
+  name: Group Travel
+- id: young-adults
+  name: Young Adults
+- id: tours
+  name: Tours
+- id: enterprise-content
+  name: Enterprise Content
+- id: korean-lifestyle
+  name: Korean Lifestyle
+- id: shopping-mall
+  name: Shopping Mall
+- id: payment-tracking
+  name: Payment Tracking
+- id: bankruptcy
+  name: Bankruptcy
+- id: legal-research
+  name: Legal Research
+- id: fashion-stylist
+  name: Fashion Stylist
+- id: personal-styling
+  name: Personal Styling
+- id: ai-research-assistant
+  name: Ai Research Assistant
+- id: literature-review
+  name: Literature Review
+- id: scientific-literature
+  name: Scientific Literature
+- id: manga
+  name: Manga
+- id: recommendations
+  name: Recommendations
+- id: turkey
+  name: Turkey
+- id: children
+  name: Children
+- id: social-stories
+  name: Social Stories
+- id: knowledge-vault
+  name: Knowledge Vault
+- id: workers-compensation
+  name: Workers Compensation
+- id: commercial-insurance
+  name: Commercial Insurance
+- id: referral-marketing
+  name: Referral Marketing
+- id: brand-ambassador
+  name: Brand Ambassador
+- id: endurance-training
+  name: Endurance Training
+- id: fitness
+  name: Fitness
+- id: race-preparation
+  name: Race Preparation
+- id: resume
+  name: Resume
+- id: rss-reader
+  name: Rss Reader
+- id: news-reader
+  name: News Reader
+- id: equipment-rental
+  name: Equipment Rental
+- id: booking-management
+  name: Booking Management
+- id: error-logs
+  name: Error Logs
+- id: debugging
+  name: Debugging
+- id: term-life-insurance
+  name: Term Life Insurance
+- id: life-insurance
+  name: Life Insurance
+- id: insurance-application
+  name: Insurance Application
+- id: handmade
+  name: Handmade
+- id: vintage
+  name: Vintage
+- id: sat
+  name: SAT
+- id: test-prep
+  name: Test Prep
+- id: spanish-insurance
+  name: Spanish Insurance
+- id: international-rail
+  name: International Rail
+- id: eurostars
+  name: Eurostars
+- id: event-discovery
+  name: Event Discovery
+- id: ticketing
+  name: Ticketing
+- id: local-events
+  name: Local Events
+- id: multi-carrier
+  name: Multi Carrier
+- id: room-availability
+  name: Room Availability
+- id: insurance-estimates
+  name: Insurance Estimates
+- id: credit-based-insurance
+  name: Credit Based Insurance
+- id: personal-loans
+  name: Personal Loans
+- id: credit
+  name: Credit
+- id: executive-jobs
+  name: Executive Jobs
+- id: leadership
+  name: Leadership
+- id: job-marketplace
+  name: Job Marketplace
+- id: vacation-stays
+  name: Vacation Stays
+- id: face-yoga
+  name: Face Yoga
+- id: facial-exercises
+  name: Facial Exercises
+- id: investment-data
+  name: Investment Data
+- id: wholesale
+  name: Wholesale
+- id: retail
+  name: Retail
+- id: czech
+  name: Czech
+- id: freelancers
+  name: Freelancers
+- id: media-generation
+  name: Media Generation
+- id: sports-analysis
+  name: Sports Analysis
+- id: cheap-flights
+  name: Cheap Flights
+- id: activities
+  name: Activities
+- id: meeting-recording
+  name: Meeting Recording
+- id: ai-summaries
+  name: Ai Summaries
+- id: video-conferencing
+  name: Video Conferencing
+- id: fattal
+  name: Fattal
+- id: social-media-publishing
+  name: Social Media Publishing
+- id: mediterranean
+  name: Mediterranean
+- id: immersive-experiences
+  name: Immersive Experiences
+- id: field-service
+  name: Field Service
+- id: mobile
+  name: Mobile
+- id: france
+  name: France
+- id: property-listings
+  name: Property Listings
+- id: file-access
+  name: File Access
+- id: financial-accounts
+  name: Financial Accounts
+- id: personal-insights
+  name: Personal Insights
+- id: stock-market
+  name: Stock Market
+- id: sec-filings
+  name: SEC Filings
+- id: financial-statements
+  name: Financial Statements
+- id: financial-summarization
+  name: Financial Summarization
+- id: company-financials
+  name: Company Financials
+- id: company-filings
+  name: Company Filings
+- id: career-development
+  name: Career Development
+- id: self-reflection
+  name: Self Reflection
+- id: work-impact
+  name: Work Impact
+- id: financial-advisor
+  name: Financial Advisor
+- id: portfolio-management
+  name: Portfolio Management
+- id: car-subscription
+  name: Car Subscription
+- id: leasing
+  name: Leasing
+- id: event-business
+  name: Event Business
+- id: bank-intelligence
+  name: Bank Intelligence
+- id: banking-analytics
+  name: Banking Analytics
+- id: open-banking
+  name: Open Banking
+- id: meeting-transcription
+  name: Meeting Transcription
+- id: search
+  name: Search
+- id: sandwiches
+  name: Sandwiches
+- id: public-company-data
+  name: Public Company Data
+- id: fundamental-data
+  name: Fundamental Data
+- id: workout-builder
+  name: Workout Builder
+- id: weightlifting
+  name: Weightlifting
+- id: set-logging
+  name: Set Logging
+- id: workout-recommendations
+  name: Workout Recommendations
+- id: personalized-fitness
+  name: Personalized Fitness
+- id: garmin
+  name: Garmin
+- id: health-data
+  name: Health Data
+- id: fitness-data
+  name: Fitness Data
+- id: flag-football
+  name: Flag Football
+- id: scorekeeping
+  name: Scorekeeping
+- id: sports-stats
+  name: Sports Stats
+- id: roster-analysis
+  name: Roster Analysis
+- id: building-materials
+  name: Building Materials
+- id: sustainable-architecture
+  name: Sustainable Architecture
+- id: real-estate-deals
+  name: Real Estate Deals
+- id: transaction-pipeline
+  name: Transaction Pipeline
+- id: award-flights
+  name: Award Flights
+- id: points
+  name: Points
+- id: miles
+  name: Miles
+- id: frequent-flyer
+  name: Frequent Flyer
+- id: tv-shows
+  name: TV Shows
+- id: race-planning
+  name: Race Planning
+- id: supply-chain
+  name: Supply Chain
+- id: demand-forecasting
+  name: Demand Forecasting
+- id: football
+  name: Football
+- id: league-tables
+  name: League Tables
+- id: match-results
+  name: Match Results
+- id: aviation
+  name: Aviation
+- id: pilots
+  name: Pilots
+- id: flight-planning
+  name: Flight Planning
+- id: market-tracking
+  name: Market Tracking
+- id: investment-management
+  name: Investment Management
+- id: form-extraction
+  name: Form Extraction
+- id: pdf-forms
+  name: Pdf Forms
+- id: data-extraction
+  name: Data Extraction
+- id: form-builder
+  name: Form Builder
+- id: surveys
+  name: Surveys
+- id: response-analysis
+  name: Response Analysis
+- id: lead-capture
+  name: Lead Capture
+- id: signups
+  name: Signups
+- id: quizzes
+  name: Quizzes
+- id: formula-assistant
+  name: Formula Assistant
+- id: regex
+  name: Regex
+- id: self-employed-banking
+  name: Self Employed Banking
+- id: bookkeeping
+  name: Bookkeeping
+- id: taxes
+  name: Taxes
+- id: application-tracking
+  name: Application Tracking
+- id: editing
+  name: Editing
+- id: freight
+  name: Freight
+- id: wearables
+  name: Wearables
+- id: health-trends
+  name: Health Trends
+- id: freediving
+  name: Freediving
+- id: training-planner
+  name: Training Planner
+- id: water-sports
+  name: Water Sports
+- id: salon
+  name: Salon
+- id: florist
+  name: Florist
+- id: hobbies
+  name: Hobbies
+- id: leisure
+  name: Leisure
+- id: work-hours
+  name: Work Hours
+- id: hourly-teams
+  name: Hourly Teams
+- id: gardening
+  name: Gardening
+- id: plant-care
+  name: Plant Care
+- id: planner
+  name: Planner
+- id: self-help
+  name: Self Help
+- id: investing
+  name: Investing
+- id: watchlist
+  name: Watchlist
+- id: price-alerts
+  name: Price Alerts
+- id: ecommerce-analytics
+  name: Ecommerce Analytics
+- id: email
+  name: Email
+- id: voice-matching
+  name: Voice Matching
+- id: buyer-intent
+  name: Buyer Intent
+- id: sales-intelligence
+  name: Sales Intelligence
+- id: g2
+  name: G2
+- id: artisan-fashion
+  name: Artisan Fashion
+- id: craft
+  name: Craft
+- id: life-coaching
+  name: Life Coaching
+- id: guidance
+  name: Guidance
+- id: crypto-trading
+  name: Crypto Trading
+- id: trading-bots
+  name: Trading Bots
+- id: video-games
+  name: Video Games
+- id: sports-tickets
+  name: Sports Tickets
+- id: concert-tickets
+  name: Concert Tickets
+- id: last-minute
+  name: Last Minute
+- id: ticket-marketplace
+  name: Ticket Marketplace
+- id: docs
+  name: Docs
+- id: cms
+  name: Cms
+- id: content-management
+  name: Content Management
+- id: natural-language
+  name: Natural Language
+- id: price-tracking
+  name: Price Tracking
+- id: product-saving
+  name: Product Saving
+- id: product-discovery
+  name: Product Discovery
+- id: consumer-electronics
+  name: Consumer Electronics
+- id: fast-delivery
+  name: Fast Delivery
+- id: designers
+  name: Designers
+- id: mind-mapping
+  name: Mind Mapping
+- id: conversation-visualization
+  name: Conversation Visualization
+- id: worldwide
+  name: Worldwide
+- id: git
+  name: Git
+- id: code-patches
+  name: Code Patches
+- id: github
+  name: Github
+- id: source-code
+  name: Source Code
+- id: repositories
+  name: Repositories
+- id: memorial
+  name: Memorial
+- id: tribute
+  name: Tribute
+- id: vocabulary
+  name: Vocabulary
+- id: dating
+  name: Dating
+- id: connections
+  name: Connections
+- id: relationships
+  name: Relationships
+- id: gmail
+  name: Gmail
+- id: inbox
+  name: Inbox
+- id: writing
+  name: Writing
+- id: note-taking
+  name: Note Taking
+- id: handwritten-notes
+  name: Handwritten Notes
+- id: google-calendar
+  name: Google Calendar
+- id: google-contacts
+  name: Google Contacts
+- id: contacts
+  name: Contacts
+- id: address-book
+  name: Address Book
+- id: google-drive
+  name: Google Drive
+- id: cloud-storage
+  name: Cloud Storage
+- id: docs-sheets-slides
+  name: Docs Sheets Slides
+- id: knowledge-search
+  name: Knowledge Search
+- id: property-valuation
+  name: Property Valuation
+- id: patents
+  name: Patents
+- id: prior-art
+  name: Prior Art
+- id: flight-deals
+  name: Flight Deals
+- id: federal-contracts
+  name: Federal Contracts
+- id: gov-bids
+  name: Gov Bids
+- id: contracting-research
+  name: Contracting Research
+- id: business-financial-analysis
+  name: Business Financial Analysis
+- id: cash-flow
+  name: Cash Flow
+- id: ai-notes
+  name: Ai Notes
+- id: meeting-assistant
+  name: Meeting Assistant
+- id: email-creation
+  name: Email Creation
+- id: landing-pages
+  name: Landing Pages
+- id: global-property-data
+  name: Global Property Data
+- id: market-insights
+  name: Market Insights
+- id: property-management
+  name: Property Management
+- id: business-growth
+  name: Business Growth
+- id: marketing-tasks
+  name: Marketing Tasks
+- id: restaurant-discovery
+  name: Restaurant Discovery
+- id: takeout
+  name: Takeout
+- id: organic
+  name: Organic
+- id: expert-network
+  name: Expert Network
+- id: institutional-research
+  name: Institutional Research
+- id: expert-calls
+  name: Expert Calls
+- id: ai-memory
+  name: Ai Memory
+- id: notebooks
+  name: Notebooks
+- id: knowledge-management
+  name: Knowledge Management
+- id: second-hand
+  name: Second Hand
+- id: team-insights
+  name: Team Insights
+- id: headcount-management
+  name: Headcount Management
+- id: jewelry
+  name: Jewelry
+- id: accessories
+  name: Accessories
+- id: tax
+  name: Tax
+- id: tax-preparation
+  name: Tax Preparation
+- id: israeli-news
+  name: Israeli News
+- id: habit-tracking
+  name: Habit Tracking
+- id: routine-building
+  name: Routine Building
+- id: self-improvement
+  name: Self Improvement
+- id: registry
+  name: Registry
+- id: ai-booking
+  name: AI Booking
+- id: startup-discovery
+  name: Startup Discovery
+- id: home-renovation
+  name: Home Renovation
+- id: remodeling
+  name: Remodeling
+- id: experiences
+  name: Experiences
+- id: customer-persona
+  name: Customer Persona
+- id: deep-research
+  name: Deep Research
+- id: filings
+  name: Filings
+- id: influencer-marketing
+  name: Influencer Marketing
+- id: creator-discovery
+  name: Creator Discovery
+- id: amazon-seller
+  name: Amazon Seller
+- id: product-research
+  name: Product Research
+- id: travel-insurance
+  name: Travel Insurance
+- id: travel-insurance-comparison
+  name: Travel Insurance Comparison
+- id: visitor-medical-insurance
+  name: Visitor Medical Insurance
+- id: employment
+  name: Employment
+- id: sales-automation
+  name: Sales Automation
+- id: workflow-design
+  name: Workflow Design
+- id: plain-language
+  name: Plain Language
+- id: wedding
+  name: Wedding
+- id: venues
+  name: Venues
+- id: prague
+  name: Prague
+- id: boutique-hotel
+  name: Boutique Hotel
+- id: sneakers
+  name: Sneakers
+- id: athletic-gear
+  name: Athletic Gear
+- id: sportswear
+  name: Sportswear
+- id: sales-enablement
+  name: Sales Enablement
+- id: hilton
+  name: Hilton
+- id: license-plate
+  name: License Plate
+- id: personal-notes
+  name: Personal Notes
+- id: persistent-memory
+  name: Persistent Memory
+- id: vacation-rentals
+  name: Vacation Rentals
+- id: event-services
+  name: Event Services
+- id: inbox-management
+  name: Inbox Management
+- id: hostinger
+  name: Hostinger
+- id: domain
+  name: Domain
+- id: charts
+  name: Charts
+- id: madrid
+  name: Madrid
+- id: palmanova
+  name: Palmanova
+- id: availability
+  name: Availability
+- id: germany
+  name: Germany
+- id: property-matching
+  name: Property Matching
+- id: act
+  name: ACT
+- id: hubspot
+  name: Hubspot
+- id: crm-optimization
+  name: CRM Optimization
+- id: holiday-lighting
+  name: Holiday Lighting
+- id: seasonal
+  name: Seasonal
+- id: fintech-news
+  name: Fintech News
+- id: hungarian-news
+  name: Hungarian News
+- id: hyatt
+  name: Hyatt
+- id: cpq
+  name: CPQ
+- id: billing
+  name: Billing
+- id: revenue-management
+  name: Revenue Management
+- id: document-qa
+  name: Document Q&A
+- id: document-analysis
+  name: Document Analysis
+- id: floor-plans
+  name: Floor Plans
+- id: software-architecture
+  name: Software Architecture
+- id: diagrams
+  name: Diagrams
+- id: prototyping
+  name: Prototyping
+- id: beta
+  name: Beta
+- id: portugal
+  name: Portugal
+- id: due-diligence
+  name: Due Diligence
+- id: ihg
+  name: IHG
+- id: eifel
+  name: Eifel
+- id: trier
+  name: Trier
+- id: marketing-data
+  name: Marketing Data
+- id: workflow-automation
+  name: Workflow Automation
+- id: business-processes
+  name: Business Processes
+- id: startup-finance
+  name: Startup Finance
+- id: supplements
+  name: Supplements
+- id: personalized-recommendations
+  name: Personalized Recommendations
+- id: science
+  name: Science
+- id: transparent-research
+  name: Transparent Research
+- id: scientific-information
+  name: Scientific Information
+- id: guided-meditations
+  name: Guided Meditations
+- id: instant
+  name: Instant
+- id: single-prompt
+  name: Single Prompt
+- id: step-challenge
+  name: Step Challenge
+- id: walking
+  name: Walking
+- id: team-challenge
+  name: Team Challenge
+- id: ai-insurance-assistant
+  name: Ai Insurance Assistant
+- id: insurance-guidance
+  name: Insurance Guidance
+- id: coverage-terms
+  name: Coverage Terms
+- id: multi-carrier-quotes
+  name: Multi Carrier Quotes
+- id: background-analysis
+  name: Background Analysis
+- id: ibkr
+  name: IBKR
+- id: intercom
+  name: Intercom
+- id: internships
+  name: Internships
+- id: jobs
+  name: Jobs
+- id: hiring-workflow
+  name: Hiring Workflow
+- id: candidate-tracking
+  name: Candidate Tracking
+- id: credit-score
+  name: Credit Score
+- id: financial-products
+  name: Financial Products
+- id: sms-marketing
+  name: SMS Marketing
+- id: small-business-accounting
+  name: Small Business Accounting
+- id: tax-filing
+  name: Tax Filing
+- id: wealth-planning
+  name: Wealth Planning
+- id: investment-modeling
+  name: Investment Modeling
+- id: meetups
+  name: Meetups
+- id: seller-verification
+  name: Seller Verification
+- id: legitimacy-check
+  name: Legitimacy Check
+- id: fraud-prevention
+  name: Fraud Prevention
+- id: travel-safety
+  name: Travel Safety
+- id: safety-ratings
+  name: Safety Ratings
+- id: sightseeing
+  name: Sightseeing
+- id: mobile-scanning
+  name: Mobile Scanning
+- id: vacation-packages
+  name: Vacation Packages
+- id: israel
+  name: Israel
+- id: italian
+  name: Italian
+- id: tutors
+  name: Tutors
+- id: work-reports
+  name: Work Reports
+- id: timesheets
+  name: Timesheets
+- id: meta-search
+  name: Meta Search
+- id: live-music
+  name: Live Music
+- id: concert-discovery
+  name: Concert Discovery
+- id: music-events
+  name: Music Events
+- id: rental-management
+  name: Rental Management
+- id: japanese-products
+  name: Japanese Products
+- id: cross-border-shopping
+  name: Cross Border Shopping
+- id: kazakhstan-shipping
+  name: Kazakhstan Shipping
+- id: lithuania
+  name: Lithuania
+- id: money-management
+  name: Money Management
+- id: digital-marketing
+  name: Digital Marketing
+- id: repair-estimates
+  name: Repair Estimates
+- id: private-jet
+  name: Private Jet
+- id: charter
+  name: Charter
+- id: luxury-travel
+  name: Luxury Travel
+- id: small-business
+  name: Small Business
+- id: ai-assisted
+  name: Ai Assisted
+- id: trip-discovery
+  name: Trip Discovery
+- id: travel-timing
+  name: Travel Timing
+- id: global
+  name: Global
+- id: remote-jobs
+  name: Remote Jobs
+- id: work-from-home
+  name: Work From Home
+- id: aggregator
+  name: Aggregator
+- id: staging-environment
+  name: Staging Environment
+- id: management
+  name: Management
+- id: payment-forms
+  name: Payment Forms
+- id: response-workflows
+  name: Response Workflows
+- id: journaling
+  name: Journaling
+- id: daily-habits
+  name: Daily Habits
+- id: guided-prompts
+  name: Guided Prompts
+- id: orders
+  name: Orders
+- id: cleaning
+  name: Cleaning
+- id: saju
+  name: Saju
+- id: korean-astrology
+  name: Korean Astrology
+- id: corporate-venues
+  name: Corporate Venues
+- id: meeting-rooms
+  name: Meeting Rooms
+- id: event-spaces
+  name: Event Spaces
+- id: interactive
+  name: Interactive
+- id: pricing
+  name: Pricing
+- id: training-insights
+  name: Training Insights
+- id: performance-analysis
+  name: Performance Analysis
+- id: athletic-improvement
+  name: Athletic Improvement
+- id: link-saving
+  name: Link Saving
+- id: short-term-rental
+  name: Short Term Rental
+- id: investment-property
+  name: Investment Property
+- id: airbnb
+  name: Airbnb
+- id: aeo
+  name: AEO
+- id: k-12
+  name: K 12
+- id: cover-letter
+  name: Cover Letter
+- id: home-swap
+  name: Home Swap
+- id: travel-network
+  name: Travel Network
+- id: exchange
+  name: Exchange
+- id: fingerboard
+  name: Fingerboard
+- id: skate-accessories
+  name: Skate Accessories
+- id: restaurant-management
+  name: Restaurant Management
+- id: kitchen-operations
+  name: Kitchen Operations
+- id: food-business
+  name: Food Business
+- id: visual-maps
+  name: Visual Maps
+- id: process-mapping
+  name: Process Mapping
+- id: product-search
+  name: Product Search
+- id: ecommerce-marketing
+  name: Ecommerce Marketing
+- id: email-analytics
+  name: Email Analytics
+- id: whiteboards
+  name: Whiteboards
+- id: workshops
+  name: Workshops
+- id: summarization
+  name: Summarization
+- id: german-marketplace
+  name: German Marketplace
+- id: rhine-neckar
+  name: Rhine Neckar
+- id: asia-pacific
+  name: Asia Pacific
+- id: campaign-creation
+  name: Campaign Creation
+- id: link-in-bio
+  name: Link In Bio
+- id: creator-tools
+  name: Creator Tools
+- id: route-planning
+  name: Route Planning
+- id: shopify
+  name: Shopify
+- id: email-design
+  name: Email Design
+- id: austria
+  name: Austria
+- id: vienna
+  name: Vienna
+- id: investment-strategy
+  name: Investment Strategy
+- id: portfolio-alignment
+  name: Portfolio Alignment
+- id: crypto-news
+  name: Crypto News
+- id: crypto-assets
+  name: Crypto Assets
+- id: credit-cards
+  name: Credit Cards
+- id: animation
+  name: Animation
+- id: noise-cancellation
+  name: Noise Cancellation
+- id: website-analytics
+  name: Website Analytics
+- id: traffic-insights
+  name: Traffic Insights
+- id: net-worth
+  name: Net Worth
+- id: wealth-tracking
+  name: Wealth Tracking
+- id: line
+  name: Line
+- id: message-archive
+  name: Message Archive
+- id: japan
+  name: Japan
+- id: french-news
+  name: French News
+- id: regional-news
+  name: Regional News
+- id: event-invitations
+  name: Event Invitations
+- id: rsvp-management
+  name: Rsvp Management
+- id: guest-tracking
+  name: Guest Tracking
+- id: travel-planning
+  name: Travel Planning
+- id: lawn-care
+  name: Lawn Care
+- id: landscaping
+  name: Landscaping
+- id: cost-estimates
+  name: Cost Estimates
+- id: property-planning
+  name: Property Planning
+- id: development-data
+  name: Development Data
+- id: agricultural-machinery
+  name: Agricultural Machinery
+- id: farm-equipment
+  name: Farm Equipment
+- id: english
+  name: English
+- id: travel-deals
+  name: Travel Deals
+- id: laundry
+  name: Laundry
+- id: dry-cleaning
+  name: Dry Cleaning
+- id: ai-travel
+  name: AI Travel
+- id: itinerary
+  name: Itinerary
+- id: travel-info
+  name: Travel Info
+- id: current-events
+  name: Current Events
+- id: expense-tracking
+  name: Expense Tracking
+- id: commercial-real-estate
+  name: Commercial Real Estate
+- id: brokerage
+  name: Brokerage
+- id: north-america
+  name: North America
+- id: business-formation
+  name: Business Formation
+- id: italian-law
+  name: Italian Law
+- id: french-insurance
+  name: French Insurance
+- id: business-messaging
+  name: Business Messaging
+- id: customer-chat
+  name: Customer Chat
+- id: chat-management
+  name: Chat Management
+- id: deal-analysis
+  name: Deal Analysis
+- id: affiliate-marketing
+  name: Affiliate Marketing
+- id: partner-insights
+  name: Partner Insights
+- id: steam
+  name: Steam
+- id: korean-fashion
+  name: Korean Fashion
+- id: brand-store
+  name: Brand Store
+- id: insurance-shopping
+  name: Insurance Shopping
+- id: liberty-mutual
+  name: Liberty Mutual
+- id: public-procurement
+  name: Public Procurement
+- id: tender-analysis
+  name: Tender Analysis
+- id: government-tenders
+  name: Government Tenders
+- id: research-records
+  name: Research Records
+- id: ias
+  name: IAS
+- id: drafting
+  name: Drafting
+- id: sending
+  name: Sending
+- id: chat-based
+  name: Chat Based
+- id: lifestyle
+  name: Lifestyle
+- id: tips
+  name: Tips
+- id: habits
+  name: Habits
+- id: garmin-connected
+  name: Garmin Connected
+- id: strength-tracking
+  name: Strength Tracking
+- id: outbound-marketing
+  name: Outbound Marketing
+- id: email-campaigns
+  name: Email Campaigns
+- id: engineering
+  name: Engineering
+- id: issue-tracking
+  name: Issue Tracking
+- id: product-development
+  name: Product Development
+- id: linkedin-advertising
+  name: Linkedin Advertising
+- id: professional-network
+  name: Professional Network
+- id: social
+  name: Social
+- id: url-shortener
+  name: Url Shortener
+- id: click-tracking
+  name: Click Tracking
+- id: marketing-tools
+  name: Marketing Tools
+- id: knowledge-base-query
+  name: Knowledge Base Query
+- id: saved-notes
+  name: Saved Notes
+- id: finance-data-connector
+  name: Finance Data Connector
+- id: lottery
+  name: Lottery
+- id: customer-research
+  name: Customer Research
+- id: interviews
+  name: Interviews
+- id: listing-generator
+  name: Listing Generator
+- id: marketplace-sellers
+  name: Marketplace Sellers
+- id: pizza
+  name: Pizza
+- id: in-house-counsel
+  name: In House Counsel
+- id: peer-insights
+  name: Peer Insights
+- id: logistics
+  name: Logistics
+- id: dispatch
+  name: Dispatch
+- id: homes-for-sale
+  name: Homes For Sale
+- id: logo
+  name: Logo
+- id: trading-strategy
+  name: Trading Strategy
+- id: backtesting
+  name: Backtesting
+- id: restaurant-automation
+  name: Restaurant Automation
+- id: order-workflow
+  name: Order Workflow
+- id: results
+  name: Results
+- id: gambling
+  name: Gambling
+- id: prompt-to-app
+  name: Prompt To App
+- id: full-stack
+  name: Full Stack
+- id: vegetarian
+  name: Vegetarian
+- id: hardware
+  name: Hardware
+- id: financial-analytics
+  name: Financial Analytics
+- id: on-demand
+  name: On Demand
+- id: city-guide
+  name: City Guide
+- id: campinas
+  name: Campinas
+- id: motorcycles
+  name: Motorcycles
+- id: lead-generation
+  name: Lead Generation
+- id: organization
+  name: Organization
+- id: flowcharts
+  name: Flowcharts
+- id: scam-verification
+  name: Scam Verification
+- id: url-checking
+  name: Url Checking
+- id: financial-calculators
+  name: Financial Calculators
+- id: cosplay
+  name: Cosplay
+- id: armor
+  name: Armor
+- id: stl-files
+  name: Stl Files
+- id: comics
+  name: Comics
+- id: monitoring
+  name: Monitoring
+- id: multimodal-generation
+  name: Multimodal Generation
+- id: business-mapping
+  name: Business Mapping
+- id: mind-map
+  name: Mind Map
+- id: secure-workspace
+  name: Secure Workspace
+- id: data-analysis
+  name: Data Analysis
+- id: ad-ops
+  name: Ad Ops
+- id: luxury-fashion
+  name: Luxury Fashion
+- id: boutique
+  name: Boutique
+- id: real-estate-analytics
+  name: Real Estate Analytics
+- id: investment
+  name: Investment
+- id: cap-rate
+  name: Cap Rate
+- id: roi
+  name: Roi
+- id: aggregation
+  name: Aggregation
+- id: scam-protection
+  name: Scam Protection
+- id: phishing-protection
+  name: Phishing Protection
+- id: credit-repair
+  name: Credit Repair
+- id: debt-relief
+  name: Debt Relief
+- id: nih-grants
+  name: Nih Grants
+- id: grant-discovery
+  name: Grant Discovery
+- id: medical-research-funding
+  name: Medical Research Funding
+- id: meeting-transcripts
+  name: Meeting Transcripts
+- id: transcript-search
+  name: Transcript Search
+- id: meeting-recordings
+  name: Meeting Recordings
+- id: meeting-review
+  name: Meeting Review
+- id: social-events
+  name: Social Events
+- id: interest-groups
+  name: Interest Groups
+- id: ai-organized-notes
+  name: Ai Organized Notes
+- id: meeting-search
+  name: Meeting Search
+- id: video-search
+  name: Video Search
+- id: saved-videos
+  name: Saved Videos
+- id: meeting-memory
+  name: Meeting Memory
+- id: task-tracking
+  name: Task Tracking
+- id: mental-health
+  name: Mental Health
+- id: wellness-exercises
+  name: Wellness Exercises
+- id: mental-wellness
+  name: Mental Wellness
+- id: business-insurance-quotes
+  name: Business Insurance Quotes
+- id: game-development
+  name: Game Development
+- id: sdk
+  name: SDK
+- id: interview-analytics
+  name: Interview Analytics
+- id: candidate-assessment
+  name: Candidate Assessment
+- id: company-research
+  name: Company Research
+- id: intelligence
+  name: Intelligence
+- id: ecommerce-reports
+  name: Ecommerce Reports
+- id: social-media
+  name: Social Media
+- id: post-scheduling
+  name: Post Scheduling
+- id: metronome
+  name: Metronome
+- id: music-practice
+  name: Music Practice
+- id: agile
+  name: Agile
+- id: scrum
+  name: Scrum
+- id: local-news
+  name: Local News
+- id: midi
+  name: MIDI
+- id: music-composition
+  name: Music Composition
+- id: regulatory
+  name: Regulatory
+- id: case-law
+  name: Case Law
+- id: spanish-marketplace
+  name: Spanish Marketplace
+- id: property-sales
+  name: Property Sales
+- id: diagram-creation
+  name: Diagram Creation
+- id: web-app
+  name: Web App
+- id: publishing
+  name: Publishing
+- id: sadhguru
+  name: Sadhguru
+- id: guided-meditation
+  name: Guided Meditation
+- id: visual-collaboration
+  name: Visual Collaboration
+- id: cohorts
+  name: Cohorts
+- id: retention
+  name: Retention
+- id: uiux
+  name: UI/UX
+- id: design-references
+  name: Design References
+- id: erp
+  name: ERP
+- id: work-os
+  name: Work Os
+- id: cross-functional
+  name: Cross Functional
+- id: money-transfer
+  name: Money Transfer
+- id: remittance-comparison
+  name: Remittance Comparison
+- id: luxury-shopping
+  name: Luxury Shopping
+- id: catalog
+  name: Catalog
+- id: hvac
+  name: HVAC
+- id: heating
+  name: Heating
+- id: cooling
+  name: Cooling
+- id: moodys
+  name: Moody's
+- id: credit-data
+  name: Credit Data
+- id: credit-ratings
+  name: Credit Ratings
+- id: risk-analytics
+  name: Risk Analytics
+- id: buy-crypto
+  name: Buy Crypto
+- id: fund-analysis
+  name: Fund Analysis
+- id: mortgage
+  name: Mortgage
+- id: home-loans
+  name: Home Loans
+- id: pest-control
+  name: Pest Control
+- id: mosquito-control
+  name: Mosquito Control
+- id: duckdb
+  name: DuckDB
+- id: serverless-analytics
+  name: Serverless Analytics
+- id: workspace-control
+  name: Workspace Control
+- id: personal-trainer
+  name: Personal Trainer
+- id: ai-coaching
+  name: Ai Coaching
+- id: random
+  name: Random
+- id: apartments
+  name: Apartments
+- id: financial-news
+  name: Financial News
+- id: newswire
+  name: Newswire
+- id: government-auctions
+  name: Government Auctions
+- id: surplus-auctions
+  name: Surplus Auctions
+- id: government-bidding
+  name: Government Bidding
+- id: support-tickets
+  name: Support Tickets
+- id: lyrics
+  name: Lyrics
+- id: italian-mortgage
+  name: Italian Mortgage
+- id: mvp
+  name: MVP
+- id: neighborhood-intelligence
+  name: Neighborhood Intelligence
+- id: property-data
+  name: Property Data
+- id: fleet-tracking
+  name: Fleet Tracking
+- id: mileage
+  name: Mileage
+- id: canadian-insurance
+  name: Canadian Insurance
+- id: home-insurance
+  name: Home Insurance
+- id: rental-marketplace
+  name: Rental Marketplace
+- id: home-rental
+  name: Home Rental
+- id: landlord-connection
+  name: Landlord Connection
+- id: contact-card
+  name: Contact Card
+- id: digital-business-card
+  name: Digital Business Card
+- id: qr-code
+  name: Qr Code
+- id: networking
+  name: Networking
+- id: nutrition-tracking
+  name: Nutrition Tracking
+- id: calorie-counting
+  name: Calorie Counting
+- id: local
+  name: Local
+- id: korean-sports
+  name: Korean Sports
+- id: match-scores
+  name: Match Scores
+- id: non-alcoholic
+  name: Non Alcoholic
+- id: mocktails
+  name: Mocktails
+- id: beverages
+  name: Beverages
+- id: nail-salon
+  name: Nail Salon
+- id: business-naming
+  name: Business Naming
+- id: domain-generator
+  name: Domain Generator
+- id: branding
+  name: Branding
+- id: project-data
+  name: Project Data
+- id: ai-shopping-agent
+  name: Ai Shopping Agent
+- id: nashville
+  name: Nashville
+- id: food-order-forms
+  name: Food Order Forms
+- id: restaurant-forms
+  name: Restaurant Forms
+- id: catering
+  name: Catering
+- id: social-media-research
+  name: Social Media Research
+- id: trend-analysis
+  name: Trend Analysis
+- id: peer-to-peer
+  name: Peer To Peer
+- id: storage
+  name: Storage
+- id: parking
+  name: Parking
+- id: regulatory-research
+  name: Regulatory Research
+- id: postgresql
+  name: Postgresql
+- id: backend
+  name: Backend
+- id: flood-insurance
+  name: Flood Insurance
+- id: homeowners-insurance
+  name: Homeowners Insurance
+- id: flood-coverage
+  name: Flood Coverage
+- id: b2b-partner-discovery
+  name: B2b Partner Discovery
+- id: supplier-discovery
+  name: Supplier Discovery
+- id: social-security
+  name: Social Security
+- id: netlify
+  name: Netlify
+- id: governance
+  name: Governance
+- id: document-writing
+  name: Document Writing
+- id: computer-hardware
+  name: Computer Hardware
+- id: rss
+  name: Rss
+- id: news-aggregation
+  name: News Aggregation
+- id: budget-optimization
+  name: Budget Optimization
+- id: ai-agent
+  name: AI Agent
+- id: email-client
+  name: Email Client
+- id: ai-native
+  name: Ai Native
+- id: fast-email
+  name: Fast Email
+- id: builders
+  name: Builders
+- id: registered-agent
+  name: Registered Agent
+- id: email-security
+  name: Email Security
+- id: web-security
+  name: Web Security
+- id: chat-to-notes
+  name: Chat To Notes
+- id: task-extraction
+  name: Task Extraction
+- id: customer-messaging
+  name: Customer Messaging
+- id: notifications
+  name: Notifications
+- id: team-wikis
+  name: Team Wikis
+- id: nonprofit-accounting
+  name: Nonprofit Accounting
+- id: fund-accounting
+  name: Fund Accounting
+- id: home-insurance-quotes
+  name: Home Insurance Quotes
+- id: insurance-purchase
+  name: Insurance Purchase
+- id: note-search
+  name: Note Search
+- id: university-library
+  name: University Library
+- id: research-assistant
+  name: Research Assistant
+- id: catalog-search
+  name: Catalog Search
+- id: fda
+  name: Fda
+- id: medical-devices
+  name: Medical Devices
+- id: regulatory-intelligence
+  name: Regulatory Intelligence
+- id: debt-consolidation
+  name: Debt Consolidation
+- id: tax-comparison
+  name: Tax Comparison
+- id: net-income
+  name: Net Income
+- id: electronic-components
+  name: Electronic Components
+- id: parts-search
+  name: Parts Search
+- id: supplier-comparison
+  name: Supplier Comparison
+- id: distressed-debt
+  name: Distressed Debt
+- id: assistant
+  name: Assistant
+- id: daily-tasks
+  name: Daily Tasks
+- id: group-events
+  name: Group Events
+- id: crypto-exchange
+  name: Crypto Exchange
+- id: india-marketplace
+  name: India Marketplace
+- id: bi
+  name: BI
+- id: project-portfolio
+  name: Project Portfolio
+- id: offroad
+  name: Offroad
+- id: trail-navigation
+  name: Trail Navigation
+- id: atv
+  name: Atv
+- id: overlanding
+  name: Overlanding
+- id: ai-certification
+  name: AI Certification
+- id: openai
+  name: OpenAI
+- id: openai-api
+  name: Openai Api
+- id: api-key
+  name: Api Key
+- id: developer-platform
+  name: Developer Platform
+- id: browser-integration
+  name: Browser Integration
+- id: tabs
+  name: Tabs
+- id: bookmarks
+  name: Bookmarks
+- id: history
+  name: History
+- id: insurance-pricing
+  name: Insurance Pricing
+- id: pricing-reference
+  name: Pricing Reference
+- id: insurance-rates
+  name: Insurance Rates
+- id: options-analytics
+  name: Options Analytics
+- id: options-greeks
+  name: Options Greeks
+- id: options-strategy
+  name: Options Strategy
+- id: payoff-diagrams
+  name: Payoff Diagrams
+- id: pull-requests
+  name: Pull Requests
+- id: cash-app
+  name: Cash App
+- id: restaurant-ordering
+  name: Restaurant Ordering
+- id: expert-insight
+  name: Expert Insight
+- id: qualitative-research
+  name: Qualitative Research
+- id: practitioners
+  name: Practitioners
+- id: poland
+  name: Poland
+- id: outlining
+  name: Outlining
+- id: writing-structure
+  name: Writing Structure
+- id: outlook-calendar
+  name: Outlook Calendar
+- id: microsoft-365
+  name: Microsoft 365
+- id: outlook-email
+  name: Outlook Email
+- id: sales-engagement
+  name: Sales Engagement
+- id: outdoor-furniture
+  name: Outdoor Furniture
+- id: patio-furniture
+  name: Patio Furniture
+- id: home-goods
+  name: Home Goods
+- id: horses
+  name: Horses
+- id: equestrian
+  name: Equestrian
+- id: running-coach
+  name: Running Coach
+- id: run-tracking
+  name: Run Tracking
+- id: workout-tracker
+  name: Workout Tracker
+- id: seo-monitoring
+  name: SEO Monitoring
+- id: page-change-tracking
+  name: Page Change Tracking
+- id: shareable
+  name: Shareable
+- id: event-venues
+  name: Event Venues
+- id: venue-discovery
+  name: Venue Discovery
+- id: wedding-venues
+  name: Wedding Venues
+- id: document-tracking
+  name: Document Tracking
+- id: aliexpress
+  name: Aliexpress
+- id: web-search
+  name: Web Search
+- id: parenting
+  name: Parenting
+- id: infant-care
+  name: Infant Care
+- id: baby-food
+  name: Baby Food
+- id: portfolio-tracking
+  name: Portfolio Tracking
+- id: investment-analytics
+  name: Investment Analytics
+- id: ecommerce-intelligence
+  name: Ecommerce Intelligence
+- id: competitor-research
+  name: Competitor Research
+- id: trademarks
+  name: Trademarks
+- id: ecommerce-ai
+  name: Ecommerce AI
+- id: marketplace-analytics
+  name: Marketplace Analytics
+- id: json
+  name: JSON
+- id: validation
+  name: Validation
+- id: business-tools
+  name: Business Tools
+- id: funeral-planning
+  name: Funeral Planning
+- id: final-expense-insurance
+  name: Final Expense Insurance
+- id: burial-insurance
+  name: Burial Insurance
+- id: annotation
+  name: Annotation
+- id: generation
+  name: Generation
+- id: online-tools
+  name: Online Tools
+- id: expert-answers
+  name: Expert Answers
+- id: pet-health
+  name: Pet Health
+- id: veterinary-advice
+  name: Veterinary Advice
+- id: pet-care
+  name: Pet Care
+- id: workout-classes
+  name: Workout Classes
+- id: fitness-classes
+  name: Fitness Classes
+- id: peloton
+  name: Peloton
+- id: virtual-classroom
+  name: Virtual Classroom
+- id: online-teaching
+  name: Online Teaching
+- id: in-app-guidance
+  name: In App Guidance
+- id: work-packets
+  name: Work Packets
+- id: spending-analysis
+  name: Spending Analysis
+- id: okr
+  name: OKR
+- id: goal-management
+  name: Goal Management
+- id: kpis
+  name: KPIs
+- id: startup-validation
+  name: Startup Validation
+- id: idea-validation
+  name: Idea Validation
+- id: pet-insurance
+  name: Pet Insurance
+- id: dog-insurance
+  name: Dog Insurance
+- id: cat-insurance
+  name: Cat Insurance
+- id: pet-supplies
+  name: Pet Supplies
+- id: pet-toys
+  name: Pet Toys
+- id: pet-food
+  name: Pet Food
+- id: shopping-recommendations
+  name: Shopping Recommendations
+- id: golf
+  name: Golf
+- id: coach-discovery
+  name: Coach Discovery
+- id: lessons
+  name: Lessons
+- id: feedback-forms
+  name: Feedback Forms
+- id: concert-archive
+  name: Concert Archive
+- id: photo-books
+  name: Photo Books
+- id: printing
+  name: Printing
+- id: digital-wallet
+  name: Digital Wallet
+- id: prompts
+  name: Prompts
+- id: private-capital
+  name: Private Capital
+- id: valuations
+  name: Valuations
+- id: funding-rounds
+  name: Funding Rounds
+- id: website-manager
+  name: Website Manager
+- id: marketing-sites
+  name: Marketing Sites
+- id: portfolio-sites
+  name: Portfolio Sites
+- id: graphics
+  name: Graphics
+- id: image-editor
+  name: Image Editor
+- id: social-media-management
+  name: Social Media Management
+- id: church-management
+  name: Church Management
+- id: member-data
+  name: Member Data
+- id: lightweight
+  name: Lightweight
+- id: small-team
+  name: Small Team
+- id: voice-recordings
+  name: Voice Recordings
+- id: recording-insights
+  name: Recording Insights
+- id: audio-dramas
+  name: Audio Dramas
+- id: audiobooks
+  name: Audiobooks
+- id: expense-tracker
+  name: Expense Tracker
+- id: budget-tracker
+  name: Budget Tracker
+- id: poker
+  name: Poker
+- id: texas-holdem
+  name: Texas Hold'em
+- id: podcasts
+  name: Podcasts
+- id: discovery
+  name: Discovery
+- id: sales-metrics
+  name: Sales Metrics
+- id: policy-search
+  name: Policy Search
+- id: legislation-tracking
+  name: Legislation Tracking
+- id: regulatory-monitoring
+  name: Regulatory Monitoring
+- id: fried-chicken
+  name: Fried Chicken
+- id: ad-reporting
+  name: Ad Reporting
+- id: sales-data
+  name: Sales Data
+- id: investment-growth
+  name: Investment Growth
+- id: portfolio-simulation
+  name: Portfolio Simulation
+- id: movers
+  name: Movers
+- id: portland
+  name: Portland
+- id: funnel-metrics
+  name: Funnel Metrics
+- id: performance-metrics
+  name: Performance Metrics
+- id: research-data
+  name: Research Data
+- id: client-management
+  name: Client Management
+- id: designer
+  name: Designer
+- id: collections
+  name: Collections
+- id: pregnancy-tracking
+  name: Pregnancy Tracking
+- id: fetal-development
+  name: Fetal Development
+- id: prenatal
+  name: Prenatal
+- id: construction-budgets
+  name: Construction Budgets
+- id: cost-breakdowns
+  name: Cost Breakdowns
+- id: home-financing
+  name: Home Financing
+- id: lowest-price
+  name: Lowest Price
+- id: financial-markets-data
+  name: Financial Markets Data
+- id: integration
+  name: Integration
+- id: agent-communication
+  name: Agent Communication
+- id: poster-prints
+  name: Poster Prints
+- id: image-printing
+  name: Image Printing
+- id: custom-prints
+  name: Custom Prints
+- id: custom-t-shirts
+  name: Custom T Shirts
+- id: custom-merchandise
+  name: Custom Merchandise
+- id: goal-protection
+  name: Goal Protection
+- id: calendar-management
+  name: Calendar Management
+- id: data-privacy
+  name: Data Privacy
+- id: data-broker-removal
+  name: Data Broker Removal
+- id: personal-info
+  name: Personal Info
+- id: lab-testing
+  name: Lab Testing
+- id: blood-tests
+  name: Blood Tests
+- id: biomarkers
+  name: Biomarkers
+- id: process-documentation
+  name: Process Documentation
+- id: tech-products
+  name: Tech Products
+- id: agency-management
+  name: Agency Management
+- id: munich
+  name: Munich
+- id: performance-management
+  name: Performance Management
+- id: strategy-execution
+  name: Strategy Execution
+- id: promo-codes
+  name: Promo Codes
+- id: content-verification
+  name: Content Verification
+- id: digital-ownership
+  name: Digital Ownership
+- id: watermarking
+  name: Watermarking
+- id: school-data
+  name: School Data
+- id: student-records
+  name: Student Records
+- id: protein-structures
+  name: Protein Structures
+- id: structural-biology
+  name: Structural Biology
+- id: copywriting
+  name: Copywriting
+- id: marketing-copy
+  name: Marketing Copy
+- id: self-storage
+  name: Self Storage
+- id: storage-units
+  name: Storage Units
+- id: us
+  name: Us
+- id: digital-publishing
+  name: Digital Publishing
+- id: shift-scheduling
+  name: Shift Scheduling
+- id: labor-compliance
+  name: Labor Compliance
+- id: employee-scheduling
+  name: Employee Scheduling
+- id: healthy-snacks
+  name: Healthy Snacks
+- id: snack-recommendations
+  name: Snack Recommendations
+- id: vpn
+  name: Vpn
+- id: secure-browsing
+  name: Secure Browsing
+- id: queue-management
+  name: Queue Management
+- id: customer-service
+  name: Customer Service
+- id: review
+  name: Review
+- id: feedback
+  name: Feedback
+- id: marketing-data-warehouse
+  name: Marketing Data Warehouse
+- id: earnings-calls
+  name: Earnings Calls
+- id: date-lookup
+  name: Date Lookup
+- id: utility
+  name: Utility
+- id: rpc-infrastructure
+  name: RPC Infrastructure
+- id: home-marketplace
+  name: Home Marketplace
+- id: live
+  name: Live
+- id: quiz-shows
+  name: Quiz Shows
+- id: quoting
+  name: Quoting
+- id: quotation-lookup
+  name: Quotation Lookup
+- id: quote-search
+  name: Quote Search
+- id: quran
+  name: Quran
+- id: islamic-studies
+  name: Islamic Studies
+- id: tafsir
+  name: Tafsir
+- id: revenue-projections
+  name: Revenue Projections
+- id: domain-security
+  name: Domain Security
+- id: dns-security
+  name: Dns Security
+- id: radio
+  name: Radio
+- id: podcast-streaming
+  name: Podcast Streaming
+- id: stock-research
+  name: Stock Research
+- id: business-spend
+  name: Business Spend
+- id: smb-economics
+  name: SMB Economics
+- id: finance-automation
+  name: Finance Automation
+- id: ppc
+  name: PPC
+- id: seo-project-management
+  name: SEO Project Management
+- id: project-overview
+  name: Project Overview
+- id: curated-recipes
+  name: Curated Recipes
+- id: creator-network
+  name: Creator Network
+- id: ai-training
+  name: AI Training
+- id: business
+  name: Business
+- id: payment-gateway
+  name: Payment Gateway
+- id: conversational-search
+  name: Conversational Search
+- id: meeting-recaps
+  name: Meeting Recaps
+- id: highlights
+  name: Highlights
+- id: reader-app
+  name: Reader App
+- id: life-cycle-assessment
+  name: Life Cycle Assessment
+- id: environmental-impact
+  name: Environmental Impact
+- id: proof-of-funds
+  name: Proof Of Funds
+- id: home-listings
+  name: Home Listings
+- id: rental-listings
+  name: Rental Listings
+- id: scam-check
+  name: Scam Check
+- id: fraud-detection
+  name: Fraud Detection
+- id: message-verification
+  name: Message Verification
+- id: task-scheduling
+  name: Task Scheduling
+- id: productivity
+  name: Productivity
+- id: camping
+  name: Camping
+- id: federal-lands
+  name: Federal Lands
+- id: outdoor-recreation
+  name: Outdoor Recreation
+- id: home-search
+  name: Home Search
+- id: tour-booking
+  name: Tour Booking
+- id: returns
+  name: Returns
+- id: exchanges
+  name: Exchanges
+- id: theme-extraction
+  name: Theme Extraction
+- id: open-ended-answers
+  name: Open Ended Answers
+- id: theaters
+  name: Theaters
+- id: reminders
+  name: Reminders
+- id: follow-ups
+  name: Follow Ups
+- id: remote-desktop
+  name: Remote Desktop
+- id: rental-search
+  name: Rental Search
+- id: condos
+  name: Condos
+- id: apartment-rental
+  name: Apartment Rental
+- id: time-travel
+  name: Time Travel
+- id: ide
+  name: IDE
+- id: property-analysis
+  name: Property Analysis
+- id: cre-listings
+  name: Cre Listings
+- id: capacity-planning
+  name: Capacity Planning
+- id: resource-management
+  name: Resource Management
+- id: knowledge-base-qa
+  name: Knowledge Base Qa
+- id: customer-questions
+  name: Customer Questions
+- id: proposal-questions
+  name: Proposal Questions
+- id: online
+  name: Online
+- id: retirement-readiness
+  name: Retirement Readiness
+- id: retirement-planning
+  name: Retirement Planning
+- id: text-rewriting
+  name: Text Rewriting
+- id: strategy-operations
+  name: Strategy Operations
+- id: business-reviews
+  name: Business Reviews
+- id: rates
+  name: Rates
+- id: candidate-pipeline
+  name: Candidate Pipeline
+- id: home-buying
+  name: Home Buying
+- id: skills-matching
+  name: Skills Matching
+- id: roadmap-planning
+  name: Roadmap Planning
+- id: cross-functional-teams
+  name: Cross Functional Teams
+- id: shipment-tracking
+  name: Shipment Tracking
+- id: dealership
+  name: Dealership
+- id: race-registration
+  name: Race Registration
+- id: race-discovery
+  name: Race Discovery
+- id: race-pacing
+  name: Race Pacing
+- id: marathon
+  name: Marathon
+- id: strategy-planning
+  name: Strategy Planning
+- id: finance-cockpit
+  name: Finance Cockpit
+- id: expenses
+  name: Expenses
+- id: private-company-research
+  name: Private Company Research
+- id: valuation
+  name: Valuation
+- id: funding-data
+  name: Funding Data
+- id: korean-fortune
+  name: Korean Fortune
+- id: four-pillars
+  name: Four Pillars
+- id: gtm
+  name: GTM
+- id: surfwear
+  name: Surfwear
+- id: surfboards
+  name: Surfboards
+- id: womens-fashion
+  name: Womens Fashion
+- id: family
+  name: Family
+- id: personality
+  name: Personality
+- id: profiles
+  name: Profiles
+- id: goalkeeper
+  name: Goalkeeper
+- id: soccer
+  name: Soccer
+- id: save-analysis
+  name: Save Analysis
+- id: prescription-savings
+  name: Prescription Savings
+- id: medication-discounts
+  name: Medication Discounts
+- id: pharmacy
+  name: Pharmacy
+- id: scholarly-content
+  name: Scholarly Content
+- id: research-discovery
+  name: Research Discovery
+- id: citation-verification
+  name: Citation Verification
+- id: reference-formatting
+  name: Reference Formatting
+- id: scholarships
+  name: Scholarships
+- id: research-assistance
+  name: Research Assistance
+- id: paper-reading
+  name: Paper Reading
+- id: smart-citations
+  name: Smart Citations
+- id: scientific-evidence
+  name: Scientific Evidence
+- id: research-verification
+  name: Research Verification
+- id: aml
+  name: Aml
+- id: cryptocurrency
+  name: Cryptocurrency
+- id: federal-contracting
+  name: Federal Contracting
+- id: rfp-research
+  name: Rfp Research
+- id: govcon-intelligence
+  name: Govcon Intelligence
+- id: premium-tickets
+  name: Premium Tickets
+- id: hospitality-packages
+  name: Hospitality Packages
+- id: live-events
+  name: Live Events
+- id: event-tickets
+  name: Event Tickets
+- id: theater-tickets
+  name: Theater Tickets
+- id: buy-sell-tickets
+  name: Buy Sell Tickets
+- id: sports
+  name: Sports
+- id: theater
+  name: Theater
+- id: hospitality
+  name: Hospitality
+- id: dining
+  name: Dining
+- id: loan-comparison
+  name: Loan Comparison
+- id: financing
+  name: Financing
+- id: talent-sourcing
+  name: Talent Sourcing
+- id: multi-carrier-insurance
+  name: Multi Carrier Insurance
+- id: content
+  name: Content
+- id: bible-stories
+  name: Bible Stories
+- id: sleep-stories
+  name: Sleep Stories
+- id: competitor-analysis
+  name: Competitor Analysis
+- id: postcards
+  name: Postcards
+- id: physical-mail
+  name: Physical Mail
+- id: mailing
+  name: Mailing
+- id: sensitive-skin
+  name: Sensitive Skin
+- id: skincare-products
+  name: Skincare Products
+- id: ai-search-visibility
+  name: AI Search Visibility
+- id: brand-insights
+  name: Brand Insights
+- id: makeup
+  name: Makeup
+- id: fragrance
+  name: Fragrance
+- id: webinar-repurposing
+  name: Webinar Repurposing
+- id: content-repurposing
+  name: Content Repurposing
+- id: work-orders
+  name: Work Orders
+- id: technician-scheduling
+  name: Technician Scheduling
+- id: snacks
+  name: Snacks
+- id: personal-care
+  name: Personal Care
+- id: sharepoint
+  name: Sharepoint
+- id: document-collaboration
+  name: Document Collaboration
+- id: onedrive
+  name: Onedrive
+- id: social-sharing
+  name: Social Sharing
+- id: widget-management
+  name: Widget Management
+- id: song-identification
+  name: Song Identification
+- id: music-recognition
+  name: Music Recognition
+- id: personal-planner
+  name: Personal Planner
+- id: task-organization
+  name: Task Organization
+- id: vietnam-market
+  name: Vietnam Market
+- id: portfolio-review
+  name: Portfolio Review
+- id: static-websites
+  name: Static Websites
+- id: household-delivery
+  name: Household Delivery
+- id: same-day-delivery
+  name: Same Day Delivery
+- id: order-tracking
+  name: Order Tracking
+- id: rewards
+  name: Rewards
+- id: store-building
+  name: Store Building
+- id: scholarly-search
+  name: Scholarly Search
+- id: paper-chat
+  name: Paper Chat
+- id: research-papers
+  name: Research Papers
+- id: document-signing
+  name: Document Signing
+- id: traffic-data
+  name: Traffic Data
+- id: business-liability
+  name: Business Liability
+- id: bop-insurance
+  name: Bop Insurance
+- id: household-budget
+  name: Household Budget
+- id: events
+  name: Events
+- id: field-operations
+  name: Field Operations
+- id: work-management
+  name: Work Management
+- id: classes
+  name: Classes
+- id: skincare-advice
+  name: Skincare Advice
+- id: skincare-ingredients
+  name: Skincare Ingredients
+- id: skincare-routines
+  name: Skincare Routines
+- id: sales-coaching
+  name: Sales Coaching
+- id: star-map
+  name: Star Map
+- id: personalized
+  name: Personalized
+- id: aircraft-insurance
+  name: Aircraft Insurance
+- id: aviation-insurance
+  name: Aviation Insurance
+- id: aircraft-renter-insurance
+  name: Aircraft Renter Insurance
+- id: satellite-imagery
+  name: Satellite Imagery
+- id: team-messaging
+  name: Team Messaging
+- id: chat
+  name: Chat
+- id: workspaces
+  name: Workspaces
+- id: sleep-tracking
+  name: Sleep Tracking
+- id: smart-alarm
+  name: Smart Alarm
+- id: sleep-stages
+  name: Sleep Stages
+- id: devops
+  name: DevOps
+- id: 3pl
+  name: 3pl
+- id: fulfillment
+  name: Fulfillment
+- id: conversion
+  name: Conversion
+- id: compression
+  name: Compression
+- id: local-business
+  name: Local Business
+- id: funnel-analysis
+  name: Funnel Analysis
+- id: revenue-optimization
+  name: Revenue Optimization
+- id: smart-locks
+  name: Smart Locks
+- id: resident-management
+  name: Resident Management
+- id: building-access
+  name: Building Access
+- id: smartsheet
+  name: Smartsheet
+- id: eu
+  name: Eu
+- id: snake
+  name: Snake
+- id: arcade
+  name: Arcade
+- id: community-management
+  name: Community Management
+- id: social-media-analytics
+  name: Social Media Analytics
+- id: engagement-analysis
+  name: Engagement Analysis
+- id: retirement-calculator
+  name: Retirement Calculator
+- id: self-employed
+  name: Self Employed
+- id: permission-audit
+  name: Permission Audit
+- id: data-security
+  name: Data Security
+- id: social-trends
+  name: Social Trends
+- id: korea
+  name: Korea
+- id: hourly-jobs
+  name: Hourly Jobs
+- id: gig-work
+  name: Gig Work
+- id: spiritual-teachings
+  name: Spiritual Teachings
+- id: mood-based
+  name: Mood Based
+- id: sourcing
+  name: Sourcing
+- id: digital-finance
+  name: Digital Finance
+- id: markets
+  name: Markets
+- id: ratings
+  name: Ratings
+- id: indices
+  name: Indices
+- id: commodities
+  name: Commodities
+- id: rental-space
+  name: Rental Space
+- id: office-space
+  name: Office Space
+- id: reservation
+  name: Reservation
+- id: audience-research
+  name: Audience Research
+- id: bicycles
+  name: Bicycles
+- id: bike-catalog
+  name: Bike Catalog
+- id: e-bikes
+  name: E Bikes
+- id: business-financing
+  name: Business Financing
+- id: capital
+  name: Capital
+- id: telecommunications
+  name: Telecommunications
+- id: meeting-notes-search
+  name: Meeting Notes Search
+- id: meeting-summaries
+  name: Meeting Summaries
+- id: gamification
+  name: Gamification
+- id: payment-wallet
+  name: Payment Wallet
+- id: webinar-to-pipeline
+  name: Webinar To Pipeline
+- id: sales-pipeline
+  name: Sales Pipeline
+- id: horse-racing
+  name: Horse Racing
+- id: racing-insights
+  name: Racing Insights
+- id: rental-homes
+  name: Rental Homes
+- id: mid-term-rental
+  name: Mid Term Rental
+- id: long-term-rental
+  name: Long Term Rental
+- id: grc
+  name: Grc
+- id: soc-2
+  name: Soc 2
+- id: iso-27001
+  name: Iso 27001
+- id: hipaa
+  name: Hipaa
+- id: multi-city
+  name: Multi City
+- id: restaurant-pos
+  name: Restaurant Pos
+- id: direct-ordering
+  name: Direct Ordering
+- id: square-ecosystem
+  name: Square Ecosystem
+- id: project-planning
+  name: Project Planning
+- id: drink-discovery
+  name: Drink Discovery
+- id: store-locator
+  name: Store Locator
+- id: personalized-gifts
+  name: Personalized Gifts
+- id: star-maps
+  name: Star Maps
+- id: keepsakes
+  name: Keepsakes
+- id: feature-flags
+  name: Feature Flags
+- id: experimentation
+  name: Experimentation
+- id: landlord-insurance
+  name: Landlord Insurance
+- id: rental-property-insurance
+  name: Rental Property Insurance
+- id: real-estate-insurance
+  name: Real Estate Insurance
+- id: team-sync
+  name: Team Sync
+- id: progress-tracking
+  name: Progress Tracking
+- id: workspace-metrics
+  name: Workspace Metrics
+- id: astrologer
+  name: Astrologer
+- id: astrology-readings
+  name: Astrology Readings
+- id: study-sessions
+  name: Study Sessions
+- id: degree
+  name: Degree
+- id: pipeline
+  name: Pipeline
+- id: business-apis
+  name: Business APIs
+- id: latex
+  name: LaTeX
+- id: daily-planner
+  name: Daily Planner
+- id: timeline
+  name: Timeline
+- id: study-notes
+  name: Study Notes
+- id: exams
+  name: Exams
+- id: interactive-lessons
+  name: Interactive Lessons
+- id: study-material
+  name: Study Material
+- id: click-track
+  name: Click Track
+- id: eos
+  name: EOS
+- id: business-operating-system
+  name: Business Operating System
+- id: net-salary
+  name: Net Salary
+- id: tax-calculator
+  name: Tax Calculator
+- id: identity-verification
+  name: Identity Verification
+- id: kyc
+  name: Kyc
+- id: solar
+  name: Solar
+- id: auth
+  name: Auth
+- id: relationship-intelligence
+  name: Relationship Intelligence
+- id: icons
+  name: Icons
+- id: classification
+  name: Classification
+- id: federal-rfp
+  name: Federal Rfp
+- id: contract-opportunities
+  name: Contract Opportunities
+- id: business-matching
+  name: Business Matching
+- id: dropshipping
+  name: Dropshipping
+- id: softone
+  name: Softone
+- id: alcohol-retailer
+  name: Alcohol Retailer
+- id: research-companion
+  name: Research Companion
+- id: academic-literature
+  name: Academic Literature
+- id: research-support
+  name: Research Support
+- id: talent-development
+  name: Talent Development
+- id: process-automation
+  name: Process Automation
+- id: style
+  name: Style
+- id: decor
+  name: Decor
+- id: card-reading
+  name: Card Reading
+- id: memorization
+  name: Memorization
+- id: recitation
+  name: Recitation
+- id: plan-management
+  name: Plan Management
+- id: web-data
+  name: Web Data
+- id: uk-tax
+  name: UK Tax
+- id: mtd
+  name: MTD
+- id: rideshare
+  name: Rideshare
+- id: tax-deduction
+  name: Tax Deduction
+- id: messages
+  name: Messages
+- id: team-health
+  name: Team Health
+- id: leadership-insights
+  name: Leadership Insights
+- id: employee-engagement
+  name: Employee Engagement
+- id: occupancy-analytics
+  name: Occupancy Analytics
+- id: foot-traffic
+  name: Foot Traffic
+- id: tesla
+  name: Tesla
+- id: vehicle-controls
+  name: Vehicle Controls
+- id: ev
+  name: Ev
+- id: skills-assessment
+  name: Skills Assessment
+- id: pre-employment
+  name: Pre Employment
+- id: electricity
+  name: Electricity
+- id: energy-plans
+  name: Energy Plans
+- id: texas
+  name: Texas
+- id: brand-data
+  name: Brand Data
+- id: content-generation
+  name: Content Generation
+- id: career-coaching
+  name: Career Coaching
+- id: job-search-guidance
+  name: Job Search Guidance
+- id: professional-development
+  name: Professional Development
+- id: hair-care
+  name: Hair Care
+- id: data-visualization
+  name: Data Visualization
+- id: polls
+  name: Polls
+- id: specialty-food
+  name: Specialty Food
+- id: market
+  name: Market
+- id: food-ordering
+  name: Food Ordering
+- id: vendors
+  name: Vendors
+- id: investing-data
+  name: Investing Data
+- id: institutional-investors
+  name: Institutional Investors
+- id: live-experiences
+  name: Live Experiences
+- id: event-booking
+  name: Event Booking
+- id: ticket-discovery
+  name: Ticket Discovery
+- id: stock-data
+  name: Stock Data
+- id: crypto-data
+  name: Crypto Data
+- id: real-time-market-data
+  name: Real Time Market Data
+- id: primary-ticket-marketplace
+  name: Primary Ticket Marketplace
+- id: clothing
+  name: Clothing
+- id: shoes
+  name: Shoes
+- id: youth-fashion
+  name: Youth Fashion
+- id: mobile-carrier
+  name: Mobile Carrier
+- id: account-info
+  name: Account Info
+- id: donuts
+  name: Donuts
+- id: restaurant-locator
+  name: Restaurant Locator
+- id: billable-hours
+  name: Billable Hours
+- id: timezone
+  name: Timezone
+- id: meeting-scheduling
+  name: Meeting Scheduling
+- id: loan-scenarios
+  name: Loan Scenarios
+- id: loan-structuring
+  name: Loan Structuring
+- id: analyst-ratings
+  name: Analyst Ratings
+- id: resale-tickets
+  name: Resale Tickets
+- id: transcripts
+  name: Transcripts
+- id: 3d
+  name: 3D
+- id: todo-list
+  name: Todo List
+- id: task-planner
+  name: Task Planner
+- id: on-chain
+  name: On Chain
+- id: financial-fundamentals
+  name: Financial Fundamentals
+- id: fashion-discovery
+  name: Fashion Discovery
+- id: mcp-server
+  name: Mcp Server
+- id: safety-checker
+  name: Safety Checker
+- id: server-security
+  name: Server Security
+- id: franchise
+  name: Franchise
+- id: business-opportunity
+  name: Business Opportunity
+- id: telematics
+  name: Telematics
+- id: construction-fleet
+  name: Construction Fleet
+- id: national-parks
+  name: National Parks
+- id: state-parks
+  name: State Parks
+- id: food-scanner
+  name: Food Scanner
+- id: ingredient-scanner
+  name: Ingredient Scanner
+- id: allergen-detection
+  name: Allergen Detection
+- id: ai-research
+  name: Ai Research
+- id: research-desk
+  name: Research Desk
+- id: topic-research
+  name: Topic Research
+- id: trends
+  name: Trends
+- id: workout-analysis
+  name: Workout Analysis
+- id: remote-command
+  name: Remote Command
+- id: trivia
+  name: Trivia
+- id: live-quizzes
+  name: Live Quizzes
+- id: refurbished
+  name: Refurbished
+- id: smartphones
+  name: Smartphones
+- id: pre-owned
+  name: Pre Owned
+- id: saas-procurement
+  name: Saas Procurement
+- id: cost-savings
+  name: Cost Savings
+- id: vendor-negotiation
+  name: Vendor Negotiation
+- id: profit-analytics
+  name: Profit Analytics
+- id: insight-capture
+  name: Insight Capture
+- id: deal-rooms
+  name: Deal Rooms
+- id: tv
+  name: TV
+- id: puerto-rico
+  name: Puerto Rico
+- id: home-insurance-comparison
+  name: Home Insurance Comparison
+- id: property-insurance
+  name: Property Insurance
+- id: nyc-events
+  name: Nyc Events
+- id: new-york-city
+  name: New York City
+- id: live-scores
+  name: Live Scores
+- id: us-open
+  name: Us Open
+- id: restaurant-delivery
+  name: Restaurant Delivery
+- id: uber-ecosystem
+  name: Uber Ecosystem
+- id: content-ideation
+  name: Content Ideation
+- id: online-courses
+  name: Online Courses
+- id: learning
+  name: Learning
+- id: student-housing
+  name: Student Housing
+- id: university-accommodation
+  name: University Accommodation
+- id: house-valuation
+  name: House Valuation
+- id: flat-valuation
+  name: Flat Valuation
+- id: pipeline-management
+  name: Pipeline Management
+- id: construction-equipment
+  name: Construction Equipment
+- id: rentals
+  name: Rentals
+- id: jobsites
+  name: Jobsites
+- id: cosmetic-procedures
+  name: Cosmetic Procedures
+- id: medical-procedures
+  name: Medical Procedures
+- id: clinic-comparison
+  name: Clinic Comparison
+- id: brainstorming
+  name: Brainstorming
+- id: fortune-reading
+  name: Fortune Reading
+- id: tv-plans
+  name: Tv Plans
+- id: resume-scoring
+  name: Resume Scoring
+- id: brand-citation-tracking
+  name: Brand Citation Tracking
+- id: ai-tools
+  name: AI Tools
+- id: precious-metals
+  name: Precious Metals
+- id: spot-prices
+  name: Spot Prices
+- id: law-enforcement
+  name: Law Enforcement
+- id: prayer-times
+  name: Prayer Times
+- id: islamic
+  name: Islamic
+- id: security-automation
+  name: Security Automation
+- id: security-monitoring
+  name: Security Monitoring
+- id: cloud-cost
+  name: Cloud Cost
+- id: cost-optimization
+  name: Cost Optimization
+- id: aws
+  name: Aws
+- id: gcp
+  name: Gcp
+- id: azure
+  name: Azure
+- id: automation-bots
+  name: Automation Bots
+- id: businesses-for-sale
+  name: Businesses For Sale
+- id: acquisition
+  name: Acquisition
+- id: nextjs
+  name: Nextjs
+- id: fine-jewelry
+  name: Fine Jewelry
+- id: luxury
+  name: Luxury
+- id: tool-bags
+  name: Tool Bags
+- id: professional-tools
+  name: Professional Tools
+- id: b2b-lead-generation
+  name: B2b Lead Generation
+- id: sales-leads
+  name: Sales Leads
+- id: seo-research
+  name: SEO Research
+- id: ai-blog-writing
+  name: Ai Blog Writing
+- id: content-creation
+  name: Content Creation
+- id: youtube-analytics
+  name: Youtube Analytics
+- id: video-optimization
+  name: Video Optimization
+- id: international-travel-insurance
+  name: International Travel Insurance
+- id: avatar
+  name: Avatar
+- id: description-based
+  name: Description Based
+- id: xero
+  name: Xero
+- id: plain-english
+  name: Plain English
+- id: local-shops
+  name: Local Shops
+- id: grocery-ordering
+  name: Grocery Ordering
+- id: ai-interaction
+  name: Ai Interaction
+- id: va-loan
+  name: VA Loan
+- id: veterans
+  name: Veterans
+- id: visual-organization
+  name: Visual Organization
+- id: volkswagen
+  name: Volkswagen
+- id: brand-intelligence
+  name: Brand Intelligence
+- id: household-goods
+  name: Household Goods
+- id: warehousing
+  name: Warehousing
+- id: educators
+  name: Educators
+- id: financial-health
+  name: Financial Health
+- id: financial-assessment
+  name: Financial Assessment
+- id: weather-insurance
+  name: Weather Insurance
+- id: trip-insurance
+  name: Trip Insurance
+- id: rain-insurance
+  name: Rain Insurance
+- id: conversational-forms
+  name: Conversational Forms
+- id: ai-surveys
+  name: Ai Surveys
+- id: free-forms
+  name: Free Forms
+- id: website-management
+  name: Website Management
+- id: influencer-discovery
+  name: Influencer Discovery
+- id: weight-loss
+  name: Weight Loss
+- id: points-system
+  name: Points System
+- id: body-composition
+  name: Body Composition
+- id: bmi-calculator
+  name: Bmi Calculator
+- id: body-fat
+  name: Body Fat
+- id: exchange-rates
+  name: Exchange Rates
+- id: editor-picks
+  name: Editor Picks
+- id: personalized-styling
+  name: Personalized Styling
+- id: homebuyer-profiles
+  name: Homebuyer Profiles
+- id: user-contributed
+  name: User Contributed
+- id: aircraft
+  name: Aircraft
+- id: marketing-data-connectors
+  name: Marketing Data Connectors
+- id: data-integration
+  name: Data Integration
+- id: ab-testing
+  name: Ab Testing
+- id: conversion-optimization
+  name: Conversion Optimization
+- id: drag-and-drop
+  name: Drag And Drop
+- id: chatgpt
+  name: Chatgpt
+- id: computation
+  name: Computation
+- id: wordpress
+  name: Wordpress
+- id: blogging
+  name: Blogging
+- id: team-analytics
+  name: Team Analytics
+- id: output-analytics
+  name: Output Analytics
+- id: career-advice
+  name: Career Advice
+- id: resumes
+  name: Resumes
+- id: page-builder
+  name: Page Builder
+- id: post-management
+  name: Post Management
+- id: page-management
+  name: Page Management
+- id: enterprise-project-management
+  name: Enterprise Project Management
+- id: currency-converter
+  name: Currency Converter
+- id: fx-rates
+  name: FX Rates
+- id: cross-border-payments
+  name: Cross Border Payments
+- id: cross-conversation
+  name: Cross Conversation
+- id: tool-builder
+  name: Tool Builder
+- id: content-planning
+  name: Content Planning
+- id: lead-management
+  name: Lead Management
+- id: tracking
+  name: Tracking
+- id: shopping-aggregator
+  name: Shopping Aggregator
+- id: cross-store
+  name: Cross Store
+- id: smart-shopping
+  name: Smart Shopping
+- id: order-fulfillment
+  name: Order Fulfillment
+- id: email-validation
+  name: Email Validation
+- id: email-verification
+  name: Email Verification
+- id: deliverability
+  name: Deliverability
+- id: design-system
+  name: Design System
+- id: uk-data
+  name: UK Data
+- id: polish-tenders
+  name: Polish Tenders
+- id: poland-government
+  name: Poland Government
+- id: client-insights
+  name: Client Insights
+- id: financial-advisors
+  name: Financial Advisors
+- id: meeting-intelligence
+  name: Meeting Intelligence
+- id: vendor-discovery
+  name: Vendor Discovery
+- id: wedding-registry
+  name: Wedding Registry
+- id: zoom
+  name: Zoom
+- id: meeting-insights
+  name: Meeting Insights
+- id: summaries
+  name: Summaries
+- id: dance-fitness
+  name: Dance Fitness
+- id: zumba-classes
+  name: Zumba Classes
+- id: group-exercise
+  name: Group Exercise
+- id: lesson-planning
+  name: Lesson Planning
